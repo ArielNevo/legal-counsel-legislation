@@ -18,7 +18,7 @@ sed -i.bak -e '/<meta property="og:/d' -e '/<meta name="twitter:/d' "$OUT/app/in
 cp deploy/office/web.config "$OUT/app/"
 cp deploy/office/web.config deploy/office/nginx.conf deploy/office/Dockerfile deploy/office/serve.mjs deploy/office/start-windows.ps1 deploy/office/verify.ps1 "$OUT/server/"
 cp deploy/office/start.cmd deploy/office/README.md "$OUT/"
-git bundle create --quiet "$OUT/source/repo.bundle" HEAD main
+git bundle create "$OUT/source/repo.bundle" HEAD main 2>/dev/null
 git rev-parse HEAD > "$OUT/VERSION"
 rm -rf "$T"
 (cd "$OUT" && find . -type f ! -name MANIFEST.sha256 ! -name .DS_Store -print0 | LC_ALL=C sort -z | xargs -0 shasum -a 256 > MANIFEST.sha256)
