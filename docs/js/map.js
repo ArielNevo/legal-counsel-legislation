@@ -1,7 +1,7 @@
 /* The map of the country: which places the documents name. Our own drawing, so nothing is loaded from another site.
    The picture is for the eye and the mouse; the lists beside it hold the same regions and places as buttons. */
-import {$, esc, nf, many, KIND} from "./util.js?v=3";
-import {bindTips} from "./charts.js?v=3";
+import {$, esc, nf, many, KIND} from "./util.js?v=4";
+import {bindTips} from "./charts.js?v=4";
 let C, M, A, W, H;
 // where the name of each region stands, and for the narrow ones a line from the sea
 const AREA = [[70, 88, 160, 110], [45, 190, 136, 205], [35, 262, 118, 300], [35, 330, 112, 345], [40, 400, 150, 418], [140, 640], [325, 300, 258, 325]];

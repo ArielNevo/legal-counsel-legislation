@@ -1,7 +1,7 @@
 /* Search, results, the open document, filters and the address bar. The other tabs load their own module on first use. */
-import {KIN, Engine, hlRegex, tokenize, reEsc} from "./engine.js?v=3";
-import {Semantic, sentences} from "./semantic.js?v=3";
-import {REL, $, $$, esc, nf, many, reduce, fmtDate, load, getDoc, getText, KIND, oneOf, daysTo, leftText, toast, copy, highlight, download, csvText, store} from "./util.js?v=3";
+import {KIN, Engine, hlRegex, tokenize, reEsc} from "./engine.js?v=4";
+import {Semantic, sentences} from "./semantic.js?v=4";
+import {REL, $, $$, esc, nf, many, reduce, fmtDate, load, getDoc, getText, KIND, oneOf, daysTo, leftText, toast, copy, highlight, download, csvText, store} from "./util.js?v=4";
 
 const EXAMPLES = ["האם מותר למנות עובדים בכירים בתקופת בחירות", "שר שיש לו ניגוד עניינים עם תפקידו", "מתי הרשות חייבת לשמוע אדם לפני שהיא מחליטה", "פרסום שמות של חשודים", "שימוש במצלמות מעקב ובזיהוי פנים", "תמיכה בעמותות שמפעילות נוער בפריפריה", "הפגנה ליד בית של איש ציבור"];
 const GROUPS = ["k", "f", "l", "ch", "dp", "sg", "ct", "tg", "of", "ac", "po", "bo", "ar", "mt", "rg", "pl", "x"], PAGE = 12, TITLE = "ייעוץ וחקיקה, מאגר פתוח";
@@ -382,14 +382,14 @@ function tabs() {
 let quiet = false;
 const ctx = {get D() { return D; }, get V() { return V; }, byId, valsOf, open, openDoc, li, chip, metaLine, badges, addFilter, setView, ask, year, goTo, toast, isCurrent: v => S.view === v, setParam: v => { S.p = v; tabs(); sync(); }, get param() { return S.p; }};
 const BOOT = {
-  guides: () => import("./guides.js?v=3").then(m => m.start(ctx)),
-  support: () => import("./support.js?v=3").then(m => m.start(ctx)),
-  memos: () => import("./memos.js?v=3").then(m => m.start(ctx)),
-  court: () => import("./court.js?v=3").then(m => m.start(ctx)),
-  links: () => import("./links.js?v=3").then(m => { api.links = m; return m.start(ctx); }),
-  trends: () => import("./trends.js?v=3").then(m => m.start(ctx)),
-  analysis: () => import("./analysis.js?v=3").then(m => { api.analysis = m; return m.start(ctx); }),
-  quality: () => import("./quality.js?v=3").then(m => m.start(ctx)),
+  guides: () => import("./guides.js?v=4").then(m => m.start(ctx)),
+  support: () => import("./support.js?v=4").then(m => m.start(ctx)),
+  memos: () => import("./memos.js?v=4").then(m => m.start(ctx)),
+  court: () => import("./court.js?v=4").then(m => m.start(ctx)),
+  links: () => import("./links.js?v=4").then(m => { api.links = m; return m.start(ctx); }),
+  trends: () => import("./trends.js?v=4").then(m => m.start(ctx)),
+  analysis: () => import("./analysis.js?v=4").then(async m => { await m.start(ctx); api.analysis = m; }),
+  quality: () => import("./quality.js?v=4").then(m => m.start(ctx)),
 };
 function setView(v, {push = true, param = null} = {}) {
   if (!VIEWS.includes(v)) v = "search"; if (v !== S.view || param !== null) S.p = param; S.view = v;

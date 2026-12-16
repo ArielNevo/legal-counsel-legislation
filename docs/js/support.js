@@ -1,5 +1,5 @@
 /* The finder for non-profits: a few answers, and the support tests that fit them. */
-import {$, $$, esc, nf, many, load, fmtDate} from "./util.js?v=3";
+import {$, $$, esc, nf, many, load, fmtDate} from "./util.js?v=4";
 const ASK = [["ac", "act", "במה אתם עוסקים?"], ["po", "pop", "למי הפעילות מיועדת?"], ["bo", "body", "איזה סוג גוף אתם?"], ["ar", "area", "יש לפעילות אזור מסוים?"]];
 export async function start(c) {
   const U = await load("support.json"), box = $("#su-list"), P = {ac: new Set(), po: new Set(), bo: new Set(), ar: new Set()}, now = new Date().getFullYear();

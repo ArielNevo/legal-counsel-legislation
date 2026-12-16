@@ -1,5 +1,5 @@
 /* Where every field came from, how much of it is missing, and what was found to be wrong in the source. */
-import {$, esc, nf, load, KIND, fmtDate} from "./util.js?v=3";
+import {$, esc, nf, load, KIND, fmtDate} from "./util.js?v=4";
 export async function start(c) {
   const q = await load("quality.json"), p = (a, b) => b ? Math.round(100 * a / b) : 0, total = q.rows.reduce((a, r) => a + r.n, 0), text = q.rows.reduce((a, r) => a + r.text, 0), ocr = q.rows.reduce((a, r) => a + r.ocr, 0), R = q.rules;
   const items = L => `<ul>${L.map(i => `<li><button type="button" class="link" data-open="${esc(c.D[i].id)}">${esc(c.D[i].t)}</button></li>`).join("")}</ul>`;

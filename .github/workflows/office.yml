@@ -15,7 +15,8 @@ jobs:
       - name: Build the folder
         run: |
           bash deploy/make_office_bundle.sh "$RUNNER_TEMP/office"
-          cd "$RUNNER_TEMP/office" && shasum -a 256 -c --quiet MANIFEST.sha256 && git bundle verify source/repo.bundle
+          cd "$RUNNER_TEMP/office" && shasum -a 256 -c --quiet MANIFEST.sha256
+          git -C "$GITHUB_WORKSPACE" bundle verify "$RUNNER_TEMP/office/source/repo.bundle"
       - name: nginx in Docker
         run: |
           cd "$RUNNER_TEMP/office"; docker build -q -f server/Dockerfile -t legal .; docker run -d --name legal -p 8080:8080 legal; sleep 3; docker exec legal nginx -t

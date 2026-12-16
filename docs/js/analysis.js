@@ -1,7 +1,7 @@
 /* The research tab: one row of filters over five tools (cross-table, comparison, map, findings, research table). Everything is counted in the browser. */
-import {$, $$, esc, nf, many, fmtDate, load, KIND, oneOf, csvText, download, copy} from "./util.js?v=3";
-import {columns, responsive} from "./charts.js?v=3";
-import * as map from "./map.js?v=3";
+import {$, $$, esc, nf, many, fmtDate, load, KIND, oneOf, csvText, download, copy} from "./util.js?v=4";
+import {columns, responsive} from "./charts.js?v=4";
+import * as map from "./map.js?v=4";
 let C, D, V, st = {}, box, ids = [], docs = null, FACTS = [];
 /** the title and the opening line of each tool; the tools themselves are sub-tabs of the page */
 const TOOLS = {

@@ -1,6 +1,6 @@
 /* The map of links: one statute, the documents that mention it, the sections they deal with, and the statutes that come with it. */
-import {$, $$, esc, nf, many, load, KIND} from "./util.js?v=3";
-import {bindTips} from "./charts.js?v=3";
+import {$, $$, esc, nf, many, load, KIND} from "./util.js?v=4";
+import {bindTips} from "./charts.js?v=4";
 let C, L, at = new Map(), OF, cur = "", sec = "", kind = "", n = 12;
 export async function start(c) {
   C = c; L = await load("links.json"); L.laws.forEach((x, i) => at.set(x.n, i));

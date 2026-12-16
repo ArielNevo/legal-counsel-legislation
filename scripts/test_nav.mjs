@@ -14,4 +14,10 @@ for (const w of [1366, 375]) {
   if (w > 400) { ok("the language model runs", (await p.textContent("#model-state")).includes("פועל"), await p.textContent("#model-state")); await p.click("#nav [data-tab=browse]"); await W(300); await p.click("#nav [data-tab=search]"); await W(400); ok("returning keeps the results", await p.inputValue("#q") === "חנינה"); await p.click("#share"); await W(300); ok("copy link", (await p.textContent(".toast")).length > 3 && !(await p.textContent(".toast")).includes("לא"), await p.textContent(".toast")); await p.click("#list h3 a"); await W(1500); ok("document text", (await p.textContent("#doc")).length > 800); await p.keyboard.press("Escape"); await p.evaluate(() => { location.hash = "q=" + encodeURIComponent('"ניגוד עניינים"') + "&mode=exact"; }); await W(2500); ok("exact phrase", parseInt((await p.textContent("#count")).replace(/,/g, "")) > 50, await p.textContent("#count")); await p.click(".brand"); await W(500); ok("the name opens a clean home", await p.inputValue("#q") === "" && await p.isVisible("#home")); }
   await p.evaluate(() => { location.hash = "view=sources"; }); await W(500); await p.click(".srclist .s-jl [data-only]"); await W(900); ok("source list", (await p.textContent("#count")).includes("162"), await p.textContent("#count"));
 }
+{ // a slow network: a sub-tab is clicked before the data of the section arrived
+  const p = await b.newPage(); p.on("pageerror", e => { bad++; console.log("ERR slow", e.message); });
+  await p.route(/findings\.json|map\.json/, async r => { await new Promise(f => setTimeout(f, 2500)); r.continue(); });
+  await p.goto(url); await p.waitForTimeout(1500); await p.click("#nav [data-tab=research]"); await p.waitForTimeout(300); await p.click("#an-t-map"); await p.waitForTimeout(4500);
+  ok("slow network", await p.isVisible(".mapsvg") && (await p.textContent("#an-h1")) === "מפת הארץ");
+}
 await b.close(); console.log(bad ? bad + " PROBLEMS" : "ALL OK"); process.exit(bad ? 1 : 0);
