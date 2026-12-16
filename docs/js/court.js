@@ -1,5 +1,5 @@
 /* The Attorney General in court: the legal question, the position, and what the court wrote when the ruling was published with it. */
-import {$, $$, esc, nf, many, load, fmtDate} from "./util.js?v=1";
+import {$, $$, esc, nf, many, load, fmtDate} from "./util.js?v=2";
 const cut = (s, n) => { s = String(s || "").replace(/\s+/g, " "); return s.length <= n ? s : s.slice(0, s.lastIndexOf(" ", n)) + "…"; };
 export async function start(c) {
   const A = await load("court.json"), L = c.D.filter(d => d.k === "ap"), q = $("#ct-q"); let tag = "", court = "", only = false, n = 10;

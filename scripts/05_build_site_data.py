@@ -12,7 +12,7 @@ from collections import Counter, defaultdict
 from datetime import date
 from pathlib import Path
 
-import topics
+import findings, topics
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs/data"
@@ -47,13 +47,16 @@ def main():
     R.sort(key=lambda r: (KINDS.index(r["k"]), r.get("date") or "0000"), reverse=True); R.sort(key=lambda r: KINDS.index(r["k"]))
     LAW, CASE = json.load(open(ROOT / "data/laws.json", encoding="utf-8")), json.load(open(ROOT / "data/cases.json", encoding="utf-8"))
     ix = {r["id"]: i for i, r in enumerate(R)}
-    vocab = {g: [] for g in ("fields", "depts", "tags", "offices", "pop", "act", "body", "area", "courts", "mtypes", "chapters", "signers", "laws")}
+    vocab = {g: [] for g in ("fields", "depts", "tags", "offices", "pop", "act", "body", "area", "courts", "mtypes", "chapters", "signers", "laws", "regions", "places")}
     at = {g: {} for g in vocab}
 
     def code(g, v):
         if v not in at[g]: at[g][v] = len(vocab[g]); vocab[g].append(v)
         return at[g][v]
     for f in topics.FIELDS: code("fields", f)
+    PL = json.load(open(ROOT / "data/places.json", encoding="utf-8"))
+    for g in PL["reg"]: code("regions", g)
+    for p in PL["names"]: code("places", p[0])
     # ---------------- statutes: those that at least two documents cite, the most cited first
     ld = defaultdict(list)
     for i, r in enumerate(R):
@@ -96,6 +99,10 @@ def main():
             if r.get("stype") != "מבחני תמיכה": d["st"] = r.get("stype")
             if r.get("years"): d["yr"] = r["years"]
         if k == "me": d["mt"] = code("mtypes", r["mtype"]); d["un"] = r.get("until"); d["nt"] = r.get("notes", 0); d["sh"] = int(bool(r.get("short")))
+        pl = PL["docs"].get(r["id"])
+        if pl:                                              # rg/pl: regions and places that the text names; rm/pm: those it deals with
+            d["pl"] = [x[0] for x in pl["p"]]; d["pm"] = [x[0] for x in pl["p"] if x[1] == 2]; ar = {int(a): b for a, b in pl.get("a", {}).items()}
+            d["rg"] = sorted({PL["names"][x][1] for x in d["pl"]} | set(ar)); d["rm"] = sorted({PL["names"][x][1] for x in d["pm"]} | {a for a, b in ar.items() if b == 2}); d["gz"] = pl.get("z")
         L.append({a: b for a, b in d.items() if b not in ("", [], None, -1) or a in ("t", "d")})
         m = {a: r[a] for a in ("url", "concl", "pos", "q", "rul_q", "rul_end", "rul_at", "counsel", "case", "updates", "first", "goal", "target", "terms", "budget", "start", "gazette", "signed_raw", "author", "fields_src", "date_src", "ocr", "other_file", "own_title", "misplaced", "old_no", "sub", "issues", "topic", "gov", "full", "pages", "views", "also") if r.get(a)}
         if r.get("sum") and len(r["sum"]) > 300 or k == "ap": m["sum"] = r.get("sum")
@@ -120,6 +127,10 @@ def main():
     with open(ROOT / "data/corpus.jsonl", "w", encoding="utf-8") as fh:
         for c in corpus: fh.write(json.dumps(c, ensure_ascii=False) + "\n")
 
+    # ---------------- the map: a flat drawing, 1000 units high; places [region, x, y]
+    sc = 1000 / (33.36 - 29.47); X, Y = (lambda x: round((x - 34.24) * .8526 * sc, 1)), (lambda y: round((33.36 - y) * sc, 1))
+    dump(OUT / "map.json", {"w": X(35.92), "h": 1000, "shapes": ["".join("M" + "L".join(f"{X(a)},{Y(b)}" for a, b in ring[:-1]) + "Z" for ring in g) for g in json.load(open(ROOT / "data/shapes.json"))], "places": [[p[1], X(p[2]), Y(p[3])] for p in PL["names"]]})
+
     # ---------------- figures
     by = {k: [r for r in R if r["k"] == k] for k in KINDS}
     yr = lambda r: int(r["date"][:4]) if r.get("date") else 0
@@ -134,6 +145,8 @@ def main():
              "tags": Counter(t for r in by["ap"] for t in r.get("tags") or [] if t).most_common(12), "built": date.today().isoformat()}
     stats["insights"] = insights(R, by, L, links, vocab, ix, G, yr, sh, win)
     dump(OUT / "stats.json", stats)
+    FI = findings.build(R, by, L, vocab, PL, sh, yr, days); dump(OUT / "findings.json", FI)
+    for x in FI: print("*", x["t"], "|", x["x"], "|", x["rows"])
 
     # ---------------- coverage
     E = json.load(open(ROOT / "data/enrich.json", encoding="utf-8"))
@@ -147,8 +160,8 @@ def main():
     dump(OUT / "quality.json", quality)
     safe = lambda v: "'" + v if isinstance(v, str) and re.match(r"[=+\-@]", v) else v
     with open(OUT / "documents.csv", "w", encoding="utf-8-sig", newline="") as fh:
-        w = csv.writer(fh); w.writerow(["מזהה", "מקור", "כותרת", "תאריך", "מספר הנחיה או תיק", "תחומים", "משרד או מחלקה", "תמצית מהמקור", "מועד אחרון להערות", "עמוד המקור", "קובץ המקור"])
-        for r in R: w.writerow([safe(x) for x in [r["id"], NAME[r["k"]], r["title"], r.get("date", ""), r.get("no") or r.get("case") or "", "; ".join(r["fields"]), "; ".join((r.get("office") or []) + (r.get("dept") or [])), cut(r.get("q") or r.get("sum"), 400), r.get("until", ""), r["url"], (r.get("files") or [{}])[0].get("u", "")]])
+        w = csv.writer(fh); w.writerow(["מזהה", "מקור", "כותרת", "תאריך", "מספר הנחיה או תיק", "תחומים", "משרד או מחלקה", "תמצית מהמקור", "מועד אחרון להערות", "אזורים שנזכרים", "מקומות שנזכרים", "עמוד המקור", "קובץ המקור"])
+        for r in R: w.writerow([safe(x) for x in [r["id"], NAME[r["k"]], r["title"], r.get("date", ""), r.get("no") or r.get("case") or "", "; ".join(r["fields"]), "; ".join((r.get("office") or []) + (r.get("dept") or [])), cut(r.get("q") or r.get("sum"), 400), r.get("until", ""), "; ".join(vocab["regions"][x] for x in L[ix[r["id"]]].get("rg", [])), "; ".join(vocab["places"][x] for x in L[ix[r["id"]]].get("pl", [])[:30]), r["url"], (r.get("files") or [{}])[0].get("u", "")]])
     print("documents", len(R), "texts MB", round(total / 1e6, 1), {f.name: round(f.stat().st_size / 1e3) for f in OUT.glob("*.*")}, "laws", len(order), "cases", len(links["cases"]), "with clauses", sum("cl" in x and bool(x["cl"]) for x in corpus))
     for x in stats["insights"]: print("-", x["big"], "|", x["text"], "|", x.get("note", ""))
 

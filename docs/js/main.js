@@ -1,10 +1,10 @@
 /* Search, results, the open document, filters and the address bar. The other tabs load their own module on first use. */
-import {KIN, Engine, hlRegex, tokenize, reEsc} from "./engine.js?v=1";
-import {Semantic, sentences} from "./semantic.js?v=1";
-import {REL, $, $$, esc, nf, many, reduce, fmtDate, load, getDoc, getText, KIND, oneOf, daysTo, leftText, toast, copy, highlight, download, csvText, store} from "./util.js?v=1";
+import {KIN, Engine, hlRegex, tokenize, reEsc} from "./engine.js?v=2";
+import {Semantic, sentences} from "./semantic.js?v=2";
+import {REL, $, $$, esc, nf, many, reduce, fmtDate, load, getDoc, getText, KIND, oneOf, daysTo, leftText, toast, copy, highlight, download, csvText, store} from "./util.js?v=2";
 
 const EXAMPLES = ["האם מותר למנות עובדים בכירים בתקופת בחירות", "שר שיש לו ניגוד עניינים עם תפקידו", "מתי הרשות חייבת לשמוע אדם לפני שהיא מחליטה", "פרסום שמות של חשודים", "שימוש במצלמות מעקב ובזיהוי פנים", "תמיכה בעמותות שמפעילות נוער בפריפריה", "הפגנה ליד בית של איש ציבור"];
-const GROUPS = ["k", "f", "l", "ch", "dp", "sg", "ct", "tg", "of", "ac", "po", "bo", "ar", "mt", "x"], PAGE = 12, TITLE = "ייעוץ וחקיקה, מאגר פתוח";
+const GROUPS = ["k", "f", "l", "ch", "dp", "sg", "ct", "tg", "of", "ac", "po", "bo", "ar", "mt", "rg", "pl", "x"], PAGE = 12, TITLE = "ייעוץ וחקיקה, מאגר פתוח";
 const S = {q: "", mode: "smart", morph: true, f: Object.fromEntries(GROUPS.map(g => [g, new Set()])), y0: 0, y1: 0, sort: "rel", view: "search", doc: null, c: null, n: PAGE};
 let D = [], V = {}, engine = null, engineReady = null, runNo = 0, LAWS = null;
 let R = {ids: [], hl: null, from: new Map(), why: ""};                       // the current results
@@ -16,7 +16,7 @@ const pickV = (key, voc) => d => (d[key] || []).map(i => V[voc][i]), oneV = (key
 const FLAG = {open: "פתוח להערות עכשיו", rul: "פורסם יחד עם פסק הדין", now: "בלי הנחיות היסטוריות", text: "יש טקסט מלא"};
 const valsOf = {
   k: d => [d.k], f: pickV("f", "fields"), ch: oneV("ch", "chapters"), dp: pickV("dp", "depts"), sg: pickV("sg", "signers"), ct: oneV("ct", "courts"), tg: pickV("tg", "tags"),
-  of: pickV("of", "offices"), ac: pickV("ac", "act"), po: pickV("po", "pop"), bo: pickV("bo", "body"), ar: pickV("ar", "area"), mt: oneV("mt", "mtypes"),
+  of: pickV("of", "offices"), ac: pickV("ac", "act"), po: pickV("po", "pop"), bo: pickV("bo", "body"), ar: pickV("ar", "area"), rg: pickV("rg", "regions"), pl: pickV("pl", "places"), mt: oneV("mt", "mtypes"),
   l: d => LAWS ? [...S.f.l].filter(v => LAWS.get(v)?.has(d.i)) : pickV("l", "laws")(d),
   x: d => [open(d) && "open", d.rl > 0 && "rul", d.k !== "hi" && "now", d.n && "text"].filter(Boolean),
 };
@@ -224,7 +224,7 @@ async function snippet(el) {                               // the place in the t
   const a = at < 70 ? 0 : t.indexOf(" ", at - 60) + 1, s = t.slice(a, a + 340).replace(/\s+/g, " ").trim(), cut = a + 340 < t.length;
   el.innerHTML = (a ? `<span class="gap">…</span>` : "") + highlight(cut ? s.slice(0, s.lastIndexOf(" ")) : s, r.hl) + (cut ? `<span class="gap">…</span>` : "");
 }
-const LABEL = {k: v => KIND[v].label, x: v => FLAG[v], sg: v => "חתום: " + v};
+const LABEL = {k: v => KIND[v].label, x: v => FLAG[v], sg: v => "חתום: " + v, rg: v => "אזור: " + v};
 const label = (g, v) => LABEL[g]?.(v) ?? v;
 function active() {
   const c = GROUPS.flatMap(g => [...S.f[g]].map(v => `<button type="button" data-drop="${g}" data-v="${esc(v)}" aria-label="הסרת הסינון ${esc(label(g, v))}">${esc(label(g, v))} ✕</button>`));
@@ -251,13 +251,13 @@ function savedList() {
 }
 
 /* ---------- filters ---------- */
-const FACETS = ["k", "x", "f", "ch", "dp", "sg", "ct", "tg", "of", "ac", "po", "bo", "ar", "mt"], ORDER = {k: Object.keys(KIND), x: Object.keys(FLAG)};
+const FACETS = ["k", "x", "f", "ch", "dp", "sg", "ct", "tg", "of", "ac", "po", "bo", "ar", "mt", "rg", "pl"], ORDER = {k: Object.keys(KIND), x: Object.keys(FLAG)};
 function drawer() {
   for (const g of FACETS) {
     const n = new Map(); for (const i of R.ids) { const d = D[i]; if (pass(d, g === "x" ? null : g)) for (const v of valsOf[g](d)) n.set(v, (n.get(v) || 0) + 1); }
     for (const v of S.f[g]) if (!n.has(v)) n.set(v, 0);
     const rows = [...n].sort((a, b) => ORDER[g] ? ORDER[g].indexOf(a[0]) - ORDER[g].indexOf(b[0]) : b[1] - a[1]), box = $("#f-" + g);
-    box.innerHTML = rows.map(([v, k]) => `<label class="${k ? "" : "zero"}"><input type="checkbox" data-fg="${g}" value="${esc(v)}"${S.f[g].has(v) ? " checked" : ""}> ${esc(g === "sg" ? v : label(g, v))} <span class="n">${nf(k)}</span></label>`).join("") || `<span class="muted small">אין בתוצאות האלה</span>`;
+    box.innerHTML = rows.map(([v, k]) => `<label class="${k ? "" : "zero"}"><input type="checkbox" data-fg="${g}" value="${esc(v)}"${S.f[g].has(v) ? " checked" : ""}> ${esc(g === "sg" || g === "rg" ? v : label(g, v))} <span class="n">${nf(k)}</span></label>`).join("") || `<span class="muted small">אין בתוצאות האלה</span>`;
     if (g !== "k") box.closest("fieldset").hidden = !rows.length;
   }
   $("#f-l").innerHTML = [...S.f.l].map(v => `<label><input type="checkbox" data-fg="l" value="${esc(v)}" checked> ${esc(v)}</label>`).join("");
@@ -348,7 +348,7 @@ function side(d, i, m, sim) {
   const like = (sim?.[d.id] || []).filter(([j]) => D[j] && j !== i), toc = (m.cl || []).filter(c => c[2]);
   $("#doc-side").innerHTML = `${toc.length > 2 ? `<details class="toc" open><summary>סעיפי המסמך</summary><ol>${toc.map(c => `<li><button type="button" data-jump="${c[1]}"><b class="num">${esc(c[0])}</b> ${esc(c[2].slice(0, 90))}</button></li>`).join("")}</ol></details>` : ""}
     <dl class="facts">${row("מספר", esc(d.no || ""))}${row("מספר קודם", esc([].concat(m.old_no || []).join(", ")))}${row("הליך", esc(m.case || ""))}${row("ערכאה", picks("ct"))}${row("פרק", picks("ch"))}${row("נושא", esc((m.issues || m.sub || []).join(", ")))}${row("תחום", picks("f"))}${d.k === "ap" || d.k === "jl" ? row("סיווג במקור", picks("tg")) : ""}${row("מחלקה", picks("dp"))}${row("חתימה", picks("sg"))}${row("כתב או כתבה", esc(m.author || ""))}${row("בשם המדינה", esc(m.counsel || ""))}
-    ${row("משרד", picks("of"))}${row("תחום פעילות", picks("ac"))}${row("אוכלוסייה", picks("po"))}${row("סוג הגוף", picks("bo"))}${row("אזור", picks("ar"))}${row("תקנה תקציבית", esc([].concat(m.budget || []).join(", ")))}${row("תחילה", fmtDate(m.start))}${row("ילקוט הפרסומים", esc(m.gazette || ""))}
+    ${row("משרד", picks("of"))}${row("תחום פעילות", picks("ac"))}${row("אוכלוסייה", picks("po"))}${row("סוג הגוף", picks("bo"))}${row("אזור", picks("ar"))}${row("מקומות שנזכרים", d.pl ? valsOf.pl(d).slice(0, 12).map(v => `<button type="button" class="link" data-add="pl" data-v="${esc(v)}">${esc(v)}</button>`).join(", ") + (d.pl.length > 12 ? ` ועוד ${d.pl.length - 12}` : "") : "")}${row("תקנה תקציבית", esc([].concat(m.budget || []).join(", ")))}${row("תחילה", fmtDate(m.start))}${row("ילקוט הפרסומים", esc(m.gazette || ""))}
     ${row("להערות עד", fmtDate(d.un))}${row("הערות שנרשמו", d.k === "me" && d.nt ? nf(d.nt) : "")}${row("פרסום ראשון", fmtDate(m.first))}${row("עדכונים", ups.length ? ups.slice(0, 12).map(fmtDate).join(", ") + (ups.length > 12 ? "…" : "") : "")}${row("עמודים", m.pages ? nf(m.pages) : "")}</dl>
     ${box("ההנחיה שבאה במקומה", (m.newer || []).map(j => li(j)))}${box("הנוסח ההיסטורי של ההנחיה", (m.older || []).map(j => li(j)))}
     ${box("הנחיות שהמסמך מפנה אליהן", (m.gl || []).slice(0, 8).map(j => li(j)))}${box(`מי מפנה להנחיה הזאת${(m.by || []).length > 6 ? ` (${nf(m.by.length)})` : ""}`, (m.by || []).slice(0, 6).map(j => li(j)))}
@@ -359,17 +359,18 @@ function side(d, i, m, sim) {
 function closeDoc() { const d = $("#doc"); if (d.open) d.close(); }
 
 /* ---------- views and address ---------- */
-const VIEWS = ["search", "guides", "support", "memos", "court", "links", "trends", "body", "about", "quality"], started = {}, api = {};
+const VIEWS = ["search", "guides", "support", "memos", "court", "links", "trends", "analysis", "body", "about", "quality"], started = {}, api = {};
 let quiet = false;
 const ctx = {get D() { return D; }, get V() { return V; }, byId, valsOf, open, openDoc, li, chip, metaLine, badges, addFilter, setView, ask, year, goTo, toast, isCurrent: v => S.view === v, setParam: v => { S.p = v; sync(); }, get param() { return S.p; }};
 const BOOT = {
-  guides: () => import("./guides.js?v=1").then(m => m.start(ctx)),
-  support: () => import("./support.js?v=1").then(m => m.start(ctx)),
-  memos: () => import("./memos.js?v=1").then(m => m.start(ctx)),
-  court: () => import("./court.js?v=1").then(m => m.start(ctx)),
-  links: () => import("./links.js?v=1").then(m => { api.links = m; return m.start(ctx); }),
-  trends: () => import("./trends.js?v=1").then(m => m.start(ctx)),
-  quality: () => import("./quality.js?v=1").then(m => m.start(ctx)),
+  guides: () => import("./guides.js?v=2").then(m => m.start(ctx)),
+  support: () => import("./support.js?v=2").then(m => m.start(ctx)),
+  memos: () => import("./memos.js?v=2").then(m => m.start(ctx)),
+  court: () => import("./court.js?v=2").then(m => m.start(ctx)),
+  links: () => import("./links.js?v=2").then(m => { api.links = m; return m.start(ctx); }),
+  trends: () => import("./trends.js?v=2").then(m => m.start(ctx)),
+  analysis: () => import("./analysis.js?v=2").then(m => { api.analysis = m; return m.start(ctx); }),
+  quality: () => import("./quality.js?v=2").then(m => m.start(ctx)),
   about: async () => { const r = await fetch(`media/ariel-nevo-logo.svg?${REL}`); if (r.ok) $("#an-logo").innerHTML = await r.text(); },
 };
 function setView(v, {push = true, param = null} = {}) {
@@ -380,6 +381,7 @@ function setView(v, {push = true, param = null} = {}) {
   menu(false); reveal();
   if (BOOT[v] && !started[v]) started[v] = BOOT[v]().then(() => reveal(), e => { console.error(e); started[v] = null; toast("הלשונית לא נטענה. נסו שוב בעוד רגע."); });
   else if (v === "links" && S.p) started.links.then(() => api.links?.pick(S.p));
+  else if (v === "analysis") started.analysis.then(() => api.analysis?.show(S.p));
   return started[v] || Promise.resolve();
 }
 function menu(on) { $("#nav").classList.toggle("open", on); $("#menu").setAttribute("aria-expanded", on); }
@@ -418,6 +420,7 @@ function ask(q, mode, f) {
 }
 function addFilter(f, {only = false} = {}) {                 // only: instead of the current search, not on top of it
   if (only) { reset(); S.q = ""; $("#q").value = ""; }
+  if (f.y) [S.y0, S.y1] = f.y;
   for (const [g, vs] of Object.entries(f)) if (S.f[g]) for (const v of vs) S.f[g].add(v);
   closeDoc(); if (S.view !== "search") setView("search"); sync(true);
   if (only) search().then(toResults); else refilter().then(toResults);

@@ -11,3 +11,4 @@ tokenizers==0.23.3
 scipy>=1.14
 fonttools
 openpyxl
+shapely==2.2.0

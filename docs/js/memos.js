@@ -1,6 +1,6 @@
 /* Legislation in the making: what is open for comments today, and how the stream has changed over the years. */
-import {$, $$, esc, nf, many, load, fmtDate, daysTo} from "./util.js?v=1";
-import {columns, legend, table, responsive} from "./charts.js?v=1";
+import {$, $$, esc, nf, many, load, fmtDate, daysTo} from "./util.js?v=2";
+import {columns, legend, table, responsive} from "./charts.js?v=2";
 const SITE = `<a href="https://www.tazkirim.gov.il" target="_blank" rel="noopener">באתר החקיקה הממשלתי</a>`;
 export async function start(c) {
   const st = await load("stats.json"), L = c.D.filter(d => d.k === "me").sort((a, b) => b.d.localeCompare(a.d)), V = c.V; let type = "", n = 12, year = "", law = "";

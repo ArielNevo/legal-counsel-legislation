@@ -1,5 +1,5 @@
 /* Small helpers shared by every view. */
-export const REL = "v=1";                                   // bumped on each release by scripts/bump_release.py
+export const REL = "v=2";                                   // bumped on each release by scripts/bump_release.py
 export const $ = (s, el = document) => el.querySelector(s);
 export const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));

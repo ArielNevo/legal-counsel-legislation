@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="js/release.js?v=1"></script>
+<script src="js/release.js?v=2"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ייעוץ וחקיקה, מאגר פתוח</title>
 <meta name="description" content="חיפוש אחד בחוות הדעת, בהנחיות היועצת המשפטית לממשלה, בעמדות שהוגשו לבתי המשפט, במבחני התמיכה ובתזכירי החוק שפורסמו. פרויקט של יחידת ה־CDO במשרד המשפטים.">
@@ -21,7 +21,7 @@
 <link rel="icon" href="media/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/frank-hebrew.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=1">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 113.6 2.2c-.8.4-1.1.9-1.1 1.8M12 17h.01"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-hands" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.6A3.9 3.9 0 0112 8a3.9 3.9 0 017 2.4C19 15.600 12 20 12 20z"/></symbol><symbol id="i-scales" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M5 7l-2.500 6a2.700 2.700 0 005 0L5 7zM19 7l-2.500 6a2.700 2.700 0 005 0L19 7z"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-1.600-5-2-8-2v14c3 0 6 .4 8 2 2-1.600 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4M13 20h7"/></symbol></svg>
@@ -41,6 +41,7 @@
       <button type="button" data-view="court">עמדות בבתי המשפט</button>
       <button type="button" data-view="links">מפת הידע</button>
       <button type="button" data-view="trends">מגמות</button>
+      <button type="button" data-view="analysis">ניתוחים ומפה</button>
       <button type="button" data-view="body">מי זה ייעוץ וחקיקה</button>
       <button type="button" data-view="about">על המאגר</button>
       <button type="button" data-view="quality">איכות הנתונים</button>
@@ -115,6 +116,17 @@
           <button type="button" class="start" data-view="memos"><span class="ico"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg></span><small>כל מי שחקיקה נוגעת לו</small><b>על מה אפשר להעיר עכשיו, ועד מתי?</b><span class="how">תזכירים וטיוטות שפתוחים לציבור, ותזכורת ליומן</span><span class="go">להתחיל כאן ←</span></button>
           <button type="button" class="start" data-view="guides"><span class="ico"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><small>עובדות ועובדי ציבור</small><b>מה ההנחיה אומרת, ומה היה בה קודם?</b><span class="how">קובץ ההנחיות לפי פרקים, קישור לכל סעיף והנוסח ההיסטורי</span><span class="go">להתחיל כאן ←</span></button>
           <button type="button" class="start" data-view="court"><span class="ico"><svg class="ic" aria-hidden="true"><use href="#i-scales"/></svg></span><small>עורכי דין, חוקרות וחוקרים</small><b>מה נטען בשם היועצת, ומה קבע בית המשפט?</b><span class="how">השאלה, העמדה ופסק הדין, כשהוא פורסם יחד איתה</span><span class="go">להתחיל כאן ←</span></button>
+        </div>
+      </section>
+
+      <section class="sec" aria-labelledby="res-t">
+        <h2 id="res-t">כלים למחקר</h2>
+        <p>סופרים, משווים ומורידים את הנתונים, ופותחים את המסמכים שמאחורי כל מספר.</p>
+        <div class="starts res">
+          <a class="start" href="#view=analysis"><b>ניתוח לפי בחירה</b><span class="how">בוחרים שני היבטים, למשל תחום ומשרד, ומקבלים טבלה</span></a>
+          <a class="start" href="#view=analysis&amp;p=tool%3Dcompare"><b>השוואה בין שתי קבוצות</b><span class="how">שני תחומים, שני אזורים או שני עשורים זה מול זה</span></a>
+          <a class="start" href="#view=analysis&amp;p=tool%3Dmap"><b>מפת הארץ</b><span class="how">אילו יישובים ואזורים נזכרים במסמכים</span></a>
+          <a class="start" href="#view=analysis&amp;p=tool%3Dfindings"><b>תובנות מהנתונים</b><span class="how">מה המספרים מראים, ומה הם לא מוכיחים</span></a>
         </div>
       </section>
 
@@ -303,6 +315,19 @@
   </div>
 </section>
 
+<!-- ======================= ANALYSIS ======================= -->
+<section id="view-analysis" class="view" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">ניתוחים ומפה</span></nav>
+      <p class="kicker">כלים למחקר</p>
+      <h1>בוחרים מה לבדוק, ורואים את המסמכים שמאחורי כל מספר</h1>
+      <p class="lede">ניתוח לפי כל היבט, השוואה בין קבוצות, מפת הארץ, תובנות שחושבו מהנתונים וטבלה להורדה.</p>
+    </div>
+    <div id="analysis"><div class="skeleton"></div></div>
+  </div>
+</section>
+
 <!-- ======================= THE BODY ======================= -->
 <section id="view-body" class="view" hidden>
   <div class="cm-hero"><div class="cm-art" aria-hidden="true"></div>
@@ -484,7 +509,9 @@
     <fieldset><legend>תחום הפעילות הנתמכת</legend><div id="f-ac" class="facet scroll"></div></fieldset>
     <fieldset><legend>אוכלוסייה</legend><div id="f-po" class="facet scroll"></div></fieldset>
     <fieldset><legend>סוג הגוף הנתמך</legend><div id="f-bo" class="facet scroll"></div></fieldset>
-    <fieldset><legend>אזור</legend><div id="f-ar" class="facet scroll"></div></fieldset>
+    <fieldset><legend>אזור שמבחן התמיכה מתייחס אליו</legend><div id="f-ar" class="facet scroll"></div></fieldset>
+    <fieldset><legend>אזור בארץ שנזכר במסמך</legend><div id="f-rg" class="facet"></div></fieldset>
+    <fieldset><legend>יישוב או רשות שנזכרים במסמך</legend><div id="f-pl" class="facet scroll"></div></fieldset>
     <fieldset><legend>תזכיר או טיוטה</legend><div id="f-mt" class="facet"></div></fieldset>
     <div class="drawer-foot"><button class="btn primary" type="button" data-close-drawer id="show-results">הצגת התוצאות</button><button class="btn" type="button" id="clear">ניקוי הכול</button></div>
   </div>
@@ -521,6 +548,7 @@
       <section class="g-tips"><h3>כדאי לדעת</h3>
         <ul>
           <li>הציורים מסננים לפי תחום, והמספרים שמתחתם לפי סוג המסמך.</li>
+          <li>בכפתור "סינון" אפשר לבחור גם אזור בארץ, יישוב או רשות שנזכרים במסמך.</li>
           <li>"שמירת החיפוש" שומרת אותו בדפדפן הזה בלבד. הכתובת בדפדפן כוללת את החיפוש, את הסינון ואת המסמך הפתוח, ואפשר לשלוח אותה.</li>
           <li>בתוך מסמך פתוח יש שורת חיפוש משלו, ו־Enter עובר בין ההופעות.</li>
           <li>החיפוש נעשה כולו בדפדפן. השאלות שלכם לא נשלחות אלינו ולא נשמרות אצלנו.</li>
@@ -569,6 +597,6 @@
     </a>
   </div>
 </footer>
-<script type="module" src="js/main.js?v=1"></script>
+<script type="module" src="js/main.js?v=2"></script>
 </body>
 </html>
