@@ -1,0 +1,1438 @@
+{
+"total": 84,
+"api": "LegalOpinions/SearchOpinions",
+"results": [
+{
+"Data": {
+"Title": "זיקות פוליטיות לשרי מפלגות ש\"ס ויהדות התורה",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "גיל לימון, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- מינהלי)",
+"OpinionDate": "2026-05-14T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/92ONByw3KRhMg+0Cg96CuXtXGQGKbkIXH1mZFpWMTd4=",
+"DisplayName": "זיקה פוליטית לשרי שס ויהדות התורה - מכתב ליועמשים",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "חוות דעת בענין הצעת החלטה לתיקון תקנון עבודת הממשלה",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "גיל לימון, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- מינהלי)",
+"OpinionDate": "2026-01-25T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/92ONByw3KRhMg+0Cg96CueE2ne5nxRpuxfGEpNqROD0=",
+"DisplayName": "חוות דעת בענין הצעת החלטה לתיקון תקנון עבודת הממשלה - 25.1.26",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "חוות דעת אצילת סמכות",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "גיל לימון, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- מנהלי)",
+"OpinionDate": "2025-12-29T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/92ONByw3KRhMg+0Cg96CufAkcyFjyN6DQEStJSey5xM=",
+"DisplayName": "חוות דעת אצילת סמכות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הצעת מחליטים בנושא \"סגירת תחנת השידור הצבאית 'גלי צה\"ל' \"",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "גיל לימון, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- מינהלי), אביטל סומפולינסקי, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- חוקתי)",
+"OpinionDate": "2025-12-22T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/92ONByw3KRhMg+0Cg96CuR6n59btGo0PWmfMR8TOpio=",
+"DisplayName": "חוות דעת משנים בעניין הצעת מחליטים בנושא סגירת גלי צהל",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הצעת חוק שירות ביטחון )תיקון מס' 26 ( )שילוב תלמידי ישיבות(, התשפ\"ו - 202",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "גיל לימון, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- מינהלי), אביטל סומפולינסקי, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- חוקתי)",
+"OpinionDate": "2025-12-10T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/92ONByw3KRhMg+0Cg96CuUwLQCIhOnICfS1zxWLLiiU=",
+"DisplayName": "חוות דעת משנים - חוק הגיוס - 10.12.25",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "חוות דעת בנושא הרכב קטוע וחסר בגופים מינהליים קולגיאליים",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "ד\"ר גיל לימון, המשנה ליועצת (משפט ציבורי- מנהלי)",
+"OpinionDate": "2025-06-24T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/iQY9bUspMxHsxCuwk0axkjaz3tyXndCMGGaZ6kfrb6A=",
+"DisplayName": "הרכב קטוע והרכב חסר בגופים מינהליים קולגיאליים",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "חוות דעת העוסקת בשאלה של היקף חובת הגילוי ותום הלב במשא ומתן בקשר לעסקאות התחדשות עירונית שבין יזם לבעל דירה העונה להגדרת קשיש או בעל זכאות ייחודית אחרת",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "עו\"ד כרמית יוליס",
+"OpinionDate": "2024-09-25T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/iQY9bUspMxHsxCuwk0axkj9ox+OCcZllGzN4r1Oxiss=",
+"DisplayName": "חוות דעת בנושא חובת הגילוי ותום הלב במשא ומתן בעסקאות התחדשות עירונית",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "תחולת התיקון בהגדרת \"קשיש\" בחוק פינוי ובינוי",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "עו\"ד כרמית יוליס",
+"OpinionDate": "2024-05-08T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/iQY9bUspMxHsxCuwk0axkrD~xdkLuT8Qo4RycEtSuV4=",
+"DisplayName": "חוות דעת בנושא תחולת התיקון בהגדרת קשיש בחוק פינוי ובינוי",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "סיכום דיון בנושא הוראת בעלות אחודה בתכניות לטובת בנייני דיור להשכרה",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "אין גורם חותם (סיכום דיון)",
+"OpinionDate": "2024-01-09T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/eqa5xQ7aCGdfVw5vc9TwC9PT3g4lTK7ceylWFzN+ono=",
+"DisplayName": "הוראת בעלות אחודה בתכניות לטובת בנייני דיור להשכרה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "העברת מידע בין גופים ציבוריים בנסיבות הקשורות לאירועי החירום הנוכחיים",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "אביטל סומפולינסקי, עו\"ד, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- חוקתי)",
+"OpinionDate": "2023-12-20T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/eqa5xQ7aCGdfVw5vc9TwC7GUJvoQrYThbp6yXMoNtJQ=",
+"DisplayName": "העברת מידע בין גופים ציבוריים בנסיבות הקשורות לאירועי החירום הנוכחיים מונגש",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "שימוש בתכנים מוגנים בזכויות יוצרים לצורך הסברה במלחמת חרבות ברזל",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "עו\"ד ד\"ר ליטל הלמן",
+"OpinionDate": "2023-11-12T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/iQY9bUspMxHsxCuwk0axkka7E11BDHofhS0HbgZhHOM=",
+"DisplayName": "שימוש בתכנים מוגנים בזכויות יוצרים לצורך הסברה במלחמת חרבות ברזל",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הסדרת אופן קביעת מצלמות לפי חוק אוויר נקי, התשס\"ח-2008",
+"Signatory": "עו\"ד אביטל סומפולינסקי, המשנה ליועצת המשפטית לממשלה",
+"OpinionDate": "2023-08-29T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/92ONByw3KRhMg+0Cg96CuVqPWtxAs0XCMaCgGofNek0=",
+"DisplayName": "מענה לפנייה בנושא הסדרת אופן קביעת מצלמות לפי חוק אוויר נקי אביטל",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מענה לממשלה - מדיניות בנושא הפגנות",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "אביטל סומפולינסקי, עו\"ד, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- חוקתי)",
+"OpinionDate": "2023-07-16T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4Rmb7i208PHvfK5HHOr0+jrc=",
+"DisplayName": "מענה לממשלה - מדיניות בנושא הפגנות 16.7 מונגש",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הפגנות בנמל התעופה בן גוריון",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "אביטל סומפולינסקי, עו\"ד, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- חוקתי)",
+"OpinionDate": "2023-07-11T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4RurmulEQyWRahQQfNPmBoc8=",
+"DisplayName": "הפגנות בנמל התעופה בן גוריון מונגש",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "התייחסות היועצת המשפטית לממשלה לטיוטת תזכיר חוק-יסוד: השפיטה",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי",
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "גלי בהרב-מיארה, היועצת המשפטית לממשלה",
+"OpinionDate": "2023-07-02T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/V4~BNNLO+X+6YcfsUWL7Q~xFsTyBTsy1Z07yKar7rpY=",
+"DisplayName": "legal-opinions_law-drat",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "עקרונות חוקתיים בעיבוד מידע אישי בגופים ציבוריים ובשירות הביטחון הכללי בפרט",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "היועצת המשפטית לממשלה, הגב' גלי בהרב - מיארה",
+"OpinionDate": "2023-06-13T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/YXiL7WqTTyTKB+Q3xTMmT6t~7mwjBPaC+QAlNQEjKDU=",
+"DisplayName": "עקרונות חוקתיים בעיבוד מידע אישי בגופים ציבוריים ובשירות הביטחון הכללי בפרט מונגש",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "נספחים להתייחסות היועצת המשפטית לממשלה לטיוטת תזכיר חוק-יסוד: השפיטה",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי",
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "",
+"OpinionDate": "2023-02-02T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/V4~BNNLO+X+6YcfsUWL7QwcIYDHzUdJxJlZtdemShbI=",
+"DisplayName": "נספחים נוספים להתייחסות היועצת המשפטית",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "תוקפם של הליכי שיתוף בהתקנת תקנות (התייעצות, אישור או הסכמה) לאחר התחלפות הגורם המשתתף",
+"Departments": [
+"המחלקה לניהול ותפקידים מיוחדים"
+],
+"Signatory": "שרון אפק, מנהל מערך ייעוץ וחקיקה",
+"OpinionDate": "2023-01-17T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/V4~BNNLO+X+6YcfsUWL7Qx6tJAe3w8vhldEKXlVSv3g=",
+"DisplayName": "תוקפם של הליכי שיתוף בהתקנת תקנות לאחר התחלפות הגורם המשתתף",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מכתב לשרי הממשלה בעניין הגברת הייצוג ההולם בדרג מנכ\"לים ובמשרדי הממשלה",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "אביטל סומפולינסקי, עו\"ד, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- חוקתי)",
+"OpinionDate": "2023-01-02T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/V4~BNNLO+X+6YcfsUWL7Q83zKNznAQGQi9mxJkoLjfc=",
+"DisplayName": "הגברת הייצוג ההולם בדרג מנכלים ובמשרדי הממשלה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "חוות דעת: שימושים בתכנים מוגנים בזכויות יוצרים לצורך למידת מכונה",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "עו\"ד ד\"ר ליטל הלמן",
+"OpinionDate": "2022-12-18T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/iQY9bUspMxHsxCuwk0axksRmFJnj8ce6mvN~JbujKQI=",
+"DisplayName": "חוות דעת- שימושים בתכנים מוגנים בזכויות יוצרים לצורך למידת מכונה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הצעת החלטה בעניין איפוס פליטות פחמן נטו עד לשנת 2050",
+"Departments": [
+"המחלקה למשפט כלכלי",
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "גיל לימון (משנה ליועצת המשפטית לממשלה, מנהלי), מאיר לוין (משנה ליועצת המשפטית לממשלה, כלכלי)",
+"OpinionDate": "2022-10-23T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/V4~BNNLO+X+6YcfsUWL7Q19Zc6134Km0beWn+SWKJpM=",
+"DisplayName": "הצעת החלטה בעניין איפוס פליטות פחמן נטו עד לשנת 2050",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "חתימה על הסכם לתיחום הגבול הימי הצפוני",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי",
+"המחלקה למשפט בין-לאומי",
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "גיל-עד נעם, גיל לימון ואביטל סומפולינסקי",
+"OpinionDate": "2022-10-11T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/V4~BNNLO+X+6YcfsUWL7Q7xoKuuSEvV4GYf6ADD2Kyo=",
+"DisplayName": "חתימה על הסכם לתיחום הגבול הימי הצפוני",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "קרקעות מסוג מתרוכה בתוכניות איחוד וחלוקה",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "עליזה קן, מנהלת מחלקה (קניין- ייעוץ וחקיקה)",
+"OpinionDate": "2022-09-28T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/eqa5xQ7aCGdfVw5vc9TwC3t6iRfq~AwCpGMFJJy5e2E=",
+"DisplayName": "חוות דעת בנושא - קרקעות מסוג מתרוכה בתכניות לאיחוד וחלוקה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "תיקון תקנות הגנת הצומח- תקופת בחירות- פרפרזה",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "אור מלכי",
+"OpinionDate": "2022-09-19T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtuDubwwP1dhuY9umkxSUILE=",
+"DisplayName": "תיקון תקנות הגנת הצומח- תקופת בחירות- פרפרזה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הקמת היישוב חנון בתקופת בחירות (המענה לעו\"ד שפיר)",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי",
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "",
+"OpinionDate": "2022-08-15T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtqxYN7XrOaNMOlS1KaEgc+s=",
+"DisplayName": "הקמת היישוב חנון בתקופת בחירות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מינוי מפקד תחנת גלי צה\"ל בתקופת בחירות",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "יונתן קרמר",
+"OpinionDate": "2022-08-12T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtvP7uFowiZUK~VBxeTBp3zM=",
+"DisplayName": "מינוי מפקד תחנת גלי צהל בתקופת בחירות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הכרזה על מתחמים מועדפים לדיור בתקופת בחירות (המענה לעו\"ד גלעד שר)",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "",
+"OpinionDate": "2022-08-07T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtlcxSaMfCSXz0yFdRuMW2Uk=",
+"DisplayName": "הכרזה על מתחמים מועדפים לדיור בתקופת בחירות (המענה לעוד גלעד שר)",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "קידום התיקון להיתר מתווה קיצורי תורנויות הרופאים בתקופת בחירות",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "אביטל סומפולינסקי, עו\"ד, המשנה ליועצת המשפטית לממשלה (משפט ציבורי- חוקתי)",
+"OpinionDate": "2022-07-31T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtsahJEUKw+rVToirOvlx65U=",
+"DisplayName": "קידום התיקון להיתר מתווה קיצורי תורנויות הרופאים בתקופת בחירות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מינוי ראש המטה הכללי של צה\"ל בתקופת בחירות.",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "גלי בהרב-מיארה, היועצת המשפטית לממשלה",
+"OpinionDate": "2022-07-14T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtiBM4282wMWfEztNuUwZbQY=",
+"DisplayName": "מינוי ראש המטה הכללי של צהל בתקופת בחירות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "עיקרי חוו\"ד על חיוב מפעלי ים המלח בדמי מים, לפי חוק המים התשי\"ט, עבור הפקת מי בארות בזיכיון ים המלח",
+"Departments": [
+"המחלקה למשפט כלכלי"
+],
+"Signatory": "עו\"ד עדי ליברוס",
+"OpinionDate": "2022-06-22T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtrHL6TrJFmxbRiBZXlYp5ZE=",
+"DisplayName": "עיקרי חוות הדעת המשפטית של משרד המשפטים בנושא חיוב מפעלי ים המלח בעמ בתשלום דמי מים לפי חוק המים התשיט-1959, עבור הפקת מי בארות בתחום זיכיון ים המלח",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מניעת שירותים ממשלתיים מאדם הנוהג באופן בלתי הולם כלפי הרשות המנהלית ועובדיה",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "שרה גולד",
+"OpinionDate": "2022-05-02T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtuSaL2+4cyLsC~yQGyvTntw=",
+"DisplayName": "מניעת שירותים ממשלתיים מאדם הנוהג באופן בלתי הולם כלפי הרשות המנהלית ועובדיה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "חוות דעת בעניין שינוי תחומי שיפוט בין מעלות תרשיחא לכפר ורדים (הטבות מס)  - פרפרזה",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "הגר סלקטר",
+"OpinionDate": "2022-03-10T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtpE7Zn5J3aqp8wobs+LUsOY=",
+"DisplayName": "חוות דעת בעניין שינוי תחומי שיפוט בין מעלות תרשיחא לכפר ורדים (הטבות מס)  - פרפרזה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "עדכון מדיניות האכיפה של עבירות תכנון ובניה בחברה הבדואית בנגב והמלצות בתחום התכנון",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "כרמית יוליס, המשנה ליועצת המשפטית לממשלה (משפט אזרחי).",
+"OpinionDate": "2022-02-27T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/+IV7jU5wF0q33Iy6LwZCtq3sSk5ET5NBtNYD1~mbvSc=",
+"DisplayName": "עדכון מדיניות האכיפה של עבירות תכנון ובניה בחברה הבדואית בנגב והמלצות בתחום התכנון",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פגמים חוקתיים במאגר נתוני התקשורת של שירות הביטחון הכללי",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "נטע קניגשטיין",
+"OpinionDate": "2022-01-20T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxOGJZqH~6pHG9V5oW8521vE=",
+"DisplayName": "פגמים חוקתיים במאגר נתוני התקשורת של שירות הביטחון הכללי",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "חיפוש בטלפון נייד או מחשב בהליך חדלות פירעון או פשיטת רגל",
+"Departments": [
+"המחלקה למשפט כלכלי"
+],
+"Signatory": "מאיר לוין, המשנה ליועצת המשפטית לממשלה (משפט כלכלי)",
+"OpinionDate": "2021-12-01T14:41:14+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/0lVHsBvmuBp+Q3Pq+0uwcRK29~1zKLPkwwuPrYO+axM=",
+"DisplayName": "",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מסמכי מדיניות במוסדות התכנון בהליכי תכנון ורישוי",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "ארז קמיניץ",
+"OpinionDate": "2021-10-19T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxCs6KBGzQMlPcE0eOHiPTN4=",
+"DisplayName": "מסמכי מדיניות במוסדות התכנון בהליכי תכנון ורישוי",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הפיקוח על ההקדשות הדתיים",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "רועי כהן",
+"OpinionDate": "2021-10-14T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxFF6uExmB6hLjjM5XOMkjpI=",
+"DisplayName": "הפיקוח על ההקדשות הדתיים",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "תחולת סעיף 24 לחוק שירותי תשלום, התשע\"ט- 2019 בנסיבות של התחזות",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "רני נויבואר, לירון מאוטנר-לוגסי",
+"OpinionDate": "2021-09-30T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxBXV5W41iAv3Gd1FdZYEVuM=",
+"DisplayName": "תחולת סעיף 24 לחוק שירותי תשלום, התשעט- 2019 בנסיבות של התחזות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הגבלות על הגישה לחוף ארגמן בעיר עכו",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "נעמה רוט",
+"OpinionDate": "2021-09-12T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxJXenOdJPSsnLnHGzrHPEtw=",
+"DisplayName": "הגבלות על הגישה לחוף ארגמן בעיר עכו",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פרשנות המונח \"זיקה פוליטית\" במינויים ב\"שלטון המקומי\" - ממוזג",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "דני חורין",
+"OpinionDate": "2021-08-31T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxBrl2aOoqP2g9V8Cxpza084=",
+"DisplayName": "פרשנות המונח זיקה פוליטית במינויים בשלטון המקומי - ממוזג",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פניה ליועמ\"שים בנוגע לאופן יישום חוק חופש המידע על הערות הציבור באתר החקיקה הממשלתי",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "עדית ריס",
+"OpinionDate": "2021-08-26T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxEMn8nqt1D~59Ov7NOVlko0=",
+"DisplayName": "פניה ליועמשים בנוגע לאופן יישום חוק חופש המידע על הערות הציבור באתר החקיקה הממשלתי",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מכתב למזכיר הממשלה בנושא השלמת תקופת שירות לפי חוק שירות הקבע בצה\"ל (גמלאות) \"הגדלות הרמטכ\"ל\".",
+"Departments": [
+"המחלקה לניהול ותפקידים מיוחדים"
+],
+"Signatory": "רז נזרי",
+"OpinionDate": "2021-08-20T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxD54qVLfpmwK83zj69WI9xo=",
+"DisplayName": "מכתב למזכיר הממשלה בנושא כ לסדר יום הממשלה - (השלמת תקופת שירות לפי חוק שירות הקבע בצבא הגנה לישראל (גמלאות) הגדלות הרמטכל)",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "אמות מידה לפרסום יזום של חוות דעת משפטיות",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "אביחי מנדלבליט",
+"OpinionDate": "2021-08-05T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxEsfwNpyxiPl2TdVQoEGj04=",
+"DisplayName": "אמות מידה לפרסום יזום של חוות דעת משפטיות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הפרדה מגדרית בתכנית \"תנופה\" לשילוב חרדים בשירות המדינה",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "קרן דהרי - בן-נון",
+"OpinionDate": "2021-07-29T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/lcDnXmelPO+sDH~Vi5zgxJBA6EFFkF0iq6+qxEliBwc=",
+"DisplayName": "הפרדה מגדרית בתכנית תנופה לשילוב חרדים בשירות המדינה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "דוח הצוות הבין-משרדי לבחינת חלופות לעונש המאסר",
+"Departments": [
+"המחלקה למשפט פלילי"
+],
+"Signatory": "עמית מררי",
+"OpinionDate": "2021-07-01T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwrinl4qU4FBJN77uYvhPysT5c=",
+"DisplayName": "דוח הצוות הבין-משרדי לבחינת חלופות לעונש המאסר",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מכתב לשרי הממשלה בעניין הגברת הייצוג ההולם בדרג מנכ\"לים ובמשרדי הממשלה",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "רז נזרי",
+"OpinionDate": "2021-06-14T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwrinnOyPTwWKpO8jnnB1zVoXU=",
+"DisplayName": "מכתב לשרי הממשלה בעניין הגברת הייצוג ההולם בדרג מנכלים ובמשרדי הממשלה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הקלות מתכנית מתאר כוללנית",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "ארז קמיניץ",
+"OpinionDate": "2021-05-18T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwrikAtbb99zitnpX7MRk014ao=",
+"DisplayName": "הקלות מתכנית מתאר כוללנית",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הקמת ועדת חקירה ממלכתית לחקר מותם של 45 ממשתתפי הילולת רשבי במירון בלג בעומר התשפ\"א",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "אביחי מנדלבליט",
+"OpinionDate": "2021-05-03T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwriqRuWP0ur6GrSmu5ktcfF4s=",
+"DisplayName": "הקמת ועדת חקירה ממלכתית לחקר מותם של 45 ממשתתפי הילולת רשבי במירון בלג בעומר התשפא",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "תיקון 4 לחוק חדלות פירעון - פרשנות הוראות בחוקים: ניירות ערך; הסכמים בנכסים פיננסיים ומערכות תשלומים",
+"Departments": [
+"המחלקה למשפט כלכלי"
+],
+"Signatory": "מאיר לוין, המשנה ליועצת המשפטית לממשלה - משפט כלכלי.",
+"OpinionDate": "2021-04-27T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwrinuwXqerPP49wjeYR31Z0rA=",
+"DisplayName": "תיקון 4 לחוק חדלות פירעון - פרשנות הוראות בחוק ניירות ערך; בחוק הסכמים בנכסים פיננסיים; ובחוק מערכות תשלומים - ממוזג",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "כינוס ועדות שרים סטטוריות בהן חבר שר משפטים",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "אביחי מנדלבליט",
+"OpinionDate": "2021-04-13T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwrithWMKmOHsa6eJ6udK5a90k=",
+"DisplayName": "כינוס ועדות שרים סטטוריות בהן חבר שר משפטים",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מענה לפנייה בעניין חיוב חיסונים למורים ועובדי הוראה",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "רז נזרי",
+"OpinionDate": "2021-02-11T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwrikAvTWbnrjpMDCmzymtZnoY=",
+"DisplayName": "מענה לפנייה בעניין חיוב חיסונים למורים ועובדי הוראה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פרשנות עקרון הפריטטיות לפי סעיף 13א(ד) לחוק יסוד: הממשלה",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "אביחי מנדלבליט",
+"OpinionDate": "2021-02-07T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwriraGKhAtWbr07D~ou+kQRyM=",
+"DisplayName": "פרשנות עקרון הפריטטיות לפי סעיף 13א ד לחוק יסוד הממשלה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "סיכום דיון בנושא פרסום הנחיות מינהליות",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "חיליק מרצ'ק",
+"OpinionDate": "2021-01-26T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwrirmrAkJHs8hTvUJ2bf~uYsI=",
+"DisplayName": "סיכום דיון בנושא פרסום הנחיות מינהליות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מסירת שמותיהם של עובדים בשירות הציבורי במענה לבקשות חופש מידע",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "חיליק מרצ'ק",
+"OpinionDate": "2021-01-17T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/3e4xPyqZX3lvHneCuhwrijf3GW7ONwGYJOVrMa4kyYE=",
+"DisplayName": "מסירת שמותיהם של עובדים בשירות הציבורי במענה לבקשות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "נבחרת הדירקטורים - הליך מינויים של דירקטורים בחברות ממשלתיות",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "דנה זילבר",
+"OpinionDate": "2020-12-14T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnEMhhXyhO+pYVP3bed5XF1yg=",
+"DisplayName": "נבחרת הדירקטורים - הליך מינויים של דירקטורים בחברות ממשלתיות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פרסום בערוץ היוטיוב של תאגיד השידור הישראלי",
+"Departments": [
+"המחלקה למשפט כלכלי"
+],
+"Signatory": "עידית מועלם",
+"OpinionDate": "2020-10-29T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnEAzuRmP7S~H0okAQuSDZTc4=",
+"DisplayName": "פרסום בערוץ היוטיוב של תאגיד השידור הישראלי",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "תחולת חוק שירות המדינה (משמעת) על עובדי תאגיד השידור הציבורי הישראלי",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "אהוד לנדאו",
+"OpinionDate": "2020-10-25T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnELEJ2DHHi+9lTdHpWxCnn3c=",
+"DisplayName": "תחולת חוק שירות המדינה משמעת על עובדי תאגיד השידור הציבורי הישראלי",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הבהרות בעניין מתווה משרד המשפטים בעניין השפעת הקורונה על חוזים בענף גני הילדים הפרטיים",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "רני נויבואר",
+"OpinionDate": "2020-10-19T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnEFxVPSlIxjkKR5UnDwAL5R8=",
+"DisplayName": "הבהרות בעניין מתווה משרד המשפטים בעניין השפעת הקורונה על חוזים בענף גני הילדים הפרטיים",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "דוח ועדת המשנה של הוועדה הבין-משרדית לטיפול בהתמודדות כוחות האכיפה והביטחון מול אנשים עם מוגבלויות",
+"Departments": [
+"המחלקה למשפט פלילי"
+],
+"Signatory": "יפעת רווה",
+"OpinionDate": "2020-10-12T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnENEB7GF0aWXD1nXMFrGSNPY=",
+"DisplayName": "דוח ועדת המשנה של הוועדה הבין-משרדית לטיפול בהתמודדות כוחות האכיפה והביטחון מול אנשים עם מוגבלויות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פרשנות סעיף 3ד לפקודת זכות יוצרים, 1924",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "עו\"ד אילת פלדמן",
+"OpinionDate": "2020-09-10T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/iQY9bUspMxHsxCuwk0axksFdh1XqglQGA+mmZ4ehtZU=",
+"DisplayName": "גמול קלטות - פרשנות הפקודה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "זכות הווטו של נובל במאגר תמר",
+"Departments": [
+"המחלקה למשפט כלכלי"
+],
+"Signatory": "המשנה ליועצת המשפטית, משפט כלכלי, מאיר לוין.",
+"OpinionDate": "2020-09-06T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnEKzw3qagnwDY9GPQuBKMDOY=",
+"DisplayName": "זכות הווטו של נובל במאגר תמר",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מענה לפנייה בעניין חוק סמכויות מיוחדות להתמודדות עם נגיף הקורונה החדש (הוראת שעה), התש\"ף-2020",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "רז נזרי",
+"OpinionDate": "2020-09-04T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnEHzUI04OAoEUYSGLRFzn8IM=",
+"DisplayName": "מענה לפנייה בעניין חוק סמכויות מיוחדות להתמודדות עם נגיף הקורונה החדש הוראת שעה, התשף-2020",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מכתב למנכ\"לי משרדי הממשלה וליועצים המשפטיים בנושא ייצוג הולם לנשים בוועדות מייעצות ובצוותים ממשלתיים",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "רז נזרי",
+"OpinionDate": "2020-08-23T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnEFa5PDLQUPUs2X9pGWmXKT4=",
+"DisplayName": "מכתב למנכלי משרדי הממשלה והיועצים המשפטיים למשרדי הממשלה בנושא ייצוג הולם לנשים ממגוון קבוצות האוכלוסייה בוועדות מייעצות ובצוותים ממשלתיים",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "דירות במתחמי בתי החולים שיבא-תל השומר ואסף הרופא ושאלת סיווגן כדיור ציבורי - פרפרזה",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "כרמית יוליס ואסתי ורהפטיג בס",
+"OpinionDate": "2020-08-13T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnEHZAyQMJ16KWUEk7SLtNVVI=",
+"DisplayName": "דירות במתחמי בתי החולים שיבא-תל השומר ואסף הרופא ושאלת סיווגן כדיור ציבורי - פרפרזה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מינוי יושבי ראש ועדות מחוזיות לתכנון ולבניה בתקופת בחירות",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "דרור כהנר",
+"OpinionDate": "2020-06-25T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/su1zdslOKRhAo4s9eJqnEMUv6ZUmqikRP5q2onSvrZE=",
+"DisplayName": "מינוי יושבי ראש ועדות מחוזיות לתכנון ולבניה בתקופת בחירות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "תום תקופת כהונה של מרבית חברי מועצת תאגיד השידור הישראלי",
+"Departments": [
+"המחלקה למשפט כלכלי"
+],
+"Signatory": "מאיר לוין, המשנה ליועצת המשפטית לממשלה - משפט כלכלי.",
+"OpinionDate": "2020-06-02T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdAjRUBjHn032+MSXgZ8z2Qo=",
+"DisplayName": "תום תקופת כהונה של מרבית חברי מועצת תאגיד השידור הישראלי",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "קידום חקיקה בכנסת במסגרת התמודדות עם נגיף הקורונה - ממוזג",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "אביחי מנדלבליט, בנספח - גיל לימון",
+"OpinionDate": "2020-04-05T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdIOcEN2Dpht7QphyFzrM9q4=",
+"DisplayName": "קידום חקיקה בכנסת במסגרת התמודדות עם נגיף הקורונה - ממוזג",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מכתב בעניין בקשת חופש מידע לקבלת מידע אודות פניות שנערכו לדוברים והתשובות שניתנו להן",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "רז נזרי",
+"OpinionDate": "2020-01-07T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdNkWUu9wnrT0yd0YA~wJuQU=",
+"DisplayName": "מכתב בעניין בקשת חופש מידע לקבלת מידע אודות פניות שנערכו לדוברים והתשובות שניתנו להן",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "משמעויות מינהליות-חוקתיות של הגשת כתב אישום נגד ראש ממשלה מכהן \"בממשלת מעבר\"",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "גיל לימון",
+"OpinionDate": "2019-11-25T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdKuRzqiOIkhR7WKq9SnWuOY=",
+"DisplayName": "משמעויות מינהליות-חוקתיות של הגשת כתב אישום נגד ראש ממשלה מכהן בממשלת מעבר",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הפרדה מגדרית באירועי תרבות במעורבות רשויות מקומיות",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "גיל לימון",
+"OpinionDate": "2019-08-22T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdGVW0s0KJdS5rfHWUaN3eNU=",
+"DisplayName": "הפרדה מגדרית באירועי תרבות במעורבות רשויות מקומיות",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "יישום סעיף 40א לחוק יסודות התקציב, התשמ\"ה-1985",
+"Departments": [
+"המחלקה למשפט כלכלי"
+],
+"Signatory": "מאיר לוין, המשנה ליועצת המשפטית לממשלה - משפט כלכלי.",
+"OpinionDate": "2019-08-15T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdOkfq~eDY6l1ZR~ZWjHglrE=",
+"DisplayName": "יישום סעיף 40א לחוק יסודות התקציב, התשמ_ה-1985",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הגרלות מחיר למשתכן",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "רועי כהן",
+"OpinionDate": "2019-07-08T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdDPNM5Ylx6lpaRK1XGdFutg=",
+"DisplayName": "הגרלות מחיר למשתכן",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פנייה ליועמ\"שים בדבר חוק לציון מידע בדבר השפעת חקיקה על זכויות הילד, התשס\"ב-2002",
+"Departments": [
+"המחלקה לניהול ותפקידים מיוחדים"
+],
+"Signatory": "רז נזרי",
+"OpinionDate": "2019-04-16T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdEChYn54DEuW69KeuBBPt0Y=",
+"DisplayName": "פנייה ליועמשים בדבר חוק לציון מידע בדבר השפעת חקיקה על זכויות הילד, התשסב-2002",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פתיחת הפקולטה לרפואה באוניברסיטת אריאל",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "חיליק מרצ'ק",
+"OpinionDate": "2019-02-19T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdAzZHLrTVyknd1QQ8R0NbIA=",
+"DisplayName": "פתיחת הפקולטה לרפואה באוניברסיטת אריאל",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מעמדם של זוכי תכנית מחיר למשתכן לעניין הגשת התנגדויות לבקשות הקלה - פרפרזה",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "ארז קמיניץ",
+"OpinionDate": "2019-01-20T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/mwM8MfxFIkXrQJPRhv8SdIH+conPzW8WNFfUt8XvNm0=",
+"DisplayName": "מעמדם של זוכי תכנית מחיר למשתכן לעניין הגשת התנגדויות לבקשות הקלה - פרפרזה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "פניות לפי חוק חופש המידע הנוגעות למידע בדוא\"ל פרטי של עובדי ציבור אך נוצר או נתקבל בקשר עם תפקידם",
+"Departments": [
+"המחלקה למשפט ציבורי-חוקתי"
+],
+"Signatory": "רז נזרי, בנספח - איל זנדברג",
+"OpinionDate": "2018-10-29T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4RrAxGmnJKGrowv~04bvH6Xs=",
+"DisplayName": "מכתב ליועמשים בנוגע לטיפול בפניות לפי חוק חופש המידע הנוגעות למידע המוחזק בדואל פרטי של עובדי ציבור אך נוצר או נתקבל בקשר עם תפקידם - ממוזג",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "אכיפת חוק איסור הונאה בכשרות - יישום פסק הדין בדנג\"ץ",
+"Departments": [
+"לשכת היועצת המשפטית לממשלה"
+],
+"Signatory": "גיל לימון",
+"OpinionDate": "2018-07-12T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4Rvktq7UMcjriPWILwU2ulG0=",
+"DisplayName": "אכיפת חוק איסור הונאה בכשרות - יישום פסק הדין בדנגץ",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "דירות בבעלות משרד הבינוי והשיכון במרחב הכפרי - פרפרזה",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "ארז קמיניץ",
+"OpinionDate": "2018-02-14T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4RkKrnREWUytLI5Bt2ePwxTY=",
+"DisplayName": "דירות בבעלות משרד הבינוי והשיכון במרחב הכפרי - פרפרזה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "היחס בין שימושים מותרים לפי חוק זכות יוצרים, לבין תניות בחוזה אחיד האוסרות שימושים אלה",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "נעמה דניאל",
+"OpinionDate": "2016-07-18T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4RnNq~Cfe6vYjpumHne2oUbU=",
+"DisplayName": "היחס בין שימושים מותרים לפי חוק זכות יוצרים, לבין תניות בחוזה אחיד האוסרות שימושים אלה",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "אמצאות שירות והתקשיר",
+"Departments": [
+"המחלקה למשפט אזרחי"
+],
+"Signatory": "דרור גרנית, נעמה דניאל",
+"OpinionDate": "2015-05-11T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4RutLXUjiggGWhrv1xzhUqhU=",
+"DisplayName": "אמצאות שירות והתקשיר",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "תקנות הפחתה של סכומי עיצום כספי – הבהרה פרשנית",
+"Departments": [
+"המחלקה למשפט פלילי"
+],
+"Signatory": "רז נזרי",
+"OpinionDate": "2014-04-08T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4Ro1Zmp1XU4+slaj03~QBH4Q=",
+"DisplayName": "תקנות הפחתה של סכומי עיצום כספי – הבהרה פרשנית",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "הדין באזורים הימיים",
+"Departments": [
+"המחלקה למשפט כלכלי"
+],
+"Signatory": "המשנה ליועצת המשפטית לממשלה (משפט כלכלי) - אבי ליכט",
+"OpinionDate": "2013-01-15T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/eqa5xQ7aCGdfVw5vc9TwC7IVm7MpyT0wZFdCcdmxCi4=",
+"DisplayName": "חוות דעת ליכט - אזורים ימיים",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "בקשות לחנינה מקנס מנהלי",
+"Departments": [
+"המחלקה למשפט פלילי"
+],
+"Signatory": "יפעת רווה",
+"OpinionDate": "2010-06-02T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4RuclPECkdQ8PSBLtQXjo~I0=",
+"DisplayName": "בקשות לחנינה מקנס מנהלי",
+"Extension": "pdf"
+}
+]
+}
+},
+{
+"Data": {
+"Title": "מועמדות דירקטור מטעם המדינה לתפקיד בחברה ממשלתית בה הוא מכהן",
+"Departments": [
+"המחלקה למשפט ציבורי-מינהלי"
+],
+"Signatory": "מלכיאל בלס",
+"OpinionDate": "2009-01-20T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalOpinions/xrqn4Dn9q+cdJX2pLqu4RmHjBi6VFJVZ4CRV3QDs4Pc=",
+"DisplayName": "מועמדות דירקטור מטעם המדינה לתפקיד בחברה ממשלתית בה הוא מכהן",
+"Extension": "pdf"
+}
+]
+}
+}
+],
+"fetched": "2026-12-16T09:15:33.187Z"
+}

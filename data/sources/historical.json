@@ -1,0 +1,8736 @@
+{
+"total": 514,
+"template": "2ea5dd56-3610-42bb-af35-42559379efd8",
+"results": [
+{
+"Data": {
+"Date": "2013-02-28T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_4.1111.pdf",
+"FileMime": "application/pdf",
+"FileSize": "85223",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "דרכי הטיפול של רשויות המדינה בכתבי סירוב המוצאים על ידי בתי דין דתיים"
+},
+"Description": null,
+"UrlName": "4-1111"
+},
+{
+"Data": {
+"Date": "2003-07-19T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_4.2301.pdf",
+"FileMime": "application/pdf",
+"FileSize": "42269",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "ועדות בירור פנימיות"
+},
+"Description": null,
+"UrlName": "4-2301"
+},
+{
+"Data": {
+"Date": "2003-06-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1912.pdf",
+"FileMime": "application/pdf",
+"FileSize": "112713",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "תחולת חוקי עזר של רשויות מקומיות על תעמולת בחירות ועל שלטים ומודעות בעלי מסר פוליטי"
+},
+"Description": null,
+"UrlName": "1-1912"
+},
+{
+"Data": {
+"Date": "2003-06-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1910.pdf",
+"FileMime": "application/pdf",
+"FileSize": "74022",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "טוהר הבחירות"
+},
+"Description": null,
+"UrlName": "1-1910"
+},
+{
+"Data": {
+"Date": "2003-06-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1911.pdf",
+"FileMime": "application/pdf",
+"FileSize": "63748",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "הבטחת משרה במסגרת הסכם פוליטי"
+},
+"Description": null,
+"UrlName": "1-1911"
+},
+{
+"Data": {
+"Date": "2003-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1902.pdf",
+"FileMime": "application/pdf",
+"FileSize": "58674",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "פעילות מפלגתית של עובדי מדינה ועובדי רשויות מקומיות"
+},
+"Description": null,
+"UrlName": "1-1902"
+},
+{
+"Data": {
+"Date": "2002-12-23T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1908.pdf",
+"FileMime": "application/pdf",
+"FileSize": "114042",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "איסור על תעמולת בחירות במימון כספי גוף מבוקר - עריכת אירועים על-ידי משרדי הממשלה בתקופת בחירות"
+},
+"Description": null,
+"UrlName": "1-1908"
+},
+{
+"Data": {
+"Date": "2000-07-03T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_TranslationDocuments.pdf",
+"FileMime": "application/pdf",
+"FileSize": "30673",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "תרגום מסמכים רשמיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21556a"
+},
+{
+"Data": {
+"Date": "1999-09-16T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1905.pdf",
+"FileMime": "application/pdf",
+"FileSize": "48203",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "שימוש ראש הממשלה במסוקים צבאיים למטרות מפלגתיות-פוליטיות"
+},
+"Description": null,
+"UrlName": "1-1905"
+},
+{
+"Data": {
+"Date": "1999-04-27T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1904.pdf",
+"FileMime": "application/pdf",
+"FileSize": "40368",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "הבטחות או התחייבויות לחלוקת הטבות או להקצאת תקציבים במהלך סיורי בחירות"
+},
+"Description": null,
+"UrlName": "1-1904"
+},
+{
+"Data": {
+"Date": "1999-02-17T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1901.pdf",
+"FileMime": "application/pdf",
+"FileSize": "50806",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "איסור על תעמולת בחירות במימון כספי גוף מבוקר - עריכת סקרים על-ידי משרדי הממשלה בתקופת הבחירות"
+},
+"Description": null,
+"UrlName": "1-1901"
+},
+{
+"Data": {
+"Date": "1997-11-12T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1704.pdf",
+"FileMime": "application/pdf",
+"FileSize": "54478",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "פעילות מפלגתית בלשכות שרים"
+},
+"Description": null,
+"UrlName": "1-1704"
+},
+{
+"Data": {
+"Date": "1997-01-08T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60118.pdf",
+"FileMime": "application/pdf",
+"FileSize": "111360",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.118 פשרה בתביעה שהמדינה צד לה - נוהל"
+},
+"Description": null,
+"UrlName": "historical-instructions-60118"
+},
+{
+"Data": {
+"Date": "1994-11-27T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28021.pdf",
+"FileMime": "application/pdf",
+"FileSize": "103577",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": ""
+},
+"Description": null,
+"UrlName": "historical-instructions-28021"
+},
+{
+"Data": {
+"Date": "1994-11-27T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28020.pdf",
+"FileMime": "application/pdf",
+"FileSize": "205283",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": ""
+},
+"Description": null,
+"UrlName": "historical-instructions-28020"
+},
+{
+"Data": {
+"Date": "1993-02-28T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1 1000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "34514",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "מחויבות שרים להחלטות הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-11000"
+},
+{
+"Data": {
+"Date": "1993-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "80854",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.006 נציגי שר המשפטים בועדות לתכנון ולבניה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60006"
+},
+{
+"Data": {
+"Date": "1992-10-10T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28016supplement.pdf",
+"FileMime": "application/pdf",
+"FileSize": "492100",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.016 תוספת ונספח להנחיות בעניין מינויים בחברות ממשלתיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-28016add"
+},
+{
+"Data": {
+"Date": "1992-03-12T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51051א.pdf",
+"FileMime": "application/pdf",
+"FileSize": "121868",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.051א הנחיות לתובעים בנושא העמדה לדין בעבירת ה\"סוביודיצה\""
+},
+"Description": null,
+"UrlName": "historical-instructions-51051a"
+},
+{
+"Data": {
+"Date": "1991-12-29T22:00:00Z",
+"File": [
+{
+"FileName": "21481a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "285590",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.481א' גילוי הסכמים ציבוריים-פוליטיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21481a"
+},
+{
+"Data": {
+"Date": "1991-12-25T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21231.pdf",
+"FileMime": "application/pdf",
+"FileSize": "277232",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.231 כינון הועד המנהל של רשות השידור ומליאתה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21231"
+},
+{
+"Data": {
+"Date": "1991-10-26T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60102a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "47137",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.102א פרשנות התנאי \"תוך מילוי תפקידו\" בסעיף 69 לחוק סדר הדין הפלילי [נוסח משולב], התשמ\"ב-1982"
+},
+"Description": null,
+"UrlName": "historical-instructions-60102a"
+},
+{
+"Data": {
+"Date": "1991-09-25T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28017.pdf",
+"FileMime": "application/pdf",
+"FileSize": "273761",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.017 נהלי עבודה לבדיקת מועמד לכהונת דירקטור בחברות ממשלתיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-28017"
+},
+{
+"Data": {
+"Date": "1991-09-03T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21854c.pdf",
+"FileMime": "application/pdf",
+"FileSize": "76606",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": ""
+},
+"Description": null,
+"UrlName": "historical-instructions-21854c"
+},
+{
+"Data": {
+"Date": "1991-06-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51015.pdf",
+"FileMime": "application/pdf",
+"FileSize": "231353",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.015 שימוע וטיעון לפני הגשת כתב אישום פלילי"
+},
+"Description": null,
+"UrlName": "historical-instructions-51015"
+},
+{
+"Data": {
+"Date": "1991-06-27T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28018.pdf",
+"FileMime": "application/pdf",
+"FileSize": "379480",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.018 מינויי דירקטורים בחברות הממשלתיות ערב הבחירות לכנסת וסמוך לאחריהן"
+},
+"Description": null,
+"UrlName": "historical-instructions-28018"
+},
+{
+"Data": {
+"Date": "1991-02-24T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21435.pdf",
+"FileMime": "application/pdf",
+"FileSize": "137955",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.435 רישום עמותת חברי הכנסת לשעבר (חכ\"ל)"
+},
+"Description": null,
+"UrlName": "historical-instructions-21435"
+},
+{
+"Data": {
+"Date": "1991-01-01T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28016part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "418150",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": ""
+},
+"Description": null,
+"UrlName": "historical-instructions-28016b"
+},
+{
+"Data": {
+"Date": "1991-01-01T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28016part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "535957",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": ""
+},
+"Description": null,
+"UrlName": "historical-instructions-28016a"
+},
+{
+"Data": {
+"Date": "1990-12-20T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21451a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "388058",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.451א' סגן שר - תחום פעילותו במשרד בו הוא מכהן, השתתפותו בישיבות ממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21451a"
+},
+{
+"Data": {
+"Date": "1990-03-31T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21903.pdf",
+"FileMime": "application/pdf",
+"FileSize": "78791",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.903 איסורים לפי סעיף 47 לחוק התכנון והבניה, תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-21903"
+},
+{
+"Data": {
+"Date": "1986-05-14T22:00:00Z",
+"File": [
+{
+"FileName": "21484.pdf",
+"FileMime": "application/pdf",
+"FileSize": "699147",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.484 המעמד של החלטת הממשלה בעניין מסוים כלפי השר המוסמך באותו עניין"
+},
+"Description": null,
+"UrlName": "historical-instructions-21484"
+},
+{
+"Data": {
+"Date": "1986-02-09T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60016.pdf",
+"FileMime": "application/pdf",
+"FileSize": "93055",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.016 הצעות חוק פרטיות: הערכת העלות הכספית"
+},
+"Description": null,
+"UrlName": "historical-instructions-60016"
+},
+{
+"Data": {
+"Date": "1986-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "21483.pdf",
+"FileMime": "application/pdf",
+"FileSize": "313329",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.483 הצעת אי-אמון לממשלה מצד סיעה קואליציונית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21483"
+},
+{
+"Data": {
+"Date": "1986-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60010a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "102612",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.010אהטיפול בהצעות חוק - ערכאת הביקורת השיפוטית על החלטות מינהליות"
+},
+"Description": null,
+"UrlName": "historical-instructions-60010a"
+},
+{
+"Data": {
+"Date": "1986-01-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50004c.pdf",
+"FileMime": "application/pdf",
+"FileSize": "131907",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.004ג חישוב תקופת מעצר על-פי צו שופט: מתי מתחילה תקופת המעצר?"
+},
+"Description": null,
+"UrlName": "historical-instructions-50004c"
+},
+{
+"Data": {
+"Date": "1986-01-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50004b.pdf",
+"FileMime": "application/pdf",
+"FileSize": "63593",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.004ב אישור היועץ המשפטי לממשלה להגשת בקשה להארכת מעצר מעל 30 יום"
+},
+"Description": null,
+"UrlName": "historical-instructions-50004b"
+},
+{
+"Data": {
+"Date": "1986-01-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50004d.pdf",
+"FileMime": "application/pdf",
+"FileSize": "116931",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.004ד חישוב תקופת מעצר על-פי צו שופט: האם היא כוללת ימי מנוחה, פגרה או שבתון?"
+},
+"Description": null,
+"UrlName": "historical-instructions-5004d"
+},
+{
+"Data": {
+"Date": "1985-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50004a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "195750",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.004א חישוב תקופת מעצר של 30 יום"
+},
+"Description": null,
+"UrlName": "historical-instructions-50004a"
+},
+{
+"Data": {
+"Date": "1985-12-14T22:00:00Z",
+"File": [
+{
+"FileName": "21482.pdf",
+"FileMime": "application/pdf",
+"FileSize": "210337",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.482 חוק יסוד: הממשלה, סעיפים 21(א) ו - 21א(א) - העברת שר מכהונתו"
+},
+"Description": null,
+"UrlName": "historical-instructions-21482"
+},
+{
+"Data": {
+"Date": "1985-12-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21510.pdf",
+"FileMime": "application/pdf",
+"FileSize": "132012",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.510 סעיף 29 לחוק יסודות התקציב - איסור להסכים או להנהיג שינויים בשכר"
+},
+"Description": null,
+"UrlName": "historical-instructions-21510"
+},
+{
+"Data": {
+"Date": "1985-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21570.pdf",
+"FileMime": "application/pdf",
+"FileSize": "505658",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.570 מבחנים למתן תמיכות על-ידי הממשלה למוסדות ציבור"
+},
+"Description": null,
+"UrlName": "historical-instructions-21570"
+},
+{
+"Data": {
+"Date": "1985-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21481.pdf",
+"FileMime": "application/pdf",
+"FileSize": "425129",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.481 ממלא מקום שר: המעמד והסמכויות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21481"
+},
+{
+"Data": {
+"Date": "1985-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51056.pdf",
+"FileMime": "application/pdf",
+"FileSize": "457057",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.056 מדיניות תביעה: סמים - אחזקה ושימוש לצריכה עצמית"
+},
+"Description": null,
+"UrlName": "historical-instructions-51056"
+},
+{
+"Data": {
+"Date": "1985-11-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51055.pdf",
+"FileMime": "application/pdf",
+"FileSize": "242209",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.055 מדיניות תביעה: תחנות לשידור טלביזיה בכבלים"
+},
+"Description": null,
+"UrlName": "historical-instructions-51055"
+},
+{
+"Data": {
+"Date": "1985-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21869a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "99518",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.869א' המעמד המשפטי של הפרקליט הצבאי הראשי במסגרת הצבא לפי חוק השיפוט הצבאי, התשט\"ו - 1955"
+},
+"Description": null,
+"UrlName": "historical-instructions-21869a"
+},
+{
+"Data": {
+"Date": "1985-10-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_80003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "366042",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "80.003 חוזי המדינה: הסמכות להתחייב בשם המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-80003"
+},
+{
+"Data": {
+"Date": "1985-08-14T21:00:00Z",
+"File": [
+{
+"FileName": "21479.pdf",
+"FileMime": "application/pdf",
+"FileSize": "311889",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.479 השתתפות שר או סגן שר בדיון בכנסת: האחריות המשותפת של חברי הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21479"
+},
+{
+"Data": {
+"Date": "1985-07-14T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_62003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "45098",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "62.003 נוהל מבקרים רשמיים בבתי מעצר של משטרת ישראל"
+},
+"Description": null,
+"UrlName": "historical-instructions-62003"
+},
+{
+"Data": {
+"Date": "1985-06-14T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21333.pdf",
+"FileMime": "application/pdf",
+"FileSize": "599489",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.333 סמכותו של נשיא המדינה לחון עבריינים: האם היא כוללת סמכות לחון נאשמים שמשפטם טרם נסתיים (סעיף 11(ב) לחוק יסוד: נשיא המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21333"
+},
+{
+"Data": {
+"Date": "1985-06-14T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51000א.pdf",
+"FileMime": "application/pdf",
+"FileSize": "95977",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.000א עיכוב הליכים פליליים - עצמאות סמכותו של היועץ המשפטי לממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-51000a"
+},
+{
+"Data": {
+"Date": "1985-05-14T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51053.pdf",
+"FileMime": "application/pdf",
+"FileSize": "100863",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.053 קלטות פיראטיות: הפרת זכויות יוצרים ומבצעים"
+},
+"Description": null,
+"UrlName": "historical-instructions-51053"
+},
+{
+"Data": {
+"Date": "1985-05-14T21:00:00Z",
+"File": [
+{
+"FileName": "21587.pdf",
+"FileMime": "application/pdf",
+"FileSize": "219143",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.587 הסמכות להתחייב בשם המדינה בתנאי שכר ותנאי עבודה של עובדים בשירות המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21587"
+},
+{
+"Data": {
+"Date": "1985-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28014.pdf",
+"FileMime": "application/pdf",
+"FileSize": "87215",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.014 חיילים בשירות קבע בצה\"ל כחברים בדירקטוריון של חברה ממשלתית"
+},
+"Description": null,
+"UrlName": "historical-instructions-28014"
+},
+{
+"Data": {
+"Date": "1985-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51054.pdf",
+"FileMime": "application/pdf",
+"FileSize": "592544",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.054 מדיניות תביעה: נישואי בוסר ובעילת קטינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-51054"
+},
+{
+"Data": {
+"Date": "1985-04-14T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51052.pdf",
+"FileMime": "application/pdf",
+"FileSize": "343790",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.052 חיילי האו\"מ: נהלים ושיקולים בדבר העמדתם לדין פלילי"
+},
+"Description": null,
+"UrlName": "historical-instructions-51052"
+},
+{
+"Data": {
+"Date": "1985-04-14T21:00:00Z",
+"File": [
+{
+"FileName": "21586.pdf",
+"FileMime": "application/pdf",
+"FileSize": "97962",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.586 שחרור עובדים מעבודה בימי המנוחה השבועית - חוק שעות עבודה ומנוחה, התשי\"א - 1951 (סעיפים 9ג' - 9ה')"
+},
+"Description": null,
+"UrlName": "historical-instructions-21586"
+},
+{
+"Data": {
+"Date": "1985-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28012.pdf",
+"FileMime": "application/pdf",
+"FileSize": "113705",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.012 חוק החברות הממשלתיות: אצילת סמכויות מן הממשלה לשרים"
+},
+"Description": null,
+"UrlName": "historical-instructions-28012"
+},
+{
+"Data": {
+"Date": "1985-03-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60123.pdf",
+"FileMime": "application/pdf",
+"FileSize": "168266",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.123 הפקעת מקרקעין לצרכי ציבור: הודעות לבעלי זכויות במקרקעין וזכותם לפיצויים"
+},
+"Description": null,
+"UrlName": "historical-instructions-60123"
+},
+{
+"Data": {
+"Date": "1985-02-14T22:00:00Z",
+"File": [
+{
+"FileName": "21478.pdf",
+"FileMime": "application/pdf",
+"FileSize": "57719",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.478 תקנון הממשלה: דין החלטה של ועדת שרים \"על דעת הממשלה\" כדין החלטת ממשלה; נוסח ההחלטה - העדר זכות ערעור"
+},
+"Description": null,
+"UrlName": "historical-instructions-21478"
+},
+{
+"Data": {
+"Date": "1985-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_1.1900.pdf",
+"FileMime": "application/pdf",
+"FileSize": "150393",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "איסור על תעמולת בחירות במימון כספי גוף מבוקר - פרסומים המופצים על ידי משרדי הממשלה"
+},
+"Description": null,
+"UrlName": "1-1900"
+},
+{
+"Data": {
+"Date": "1985-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "21779.pdf",
+"FileMime": "application/pdf",
+"FileSize": "182091",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": ""
+},
+"Description": null,
+"UrlName": "historical-instructions-21779"
+},
+{
+"Data": {
+"Date": "1985-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51100.pdf",
+"FileMime": "application/pdf",
+"FileSize": "211475",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.100 חקירות תלונות בדבר שימוש בכוח על-ידי שוטרים"
+},
+"Description": null,
+"UrlName": "historical-instructions-51100"
+},
+{
+"Data": {
+"Date": "1984-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_70013.pdf",
+"FileMime": "application/pdf",
+"FileSize": "48298",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "70.013 חוק המרשם הפלילי ותקנת השבים, התשמ\"א-1981 - מסירת מידע מן המרשם לבאי-כוח היועץ המשפטי לממשלה בהליכים אזרחיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-70013"
+},
+{
+"Data": {
+"Date": "1984-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_TranslationDocuments.pdf",
+"FileMime": "application/pdf",
+"FileSize": "30673",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "מסירת מידע מהמרשם הפלילי בהליכים אזרחיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-61004"
+},
+{
+"Data": {
+"Date": "1984-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_70012.pdf",
+"FileMime": "application/pdf",
+"FileSize": "135428",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "70.012 זירוז הטיפול בהליכים פליליים על-ידי פרקליטות המדינה - דיווח על ידי פרקליטי המחוזות"
+},
+"Description": null,
+"UrlName": "historical-instructions-70012"
+},
+{
+"Data": {
+"Date": "1984-11-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21433.pdf",
+"FileMime": "application/pdf",
+"FileSize": "625957",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.433 סייגים למינוי חברי כנסת לתפקידים ממשלתיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21433"
+},
+{
+"Data": {
+"Date": "1984-09-15T22:00:00Z",
+"File": [
+{
+"FileName": "21474.pdf",
+"FileMime": "application/pdf",
+"FileSize": "129431",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.474 רציפות הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21474"
+},
+{
+"Data": {
+"Date": "1984-09-15T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21.475.pdf",
+"FileMime": "application/pdf",
+"FileSize": "39171",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.475 רציפות פעולות החקיקה עם כינון ממשלה חדשה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21745"
+},
+{
+"Data": {
+"Date": "1984-09-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21432.pdf",
+"FileMime": "application/pdf",
+"FileSize": "157648",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.432 הצהרת האמונים של חבר הכנסת לפי סעיף 14 לחוק יסוד: הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21432"
+},
+{
+"Data": {
+"Date": "1984-09-09T22:00:00Z",
+"File": [
+{
+"FileName": "21476.pdf",
+"FileMime": "application/pdf",
+"FileSize": "262388",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.476 שינויים במשרדי הממשלה ובסמכויות שרים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21476"
+},
+{
+"Data": {
+"Date": "1984-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "21477.pdf",
+"FileMime": "application/pdf",
+"FileSize": "65239",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.477 סדר היום של הממשלה ושל ועדות השרים עם כינון ממשלה חדשה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21477"
+},
+{
+"Data": {
+"Date": "1984-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "21776.pdf",
+"FileMime": "application/pdf",
+"FileSize": "698094",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.776 חוק הבחירות (דרכי תעמולה), התשי\"ט - 1959"
+},
+"Description": null,
+"UrlName": "historical-instructions-21776"
+},
+{
+"Data": {
+"Date": "1984-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21782.pdf",
+"FileMime": "application/pdf",
+"FileSize": "111175",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.782 \"השתתפות\" עובדי ציבור בתעמולת הבחירות לכנסת - רשות השידור - הנחיית עימות טלוויזיוני"
+},
+"Description": null,
+"UrlName": "historical-instructions-21782"
+},
+{
+"Data": {
+"Date": "1984-05-31T22:00:00Z",
+"File": [
+{
+"FileName": "21775.pdf",
+"FileMime": "application/pdf",
+"FileSize": "69550",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.775 התפטרות או חופשה של עובדי ציבור שהנם מועמדים לכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21775"
+},
+{
+"Data": {
+"Date": "1984-05-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_63004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "126086",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "63.004 נוסח חדש של פקודה: תחולת סעיף 3 לחוק הפרשנות, התשמ\"א-1981"
+},
+"Description": null,
+"UrlName": "historical-instructions-63004"
+},
+{
+"Data": {
+"Date": "1984-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21431.pdf",
+"FileMime": "application/pdf",
+"FileSize": "165209",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.431 זקן חברי הכנסת הממלא תפקידו של יושב-ראש הכנסת עד בחירתו"
+},
+"Description": null,
+"UrlName": "historical-instructions-21431"
+},
+{
+"Data": {
+"Date": "1984-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21429.pdf",
+"FileMime": "application/pdf",
+"FileSize": "196758",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.429 הגבלות על ח\"כים בעניין ייצוג תמורת שכר של גופים ממשלתיים ולקוחות פרטיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21429"
+},
+{
+"Data": {
+"Date": "1984-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21230.pdf",
+"FileMime": "application/pdf",
+"FileSize": "64751",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.230 חוק בתי הדין הדתיים הדרוזיים - שיקולי ועדת המינויים קרוב משפחה כמועמד"
+},
+"Description": null,
+"UrlName": "historical-instructions-21230"
+},
+{
+"Data": {
+"Date": "1984-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60104a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "24300",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.104א נציגי הממשלה בפני ועדות הכנסת: איסור להסתייג מהחלטת הממשלה מכוח האחריות המשותפת של הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60104a"
+},
+{
+"Data": {
+"Date": "1984-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21528.pdf",
+"FileMime": "application/pdf",
+"FileSize": "41725",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.528 ביטול מינוי על-ידי הממשלה: זכות השימוע (ביטול מינויו של מנהל מינהל מקרקעי ישראל)"
+},
+"Description": null,
+"UrlName": "historical-instructions-21528"
+},
+{
+"Data": {
+"Date": "1983-12-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21011.pdf",
+"FileMime": "application/pdf",
+"FileSize": "133595",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.011 חוק הגנת הפרטיות, התשמ\"א - 1981 סעיפים 2, 7, 8, 18 (מאגרי מידע - מסירת פרטים על חוב לרשות מינהלית)"
+},
+"Description": null,
+"UrlName": "historical-instructions-21011"
+},
+{
+"Data": {
+"Date": "1983-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60113a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "25008",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.113א הוצאה לפועל של פסקי דין לטובת המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60113a"
+},
+{
+"Data": {
+"Date": "1983-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "21569.pdf",
+"FileMime": "application/pdf",
+"FileSize": "272571",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.569 חיוב חיילי הקבע בצה\"ל לתרום משכרם לקרן לב\"י"
+},
+"Description": null,
+"UrlName": "historical-instructions-21569"
+},
+{
+"Data": {
+"Date": "1983-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_4.1004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "45563",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "אישור מוקדם להגשת כתב אישום"
+},
+"Description": null,
+"UrlName": "4-1004"
+},
+{
+"Data": {
+"Date": "1983-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51026.pdf",
+"FileMime": "application/pdf",
+"FileSize": "76919",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.026 בקשות לעיכוב הליכים בעבירות מע\"מ: דחיית הדיון בבית המשפט"
+},
+"Description": null,
+"UrlName": "historical-instructions-51026"
+},
+{
+"Data": {
+"Date": "1983-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60111.pdf",
+"FileMime": "application/pdf",
+"FileSize": "230141",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.111 נוהל לטיפול בתביעות מן המדינה לפי פקודת הנזיקין (נוסח חדש)"
+},
+"Description": null,
+"UrlName": "historical-instructions-60111"
+},
+{
+"Data": {
+"Date": "1983-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21809.pdf",
+"FileMime": "application/pdf",
+"FileSize": "169310",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.809 נקיטת עמדה בפומבי על-ידי שופט בנושא מדיני שנוי במחלוקת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21809"
+},
+{
+"Data": {
+"Date": "1983-09-29T22:00:00Z",
+"File": [
+{
+"FileName": "21472.pdf",
+"FileMime": "application/pdf",
+"FileSize": "253991",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.472 התפטרות ראש הממשלה לפי סעיף 23(א) לחוק יסוד: הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21472"
+},
+{
+"Data": {
+"Date": "1983-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "21567.pdf",
+"FileMime": "application/pdf",
+"FileSize": "82159",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.567 רשות השידור - משדרי שירות - \"משרד הכולל דבר שיש בו משום פולמוס\" - מקרי גבול"
+},
+"Description": null,
+"UrlName": "historical-instructions-21567"
+},
+{
+"Data": {
+"Date": "1983-01-01T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21064.pdf",
+"FileMime": "application/pdf",
+"FileSize": "102157",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.064 החוק לטיפול בחולי נפש: ערר על-ידי בא-כוח היועץ המשפטי לממשלה במקרה של אשפוז כפוי בפעם הראשונה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21064"
+},
+{
+"Data": {
+"Date": "1982-12-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21930.pdf",
+"FileMime": "application/pdf",
+"FileSize": "44471",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.930 תקנות ההגנה (שעת חירום), 1945 - מטרות התקנות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21930"
+},
+{
+"Data": {
+"Date": "1982-12-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51025.pdf",
+"FileMime": "application/pdf",
+"FileSize": "75072",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.025 בקשה לעיכוב הליכים: פגישה עם נאשם או בא-כוחו"
+},
+"Description": null,
+"UrlName": "historical-instructions-51025"
+},
+{
+"Data": {
+"Date": "1982-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "21473.pdf",
+"FileMime": "application/pdf",
+"FileSize": "169759",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.473 יוזמת חקיקה פרטית של סגן שר"
+},
+"Description": null,
+"UrlName": "historical-instructions-21473"
+},
+{
+"Data": {
+"Date": "1982-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "21563.pdf",
+"FileMime": "application/pdf",
+"FileSize": "99206",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.563 חוקרים פרטיים - העסקתם על-ידי גופים ממשלתיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21563"
+},
+{
+"Data": {
+"Date": "1981-12-14T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21331.pdf",
+"FileMime": "application/pdf",
+"FileSize": "111978",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.331 חנינה על-ידי הנשיא: אין להחזיר קנס ששולם; אין לשלם קנס שטרם שולם"
+},
+"Description": null,
+"UrlName": "historical-instructions-21331"
+},
+{
+"Data": {
+"Date": "1981-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21756.pdf",
+"FileMime": "application/pdf",
+"FileSize": "25609",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.756 חוק למניעת מפגעים: תחולתו על עסק טעון רישוי לפי חוק רישוי עסקים שאין לו רשיון"
+},
+"Description": null,
+"UrlName": "historical-instructions-21756"
+},
+{
+"Data": {
+"Date": "1981-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "21633.pdf",
+"FileMime": "application/pdf",
+"FileSize": "231517",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.633 פסק הלכה של מועצת הרבנות הראשית: התוקף המשפטי"
+},
+"Description": null,
+"UrlName": "historical-instructions-21633"
+},
+{
+"Data": {
+"Date": "1981-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21931.pdf",
+"FileMime": "application/pdf",
+"FileSize": "103022",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.931 רשויות מקומיות: איסור מתן מענקים לגופים שמחוץ לתחום הרשות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21931"
+},
+{
+"Data": {
+"Date": "1981-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "21755.pdf",
+"FileMime": "application/pdf",
+"FileSize": "126905",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.755 חוק רישוי עסקים : תחולתו על רשות הנמלים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21755"
+},
+{
+"Data": {
+"Date": "1981-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21902.pdf",
+"FileMime": "application/pdf",
+"FileSize": "120927",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.902 אצילת סמכות בידי ראש רשות מקומית - ביטול אצילה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21902"
+},
+{
+"Data": {
+"Date": "1981-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21063.pdf",
+"FileMime": "application/pdf",
+"FileSize": "42712",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.063 חוק האנטומיה והפתולוגיה - השתלת קרנית עין: ניתוח ל\"ריפוי\" לפי סעיף 6"
+},
+"Description": null,
+"UrlName": "historical-instructions-21063"
+},
+{
+"Data": {
+"Date": "1981-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21869.pdf",
+"FileMime": "application/pdf",
+"FileSize": "25585",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.869 חוות-דעת היועצים המשפטיים של משרדי הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21869"
+},
+{
+"Data": {
+"Date": "1981-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51024.pdf",
+"FileMime": "application/pdf",
+"FileSize": "135395",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.024 עיכוב הליכים באין אפשרות לאתר עדים"
+},
+"Description": null,
+"UrlName": "historical-instructions-51024"
+},
+{
+"Data": {
+"Date": "1981-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21868.pdf",
+"FileMime": "application/pdf",
+"FileSize": "28218",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.868 קשר בין עובדי ציבור לבין בתי המשפט - כיצד"
+},
+"Description": null,
+"UrlName": "historical-instructions-21868"
+},
+{
+"Data": {
+"Date": "1981-01-19T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50013.pdf",
+"FileMime": "application/pdf",
+"FileSize": "38996",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.013 תאונות קטלניות בצה\"ל - החלטת הפרקליט הצבאי הראשי לסגור תיק - השגה ליועץ המשפטי לממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-50013"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21808.pdf",
+"FileMime": "application/pdf",
+"FileSize": "41620",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.808 חוק השופטים, תשי\"ג - 1953 - מינוי שופטים בדימוס כיושבי-ראש ועדות - אפשרות של ניגוד עניינים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21808"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21912.pdf",
+"FileMime": "application/pdf",
+"FileSize": "114527",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.912 חוק הרשויות המקומיות (בחירת ראש הרשות וסגניו וכהונתם), תשל\"ה - 1975 - התנהגות בלתי הולמת של ראש הרשות - העברתו מכהונה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21912"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21427.pdf",
+"FileMime": "application/pdf",
+"FileSize": "108157",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.427 חוק חסינות חברי הכנסת זכויותיהם וחובותיהם תשי\"א 1951 סעיף 1א החסינות העניינית - משמעות הביטוי למען מילוי תפקידו כחבר כנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21427"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21865.pdf",
+"FileMime": "application/pdf",
+"FileSize": "75975",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.865 חוק שירות המדינה (גמלאות) [נוסח משולב], תש\"ל - 1970 - היוון קיצבאות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21865"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21471.pdf",
+"FileMime": "application/pdf",
+"FileSize": "113795",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.471 חוק יסוד: הממשלה - ראש הממשלה הממלא תפקידו של שר שהתפטר; השר הממונה - סמכותו למנות סגן שר"
+},
+"Description": null,
+"UrlName": "historical-instructions-21471"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "214179",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.010 חברות ממשלתיות - סייגים למינוי דירקטורים"
+},
+"Description": null,
+"UrlName": "historical-instructions-28010"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21330.pdf",
+"FileMime": "application/pdf",
+"FileSize": "270898",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.330 האמנת נציגים דיפלומטיים של המדינה - תפקיד שבחובה של נשיא המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21330"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21470.pdf",
+"FileMime": "application/pdf",
+"FileSize": "116966",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.470 ניגוד עניינים של שר: ענין אישי של קרוב; הנחיות למניעת ניגוד עניינים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21470"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_214243.pdf",
+"FileMime": "application/pdf",
+"FileSize": "105812",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.424.3 חוק מימון מפלגות, תשל\"ג - 1973 סעיף 2 - מימון הוצאות שוטפות - פילוג סיעה בכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-214243"
+},
+{
+"Data": {
+"Date": "1980-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21866.pdf",
+"FileMime": "application/pdf",
+"FileSize": "162577",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.866 בחירות לראשי רשויות מקומיות - פתק ריק - האם הוא קול כשר?"
+},
+"Description": null,
+"UrlName": "historical-instructions-21866"
+},
+{
+"Data": {
+"Date": "1976-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21056.pdf",
+"FileMime": "application/pdf",
+"FileSize": "107072",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.056 בחירת פורום התדיינות על-ידי חולה נפש"
+},
+"Description": null,
+"UrlName": "historical-instructions-21056"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "91405",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.002 קביעת אזרחותם של ישראלים שעזבו את הארץ לפני כניסת חוק האזרחות לתקפו"
+},
+"Description": null,
+"UrlName": "historical-instructions-21002"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21007.pdf",
+"FileMime": "application/pdf",
+"FileSize": "40611",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.007 אזרחות של ילד שנולד לפני הנישואים או מחוצה להם"
+},
+"Description": null,
+"UrlName": "historical-instructions-21007"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60218.pdf",
+"FileMime": "application/pdf",
+"FileSize": "226890",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.218 שכירות כלכלית לעולים"
+},
+"Description": null,
+"UrlName": "historical-instructions-60218"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21059.pdf",
+"FileMime": "application/pdf",
+"FileSize": "47137",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.059 חוק לטיפול בחולי נפש, התשט\"ו1955- - ביצוע הוראות אשפוז"
+},
+"Description": null,
+"UrlName": "historical-instructions-21059"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21422.pdf",
+"FileMime": "application/pdf",
+"FileSize": "476902",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.422 החלטות ועדות הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21422"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21425.pdf",
+"FileMime": "application/pdf",
+"FileSize": "39924",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.425 רויזיה של החלטות ועדת הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21425"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "21560.pdf",
+"FileMime": "application/pdf",
+"FileSize": "220749",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.560 התחייבות המדינה הנוגדת את תקנת הציבור"
+},
+"Description": null,
+"UrlName": "historical-instructions-21560"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21864.pdf",
+"FileMime": "application/pdf",
+"FileSize": "79752",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.864 ברירה בין קיצבה לפיצויי פיטורין"
+},
+"Description": null,
+"UrlName": "historical-instructions-21864"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60220.pdf",
+"FileMime": "application/pdf",
+"FileSize": "31508",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.220 רשיונות חופש לאסירים"
+},
+"Description": null,
+"UrlName": "historical-instructions-60220"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21053.pdf",
+"FileMime": "application/pdf",
+"FileSize": "73690",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.053 סמכויות המשטרה ביחס לאישפוז חולי נפש"
+},
+"Description": null,
+"UrlName": "historical-instructions-21053"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21055.pdf",
+"FileMime": "application/pdf",
+"FileSize": "31633",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.055 שיקולי הועדה הפסיכיאטרית בשחרור חולי נפש"
+},
+"Description": null,
+"UrlName": "historical-instructions-21055"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "21634.pdf",
+"FileMime": "application/pdf",
+"FileSize": "155180",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.634 כהונת רבנים מקומיים במועצות דתיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21634"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28008.pdf",
+"FileMime": "application/pdf",
+"FileSize": "61692",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.008 מינוי חבר כנסת כדירקטור בחברה ממשלתית"
+},
+"Description": null,
+"UrlName": "historical-instructions-28008"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "69125",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.010 מסירת ידיעות על פרטי רישום במרשם האוכלוסין"
+},
+"Description": null,
+"UrlName": "historical-instructions-21010"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "33421",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.003 אזרחות מכוח שבות על-ידי לידה בישראל לתיירת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21003"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21277.pdf",
+"FileMime": "application/pdf",
+"FileSize": "120609",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.277 סמכות הועדה על-פי סעיף 9 לפקודת המתעסקים ברפואה לכפות הופעת עדים בפניה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21277"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21423.pdf",
+"FileMime": "application/pdf",
+"FileSize": "60831",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.423 מידע שדורשות ועדות הכנסת מהממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21423"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28007.pdf",
+"FileMime": "application/pdf",
+"FileSize": "502537",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.007 סייגים למינוי דירקטורים בחברות ממשלתיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-28007"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21863.pdf",
+"FileMime": "application/pdf",
+"FileSize": "136494",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.863 חוק שירות המדינה (גמלאות) [נוסח משולב], תש\"ל - 1970 - סעיף 100"
+},
+"Description": null,
+"UrlName": "historical-instructions-21863"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28009.pdf",
+"FileMime": "application/pdf",
+"FileSize": "72300",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.009 שאלת פירושו של סעיף 1 לחוק החברות הממשלתיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-28009"
+},
+{
+"Data": {
+"Date": "1976-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "21561.pdf",
+"FileMime": "application/pdf",
+"FileSize": "65391",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.561 איסור הפגנות בחצרות של משרדי הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21561"
+},
+{
+"Data": {
+"Date": "1975-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21953.pdf",
+"FileMime": "application/pdf",
+"FileSize": "113653",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.953 נזקים לשמורת טבע ואתרים אחרים הנגרמים על-ידי עיזים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21953"
+},
+{
+"Data": {
+"Date": "1975-07-31T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "193389",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.006 עבירה בניגוד לסעיף 98 לפקודת החברות"
+},
+"Description": null,
+"UrlName": "historical-instructions-28006"
+},
+{
+"Data": {
+"Date": "1975-06-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21467.pdf",
+"FileMime": "application/pdf",
+"FileSize": "330621",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.467 פרסום ידיעות - סעיף 27 לחוק דיני העונשין (בטחון המדינה, יחסי חוץ וסודות רשמיים), תשי\"ז - 1957"
+},
+"Description": null,
+"UrlName": "historical-instructions-21467"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21329.pdf",
+"FileMime": "application/pdf",
+"FileSize": "235915",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.329 חתימת קיום לחתימת נשיא המדינה בחנינות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21329"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "21631.pdf",
+"FileMime": "application/pdf",
+"FileSize": "102304",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.631 מתן היתר לריבוי נישואין"
+},
+"Description": null,
+"UrlName": "historical-instructions-21631"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60115.pdf",
+"FileMime": "application/pdf",
+"FileSize": "166349",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.115 ביצוע התחייבויות חוזיות אשר המדינה צד להן"
+},
+"Description": null,
+"UrlName": "historical-instructions-60115"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60216.pdf",
+"FileMime": "application/pdf",
+"FileSize": "44124",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.216 ועדות ציבוריות ובינמשרדיות בהן משתתפים נציגי משרד המשפטים"
+},
+"Description": null,
+"UrlName": "historical-instructions-60216"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "127305",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.004 אי תחולת אזרחות מכח שבות על קטינים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21004"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_27005part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "574092",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "27.005 הערות משפטיות בנושא יחסי מלחמה (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-27005"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21419.pdf",
+"FileMime": "application/pdf",
+"FileSize": "63102",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.419 אחריות לאבטחת משכן הכנסת ורחבתו"
+},
+"Description": null,
+"UrlName": "historical-instructions-21419"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24016.pdf",
+"FileMime": "application/pdf",
+"FileSize": "243327",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.016 רישום הסכם שיתוף במקרקעין"
+},
+"Description": null,
+"UrlName": "historical-instructions-240166"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "83125",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.000 חקיקת חירום לשעת לחימה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60000"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_80002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "76530",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "80.002 חוזים בתחום הכלכלה והפיתוח"
+},
+"Description": null,
+"UrlName": "historical-instructions-80002"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21420.pdf",
+"FileMime": "application/pdf",
+"FileSize": "207569",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.420 חסינות חבר הכנסת בפני דין משמעתי צבאי"
+},
+"Description": null,
+"UrlName": "historical-instructions-21420"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21469.pdf",
+"FileMime": "application/pdf",
+"FileSize": "78187",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.469 כהונת חבר הממשלה בתפקיד ראש העיר"
+},
+"Description": null,
+"UrlName": "historical-instructions-21469"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "99959",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.001 חקיקה - רשימת בקרה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60001"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_10009.pdf",
+"FileMime": "application/pdf",
+"FileSize": "265307",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "10.009 חובות וסמכויות היועץ המשפטי לממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-10009"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50011.pdf",
+"FileMime": "application/pdf",
+"FileSize": "201806",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.011 עונשים עבור עבירות שונות בכתב אישום אחד"
+},
+"Description": null,
+"UrlName": "historical-instructions-50011"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60202.pdf",
+"FileMime": "application/pdf",
+"FileSize": "167499",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.202 נוהל עריכת הסכם מחקר"
+},
+"Description": null,
+"UrlName": "historical-instructions-60202"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60201.pdf",
+"FileMime": "application/pdf",
+"FileSize": "115999",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.201 נוהל הפעלת פקודת ההקדשות לצרכי צדקה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60201"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_70010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "124960",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "70.010 דיווח - פרקליטי מחוזות"
+},
+"Description": null,
+"UrlName": "historical-instructions-70010"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_27005part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "455937",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "27.005 הערות משפטיות בנושא יחסי מלחמה (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-27005b"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50058.pdf",
+"FileMime": "application/pdf",
+"FileSize": "639374",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.058 עונשי מינימום על עבירות"
+},
+"Description": null,
+"UrlName": "historical-instructions-50058"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60100.pdf",
+"FileMime": "application/pdf",
+"FileSize": "281150",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.100 כללים להענקת סיוע משפטי"
+},
+"Description": null,
+"UrlName": "historical-instructions-60100"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21229.pdf",
+"FileMime": "application/pdf",
+"FileSize": "214096",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.229 הצבעה במועצת הרבנות בענין מתן כושר לדיינים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21229"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21853.pdf",
+"FileMime": "application/pdf",
+"FileSize": "147985",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.853 מינוי למשרות בשירות המדינה באישור הממשלה - סעיף 23 לחוק שירות המדינה (מינויים), התשי\"ט - 1959"
+},
+"Description": null,
+"UrlName": "historical-instructions-21853"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60217.pdf",
+"FileMime": "application/pdf",
+"FileSize": "69835",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.217 נוהל הטיפול בתלונות המוגשות באמצעות נציבות תלונות הציבור"
+},
+"Description": null,
+"UrlName": "historical-instructions-60217"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "21585.pdf",
+"FileMime": "application/pdf",
+"FileSize": "120187",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.585 זכאותם של עובדים במשמרות שניה ושלישית בימי ששי לשעות מנוחה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21585"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21421.pdf",
+"FileMime": "application/pdf",
+"FileSize": "148170",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.421 זכותו של מנהל בית סוהר לפתוח מכתבים הנשלחים לאסיר על-ידי חברי הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21421"
+},
+{
+"Data": {
+"Date": "1975-04-30T21:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60022.pdf",
+"FileMime": "application/pdf",
+"FileSize": "87444",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.022 חקיקה רטרואקטיבית"
+},
+"Description": null,
+"UrlName": "historical-instructions-60022"
+},
+{
+"Data": {
+"Date": "1974-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21754.pdf",
+"FileMime": "application/pdf",
+"FileSize": "38509",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.754 חיוב המדינה בתשלום אגרות לרשויות מקומיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21754"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21466.pdf",
+"FileMime": "application/pdf",
+"FileSize": "163732",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.466 הרכבת הממשלה וחלוקת התפקידים בין השרים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21466"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51023.pdf",
+"FileMime": "application/pdf",
+"FileSize": "111258",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.023 דחיית ביצוע גזר דין בשל הגשת בקשה לחנינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-51023"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21465.pdf",
+"FileMime": "application/pdf",
+"FileSize": "125295",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.465 המועד להתייצבות הממשלה בפני הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21465"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "21601.pdf",
+"FileMime": "application/pdf",
+"FileSize": "93688",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.601 ייצוג על-ידי עורכי-דין"
+},
+"Description": null,
+"UrlName": "historical-instructions-21601"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60214.pdf",
+"FileMime": "application/pdf",
+"FileSize": "103829",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.214 בירור תלונות נגד טיפול רפואי"
+},
+"Description": null,
+"UrlName": "historical-instructions-60214"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21862.pdf",
+"FileMime": "application/pdf",
+"FileSize": "272497",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.862 השתתפות עובדי רשות מקומית בתעמולת הבחירות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21862"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "21630.pdf",
+"FileMime": "application/pdf",
+"FileSize": "159436",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.630 פירוש המושג \"יהודי\" בחוק שיפוט בתי-דין רבניים (נישואין וגירושין), תשי\"ג - 1953"
+},
+"Description": null,
+"UrlName": "historical-instructions-21630"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_62001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "93074",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "62.001 נוהל טיפול בבקשות חנינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-62001"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_81003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "481940",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "81.003 חוזה שירות בחברות ממשלתיות - רשימת בקרה"
+},
+"Description": null,
+"UrlName": "historical-instructions-81003"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "21509.pdf",
+"FileMime": "application/pdf",
+"FileSize": "170343",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.509 תחולת תשלומים בהתאם להוראות חוק מימון מפלגות, תשל\"ג - 1973"
+},
+"Description": null,
+"UrlName": "historical-instructions-21509"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21463.pdf",
+"FileMime": "application/pdf",
+"FileSize": "95002",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.463 הרכבת ממשלה - אפשרויות פתוחות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21463"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21918.pdf",
+"FileMime": "application/pdf",
+"FileSize": "400983",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.918 סעיף 134(ב) לחוק התכנון והבניה, תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-21918"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21417.pdf",
+"FileMime": "application/pdf",
+"FileSize": "73585",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.417 תשובה לשאילתא שלא בפני הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21417"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21464.pdf",
+"FileMime": "application/pdf",
+"FileSize": "68140",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.464 מעמד הממשלה אחרי הבחירות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21464"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60213.pdf",
+"FileMime": "application/pdf",
+"FileSize": "140300",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.213 ערבויות מטעם המדינה לתביעות משפטיות של חברה בפירוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-60213"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "21559.pdf",
+"FileMime": "application/pdf",
+"FileSize": "288036",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.559 חוקיות הניכויים במקור ממשכורת עובד מדינה לאור חוק הארכת מועדים, תשי\"ז - 1957"
+},
+"Description": null,
+"UrlName": "historical-instructions-21559"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50057.pdf",
+"FileMime": "application/pdf",
+"FileSize": "274246",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.057 סמכות לשפוט אנשי ארגון חבלני שנתפסו בחו\"ל"
+},
+"Description": null,
+"UrlName": "historical-instructions-50057"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60007.pdf",
+"FileMime": "application/pdf",
+"FileSize": "43166",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.007 נוהל העברת תפקידים לרשות סטטוטורית או לתאגיד ממשלתי (הקמת חברה ממשלתית)"
+},
+"Description": null,
+"UrlName": "historical-instructions-60007"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60212.pdf",
+"FileMime": "application/pdf",
+"FileSize": "61578",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.212 ריבית על חובות שמועד פירעונם הוארך"
+},
+"Description": null,
+"UrlName": "historical-instructions-60212"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21854.pdf",
+"FileMime": "application/pdf",
+"FileSize": "500714",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.854 סיוג פעילות מפלגתית של עובדי המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21854"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24017.pdf",
+"FileMime": "application/pdf",
+"FileSize": "355101",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.017 מכירת קרקע על-ידי מינהל מקרקעי ישראל מכוח אישור שר החקלאות"
+},
+"Description": null,
+"UrlName": "historical-instructions-24017"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_27004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "483579",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "27.004 אספקה לכוחות צבאיים מכותרים בשעת הפסקת אש"
+},
+"Description": null,
+"UrlName": "historical-instructions-27004"
+},
+{
+"Data": {
+"Date": "1974-06-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21526.pdf",
+"FileMime": "application/pdf",
+"FileSize": "119970",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.526 מינוי הרמטכ\"ל - סמכות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21526"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53016.pdf",
+"FileMime": "application/pdf",
+"FileSize": "436220",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.016 תמצית הפסיקה בקשר עם סעיף 14 לחוק לתיקון דיני העונשין (עבירות מרמה, סחיטה ועושק), תשכ\"ג-1963"
+},
+"Description": null,
+"UrlName": "historical-instructions-53016"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "509455",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.003 הרשעה על-פי עד יחיד"
+},
+"Description": null,
+"UrlName": "historical-instructions-53003"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21462.pdf",
+"FileMime": "application/pdf",
+"FileSize": "107539",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.462 חברות בועדת השרים לעניני כלכלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21462"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "21558.pdf",
+"FileMime": "application/pdf",
+"FileSize": "239505",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.558 פרסום תעודות של מדינת ישראל"
+},
+"Description": null,
+"UrlName": "historical-instructions-21558"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60207.pdf",
+"FileMime": "application/pdf",
+"FileSize": "266194",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.207 הוראות נוהל לטיפול בבקשות הסגרה ממדינות זרות"
+},
+"Description": null,
+"UrlName": "historical-instructions-60207"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "21651.pdf",
+"FileMime": "application/pdf",
+"FileSize": "457492",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.651 התחייבויות במטבע חוץ"
+},
+"Description": null,
+"UrlName": "historical-instructions-21651"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60209.pdf",
+"FileMime": "application/pdf",
+"FileSize": "283662",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.209 נוהל תיאור הצדדים למסמך"
+},
+"Description": null,
+"UrlName": "historical-instructions-60209"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21057.pdf",
+"FileMime": "application/pdf",
+"FileSize": "248374",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.057 חובת אפוטרופוס על חולי נפש לשלם דמי אישפוז"
+},
+"Description": null,
+"UrlName": "historical-instructions-21057"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21952.pdf",
+"FileMime": "application/pdf",
+"FileSize": "325965",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.952 המצאת מידע על-ידי הבנקים לאפוטרופוס הכללי"
+},
+"Description": null,
+"UrlName": "historical-instructions-21952"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21415.pdf",
+"FileMime": "application/pdf",
+"FileSize": "175352",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.415 חוק יסוד: דיון בחוקים המשנים הוראה משוריינת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21415"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60210.pdf",
+"FileMime": "application/pdf",
+"FileSize": "93692",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.210 נוהל תאריך חתימת המסמך"
+},
+"Description": null,
+"UrlName": "historical-instructions-60210"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21924.pdf",
+"FileMime": "application/pdf",
+"FileSize": "276280",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.924 ריכוז חומר על-ידי מוסדות התכנון לצורך ניהול הליכים משפטיים על בניה ללא רשיון"
+},
+"Description": null,
+"UrlName": "historical-instructions-21924"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "21778.pdf",
+"FileMime": "application/pdf",
+"FileSize": "54556",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.778 זכותה של המשטרה לקבל סליל הקלטה של שידור"
+},
+"Description": null,
+"UrlName": "historical-instructions-21778"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53015part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "818044",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.015 הכלל הפוסל עדות שמיעה (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53015a"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22012.pdf",
+"FileMime": "application/pdf",
+"FileSize": "214022",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.012 המצאת מסמכים מחוץ לגבולות המדינה בענייני אישות"
+},
+"Description": null,
+"UrlName": "historical-instructions-22012"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21416.pdf",
+"FileMime": "application/pdf",
+"FileSize": "142876",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.416 בחירת נשיא המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21416"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53015part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "614625",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.015 הכלל הפוסל עדות שמיעה (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53015b"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60208.pdf",
+"FileMime": "application/pdf",
+"FileSize": "328931",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.208 נוסח להסכם הסגרה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60208"
+},
+{
+"Data": {
+"Date": "1973-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "21583.pdf",
+"FileMime": "application/pdf",
+"FileSize": "301190",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.583 הפחתת שכר בשל שביתת האטה מיזמת המעביד"
+},
+"Description": null,
+"UrlName": "historical-instructions-21583"
+},
+{
+"Data": {
+"Date": "1973-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21276.pdf",
+"FileMime": "application/pdf",
+"FileSize": "72255",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.276 עיון בדו\"ח סודי של ועדת חקירה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21276"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21411.pdf",
+"FileMime": "application/pdf",
+"FileSize": "126533",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.411 סעיף 108(ב) לתקנון הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21411"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22011.pdf",
+"FileMime": "application/pdf",
+"FileSize": "189756",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.011 אימוץ ילד לא יהודי בחו\"ל"
+},
+"Description": null,
+"UrlName": "historical-instructions-22011"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "277741",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.003 גביית קנסות מחברות בפירוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-28003"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_81002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "99967",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "81.002 העסקת אזרחים באורח ארעי על בסיס קבלני על-ידי משרד התקשורת"
+},
+"Description": null,
+"UrlName": "historical-instructions-81002"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21919.pdf",
+"FileMime": "application/pdf",
+"FileSize": "245431",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.919 הדבקת מודעות ברשות הרבים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21919"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50053.pdf",
+"FileMime": "application/pdf",
+"FileSize": "66073",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.053 תביעות על עבירות לפי פקודת התעבורה"
+},
+"Description": null,
+"UrlName": "historical-instructions-50053"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21861.pdf",
+"FileMime": "application/pdf",
+"FileSize": "103375",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.861 תביעת ארגון רופאים עובדי המדינה לשתף את נציגו בהנהלת משרד הבריאות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21861"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21923.pdf",
+"FileMime": "application/pdf",
+"FileSize": "104718",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.923 בתים מסוכנים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21923"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21920.pdf",
+"FileMime": "application/pdf",
+"FileSize": "135191",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.920 חוק התכנון והבניה, תשכ\"ה - 1965: ביצוע צוי הריסה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21920"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50055.pdf",
+"FileMime": "application/pdf",
+"FileSize": "233686",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.055 קוים מנחים בענין פרסומים בקשר למעצר, חיפוש ומשפט פלילי"
+},
+"Description": null,
+"UrlName": "historical-instructions-50055"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21921.pdf",
+"FileMime": "application/pdf",
+"FileSize": "135191",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.921 תשלום מס השבחה על-ידי המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21921"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60205.pdf",
+"FileMime": "application/pdf",
+"FileSize": "93917",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.205 נוהל בקשות פטנט מטעם המדינה בארצות חוץ"
+},
+"Description": null,
+"UrlName": "historical-instructions-60205"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21413.pdf",
+"FileMime": "application/pdf",
+"FileSize": "102554",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.413 השתתפות מזכיר הכנסת בישיבות ועדות הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21413"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21414.pdf",
+"FileMime": "application/pdf",
+"FileSize": "127089",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.414 הצעת חוק יסוד - דרך חקיקתו"
+},
+"Description": null,
+"UrlName": "historical-instructions-21414"
+},
+{
+"Data": {
+"Date": "1972-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21928.pdf",
+"FileMime": "application/pdf",
+"FileSize": "174618",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.928 סמכות בית משפט צבאי לשבת בדינם של תושבי ישראל"
+},
+"Description": null,
+"UrlName": "historical-instructions-21928"
+},
+{
+"Data": {
+"Date": "1972-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_10001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "99711",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "10.001 הוראות חוק - סמכויות וחובות הממשלה, השרים, ועדות הכנסת וממלאי תפקידים שונים"
+},
+"Description": null,
+"UrlName": "historical-instructions-10001"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53014.pdf",
+"FileMime": "application/pdf",
+"FileSize": "1000961",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.014 רלבנטיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-53014"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21917.pdf",
+"FileMime": "application/pdf",
+"FileSize": "59724",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.917 אצילת סמכויות למהנדס רשות מקומית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21917"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50048.pdf",
+"FileMime": "application/pdf",
+"FileSize": "123610",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.048 הארכת תקופת תנאי"
+},
+"Description": null,
+"UrlName": "historical-instructions-50048"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21913part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "796079",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.913 צוי הריסה לפי חוק התכנון והבניה, תשכ\"ה - 1965 (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-21913"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21910.pdf",
+"FileMime": "application/pdf",
+"FileSize": "65080",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.910 הוראות סעיף 23 לחוק התכנון והבניה, תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-21910"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21914.pdf",
+"FileMime": "application/pdf",
+"FileSize": "183387",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.914 ועדות לתכנון ולבניה - מספר משתתפים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21914"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60204.pdf",
+"FileMime": "application/pdf",
+"FileSize": "98100",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.204 מסירת הודעות על הפקעות מקרקעין"
+},
+"Description": null,
+"UrlName": "historical-instructions-60204"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21913part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "814516",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.913 צוי הריסה לפי חוק התכנון והבניה, תשכ\"ה - 1965 (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-21913b"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60018.pdf",
+"FileMime": "application/pdf",
+"FileSize": "149730",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.018 נוהל קבלת מתמחים והעסקתם"
+},
+"Description": null,
+"UrlName": "historical-instructions-60018"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "289354",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.005 מינוי בודק - סעיף 102 לפקודת החברות"
+},
+"Description": null,
+"UrlName": "historical-instructions-28005"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21155.pdf",
+"FileMime": "application/pdf",
+"FileSize": "1022703",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.155 סמכות בית המשפט המחוזי להורות על הפסקת הריון"
+},
+"Description": null,
+"UrlName": "historical-instructions-21155"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60109.pdf",
+"FileMime": "application/pdf",
+"FileSize": "64341",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.109 אמנה בדבר גביית מזונות בחו\"ל"
+},
+"Description": null,
+"UrlName": "historical-instructions-60109"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21915.pdf",
+"FileMime": "application/pdf",
+"FileSize": "59709",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.915 בקשה להיתר ביצוע עבודה לפי חוק התכנון והבניה, תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-21915"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21916.pdf",
+"FileMime": "application/pdf",
+"FileSize": "55622",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.916 הנמקת הודעות סירוב לפונים לועדות תכנון ובניה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21916"
+},
+{
+"Data": {
+"Date": "1972-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "1972-22.pdf",
+"FileMime": "application/pdf",
+"FileSize": "4495207",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "אמנות בינלאומיות"
+},
+"Description": null,
+"UrlName": "1972-22"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "733987",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.004 תשלום דיבידנד על-ידי חברה בע\"מ"
+},
+"Description": null,
+"UrlName": "historical-instructions-28004"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_25001part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "647899",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "25.001 חוקי הנכים - פגיעה עקב השירות בצה\"ל (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-25001b"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60104.pdf",
+"FileMime": "application/pdf",
+"FileSize": "69771",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.104 חקיקה - יזמה ועקרונות הצגתה בממשלה ובכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-60104"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21275.pdf",
+"FileMime": "application/pdf",
+"FileSize": "507212",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.275 ועדת חקירה - תאונת אויר - פרסום הדו\"ח"
+},
+"Description": null,
+"UrlName": "historical-instructions-21275"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21410.pdf",
+"FileMime": "application/pdf",
+"FileSize": "248079",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.410 המשמעות החוקתית של קוי יסוד"
+},
+"Description": null,
+"UrlName": "historical-instructions-21410"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50049.pdf",
+"FileMime": "application/pdf",
+"FileSize": "44971",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.049 הגשת כתבי אישום בענין משכב זכר"
+},
+"Description": null,
+"UrlName": "historical-instructions-50049"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51019.pdf",
+"FileMime": "application/pdf",
+"FileSize": "345944",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.019 זכויותיו של מי שנעצר על ידי המשטרה"
+},
+"Description": null,
+"UrlName": "historical-instructions-51019"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21451.pdf",
+"FileMime": "application/pdf",
+"FileSize": "259045",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.451 סגן שר - דרכי מינויו ותפקידיו"
+},
+"Description": null,
+"UrlName": "historical-instructions-21451"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_25001part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "750980",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "25.001 חוקי הנכים - פגיעה עקב השירות בצה\"ל (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-25001"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60113.pdf",
+"FileMime": "application/pdf",
+"FileSize": "104634",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.113 הוצאה לפועל של פסקי דין נגד המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60113"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24015.pdf",
+"FileMime": "application/pdf",
+"FileSize": "389039",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.015 זכות תושב בשטחים המוחזקים לרכוש נכס דלא ניידי בישראל"
+},
+"Description": null,
+"UrlName": "historical-instructions-24015"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60203.pdf",
+"FileMime": "application/pdf",
+"FileSize": "99081",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.203 נוהל מתן היתר לטיפול בתביעות לפיצויים אישיים מחוץ-לארץ"
+},
+"Description": null,
+"UrlName": "historical-instructions-60203"
+},
+{
+"Data": {
+"Date": "1971-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21860.pdf",
+"FileMime": "application/pdf",
+"FileSize": "86745",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.860 חוק שירות המדינה (גמלאות) - העסקה עובד מעבר לגיל 65"
+},
+"Description": null,
+"UrlName": "historical-instructions-21860"
+},
+{
+"Data": {
+"Date": "1971-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21908.pdf",
+"FileMime": "application/pdf",
+"FileSize": "250612",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.908 חבר מועצה של רשות מקומית המעונין בחוזה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21908"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "21600.pdf",
+"FileMime": "application/pdf",
+"FileSize": "100171",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.600 חיסוי דברים ומסמכים שהוחלפו בין לקוח ועורך דינו"
+},
+"Description": null,
+"UrlName": "historical-instructions-21600"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60119.pdf",
+"FileMime": "application/pdf",
+"FileSize": "57488",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.119 נוהל ביצוע פעולות משפטיות שלא על ידי עובדי המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60119"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "21629part3.pdf",
+"FileMime": "application/pdf",
+"FileSize": "458644",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.629 תולדות התחיקה בקשר למועצת הרבנות הראשית (חלק ג')"
+},
+"Description": null,
+"UrlName": "historical-instructions-21629c"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50035.pdf",
+"FileMime": "application/pdf",
+"FileSize": "191959",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.035 יומן מעקב -50.035 יומן מעקב - בזיון בית המשפט, כפיית גט"
+},
+"Description": null,
+"UrlName": "historical-instructions-50035"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50028.pdf",
+"FileMime": "application/pdf",
+"FileSize": "300989",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.028 פרק ז' לחוק דיני העונשין (דרכי ענישה) (נוסח משולב), תש\"ל - 1970 - החזקה במוסד סגור (סעיפים 45-49 לחוק)"
+},
+"Description": null,
+"UrlName": "historical-instructions-50028"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "10000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "77202",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "10.000 מבנה משרד המשפטים"
+},
+"Description": null,
+"UrlName": "historical-instructions-10000"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50046.pdf",
+"FileMime": "application/pdf",
+"FileSize": "120995",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.046 עיכוב יציאה לחו\"ל - נתבעים בהליכים אזרחיים ומנהלי חברות בפירוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-50046"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53013part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "459970",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.013 זכות הנאשם לחיסוי שיחות שבינו לבין סניגורו (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53013a"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_UseArabic.pdf",
+"FileMime": "application/pdf",
+"FileSize": "298753",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "שימוש בשפה הערבית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21556"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50025.pdf",
+"FileMime": "application/pdf",
+"FileSize": "115024",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.025 הליכים משמעתיים נגד עובדי המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-50025"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50047.pdf",
+"FileMime": "application/pdf",
+"FileSize": "83856",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.047 בעילת קטינות"
+},
+"Description": null,
+"UrlName": "historical-instructions-50047"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_52006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "155201",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "52.006 ועדת שחרורים - הכנת חומר של ב\"כ היועץ המשפטי לממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-52006"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50044.pdf",
+"FileMime": "application/pdf",
+"FileSize": "221550",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.044 נוהל מעצר ושחרור בערבות של נישומים החשודים בביצוע עבירה על סעיפים 217, 220 לפקודת מס הכנסה"
+},
+"Description": null,
+"UrlName": "historical-instructions-50044"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60103.pdf",
+"FileMime": "application/pdf",
+"FileSize": "95083",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.103 נוהל לטיפול בבקשות עזרה משפטית לעובדי מדינה שהובאו בפלילים ולדין משמעתי"
+},
+"Description": null,
+"UrlName": "historical-instructions-60103"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60200.pdf",
+"FileMime": "application/pdf",
+"FileSize": "388474",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.200 חקיקת משנה רטרואקטיבית - נוהל"
+},
+"Description": null,
+"UrlName": "historical-instructions-60200"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "21629part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "417961",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.629 תולדות התחיקה בקשר למועצת הרבנות הראשית (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-21629"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "21629part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "449699",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.629 תולדות התחיקה בקשר למועצת הרבנות הראשית (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-21629b"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "21508.pdf",
+"FileMime": "application/pdf",
+"FileSize": "238199",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.508 סעיף 53א' לחוק לעידוד השקעות הון, תשי\"ט - 1959"
+},
+"Description": null,
+"UrlName": "historical-instructions-21508"
+},
+{
+"Data": {
+"Date": "1971-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "190074",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.001 משפט לפי תקנות ההגנה (כספים), 1941 - עיכוב פעולות (כופר)"
+},
+"Description": null,
+"UrlName": "historical-instructions-51001"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21906.pdf",
+"FileMime": "application/pdf",
+"FileSize": "131610",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.906 חלוקה חדשה (רפרצלציה)"
+},
+"Description": null,
+"UrlName": "historical-instructions-21906"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60117part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "406378",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.117 סקירה בנושא של הכנת תכניות, שינוי תכניות וביטול תכניות לפי חוק התכנון והבניה, תשכ\"ה-1965 (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-60117a"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21858.pdf",
+"FileMime": "application/pdf",
+"FileSize": "93737",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.858 חוק שירות המדינה (משמעת) - פרסום התראה או נזיפה שניתנו על ידי שר או מנהל כללי"
+},
+"Description": null,
+"UrlName": "historical-instructions-21858"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50030.pdf",
+"FileMime": "application/pdf",
+"FileSize": "171130",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.030 נוהל ייצוג המדינה בפני בתי-דין לעבודה"
+},
+"Description": null,
+"UrlName": "historical-instructions-50030"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50037.pdf",
+"FileMime": "application/pdf",
+"FileSize": "173701",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.037 אימוץ ילדים על-ידי קרובי משפחה"
+},
+"Description": null,
+"UrlName": "historical-instructions-50037"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21905.pdf",
+"FileMime": "application/pdf",
+"FileSize": "82293",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.905 סעיף 43 לחוק התכנון והבניה, תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-21905"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "21507.pdf",
+"FileMime": "application/pdf",
+"FileSize": "87704",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.507 סעיף 5 לחוק התקציב לשנת 1970/71, תש\"ל - 1970"
+},
+"Description": null,
+"UrlName": "historical-instructions-21507"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "93801",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.001 מינוי מפרקים ונאמנים"
+},
+"Description": null,
+"UrlName": "historical-instructions-28001"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53012.pdf",
+"FileMime": "application/pdf",
+"FileSize": "478943",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.012 עבירות על פקודת הסמים המסוכנים - שיקולים בהטלת העונש"
+},
+"Description": null,
+"UrlName": "historical-instructions-53012"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53011part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "356270",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.011 רענון זכרון (חלק ב)"
+},
+"Description": null,
+"UrlName": "historical-instructions-53011b"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21907.pdf",
+"FileMime": "application/pdf",
+"FileSize": "134092",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.907 הערכת פיצויים בגין שטחים ציבוריים שהופקעו על-פי פקודת הקרקעות (רכישה לצרכי ציבור)"
+},
+"Description": null,
+"UrlName": "historical-instructions-21907"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53011part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "331352",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.011 רענון זכרון (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53011a"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60117part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "479573",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.117 סקירה בנושא של הכנת תכניות, שינוי תכניות וביטול תכניות לפי חוק התכנון והבניה, תשכ\"ה-1965 (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-60117b"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "21725.pdf",
+"FileMime": "application/pdf",
+"FileSize": "60523",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.725 חוק כלי הירייה, תש\"ט - 1949 - סעיף 1 לחוק ייצור כדורים לרובי-אויר"
+},
+"Description": null,
+"UrlName": "historical-instructions-21725"
+},
+{
+"Data": {
+"Date": "1970-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50012.pdf",
+"FileMime": "application/pdf",
+"FileSize": "72357",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.012 ניסוח כתבי אישום בעבירות עושק"
+},
+"Description": null,
+"UrlName": "historical-instructions-50012"
+},
+{
+"Data": {
+"Date": "1970-10-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_27003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "353873",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "27.003 תקיפת מטרות צבאיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-27003"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53010part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "556479",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.010 הודאות (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53010b"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "472576",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.005 נסיבות מחמירות לצורך חוק לתיקון דיני העונשין (עבירות מרמה, סחיטה ועושק), תשכ\"ג - 1963"
+},
+"Description": null,
+"UrlName": "historical-instructions-53005"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53006contentonly.pdf",
+"FileMime": "application/pdf",
+"FileSize": "154852",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.006 סיוע במשפטים פליליים - תוכן העניינים"
+},
+"Description": null,
+"UrlName": "historical-instructions-53006"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_10014.pdf",
+"FileMime": "application/pdf",
+"FileSize": "85660",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "10.014 הממונה על הדרכה משפטית - הגדרת תפקיד"
+},
+"Description": null,
+"UrlName": "historical-instructions-10014"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_28000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "252543",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "28.000 שינוי תזכיר של חברה"
+},
+"Description": null,
+"UrlName": "historical-instructions-28000"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60116part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "424706",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.116 סדרי הטיפול בהפקעות - נוהל (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-60116a"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53008.pdf",
+"FileMime": "application/pdf",
+"FileSize": "486068",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.008 זיהוי על-פי טביעות אצבע ועקבות נעליים"
+},
+"Description": null,
+"UrlName": "historical-instructions-53008"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60116part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "536359",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.116 סדרי הטיפול בהפקעות - נוהל (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-60116b"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50033.pdf",
+"FileMime": "application/pdf",
+"FileSize": "101376",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.033 נהיגה אחורנית - המצאת הוכחות על-ידי התביעה"
+},
+"Description": null,
+"UrlName": "historical-instructions-50033"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21375.pdf",
+"FileMime": "application/pdf",
+"FileSize": "167580",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.375 תקנות ניירות ערך (דו\"חות תקופתיים ומידיים), תש\"ל - 1970"
+},
+"Description": null,
+"UrlName": "historical-instructions-21375"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21800.pdf",
+"FileMime": "application/pdf",
+"FileSize": "34121",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.800 תחולת חוק הביטוח הלאומי על שופטים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21800"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21461.pdf",
+"FileMime": "application/pdf",
+"FileSize": "611752",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.461 סמכות הממשלה להגביל את סמכויותיה בחוזה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21461"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53007.pdf",
+"FileMime": "application/pdf",
+"FileSize": "514253",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.007 עבירות שיש עמן קלון"
+},
+"Description": null,
+"UrlName": "historical-instructions-53007"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53009part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "457843",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.009 מסדר זיהוי (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53009a"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53010part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "559177",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.010 הודאות (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53010a"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53009part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "461424",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.009 מסדר זיהוי (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53009b"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50039.pdf",
+"FileMime": "application/pdf",
+"FileSize": "223298",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.039 עבירה על פקודה הסמים המסוכנים - תחימת סמכויות"
+},
+"Description": null,
+"UrlName": "historical-instructions-50039"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_10013.pdf",
+"FileMime": "application/pdf",
+"FileSize": "57892",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "10.013 הממונה על המחקר המשפטי - הגדרת תפקיד"
+},
+"Description": null,
+"UrlName": "historical-instructions-10013"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50041.pdf",
+"FileMime": "application/pdf",
+"FileSize": "96021",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.041 פרסום פסק דין של בית המשפט העליון בתיקים בטחוניים"
+},
+"Description": null,
+"UrlName": "historical-instructions-50041"
+},
+{
+"Data": {
+"Date": "1970-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53010part3.pdf",
+"FileMime": "application/pdf",
+"FileSize": "482495",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.010 הודאות (חלק ג)"
+},
+"Description": null,
+"UrlName": "historical-instructions-53010c"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_69000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "63882",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "69.000 טיפול בפניות בכתב אל עובדי המשרד (אישור קבלת מכתבים)"
+},
+"Description": null,
+"UrlName": "historical-instructions-69000"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53013part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "386685",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.013 זכות הנאשם לחיסוי שיחות שבינו לבין סניגורו (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53013b"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21460.pdf",
+"FileMime": "application/pdf",
+"FileSize": "218799",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.460 הימנעות הממשלה מלפעול בענין שעליו הוגשה הצעה לסדר יומה של הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21460"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50021.pdf",
+"FileMime": "application/pdf",
+"FileSize": "37175",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.021 הערות בתי המשפט - תיקון חקיקה"
+},
+"Description": null,
+"UrlName": "historical-instructions-50021"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51009.pdf",
+"FileMime": "application/pdf",
+"FileSize": "148639",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.009 משפטים בבית משפט לנוער - תיאום שירות המבחן לנוער ומשטרת ישראל"
+},
+"Description": null,
+"UrlName": "historical-instructions-51009"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21525.pdf",
+"FileMime": "application/pdf",
+"FileSize": "201520",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.525 מינוי הרמטכ\"ל"
+},
+"Description": null,
+"UrlName": "historical-instructions-21525"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21459.pdf",
+"FileMime": "application/pdf",
+"FileSize": "68471",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.459 ועדות משנה של הממשלה: צירופו של שר שאינו חבר הועדה הראשית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21459"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21926.pdf",
+"FileMime": "application/pdf",
+"FileSize": "193437",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": ""
+},
+"Description": null,
+"UrlName": "historical-instructions-21926"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "356451",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.004 עד עוין"
+},
+"Description": null,
+"UrlName": "historical-instructions-53004"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24014.pdf",
+"FileMime": "application/pdf",
+"FileSize": "224809",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.014 ערעורים על לוח זכויות והסדר לפי סעיף 59 לפקודת הסדר זכויות במקרקעין (נוסח חדש)"
+},
+"Description": null,
+"UrlName": "historical-instructions-24014"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53002part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "765853",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.002 שחרור בערובה (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53002a"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21554.pdf",
+"FileMime": "application/pdf",
+"FileSize": "81394",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.554 החוק לתיקון סדרי המינהל (החלטות והנמקות), תשי\"ט – 1958 - תחולתו על ועד מחוזי של לשכת עורכי הדין"
+},
+"Description": null,
+"UrlName": "historical-instructions-21554"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21904.pdf",
+"FileMime": "application/pdf",
+"FileSize": "426191",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.904 תכנית אב לירושלים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21904"
+},
+{
+"Data": {
+"Date": "1970-04-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53002part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "545671",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.002 שחרור בערובה (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53002b"
+},
+{
+"Data": {
+"Date": "1970-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_27002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "376547",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "27.002 החובה להחזיר שבויי מלחמה פצועים קשה"
+},
+"Description": null,
+"UrlName": "historical-instructions-27002"
+},
+{
+"Data": {
+"Date": "1970-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_27001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "276951",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "27.001 שירות צבאי של שבויי מלחמה שהוחזרו מהשבי"
+},
+"Description": null,
+"UrlName": "historical-instructions-27001"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53000part2.pdf",
+"FileMime": "application/pdf",
+"FileSize": "532326",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.000 \"דבר מה נוסף\" להודאת נאשם (חלק ב')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53000b"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51014.pdf",
+"FileMime": "application/pdf",
+"FileSize": "124714",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.014 הבאה בחשבון של עבירות אחרות בהן הודה נאשם"
+},
+"Description": null,
+"UrlName": "historical-instructions-51014"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21102.pdf",
+"FileMime": "application/pdf",
+"FileSize": "254696",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.102 סמכות בתי הדין הרבניים לתת צוי ירושה כאשר מתעורר ספק האם קיים יורש נעדר"
+},
+"Description": null,
+"UrlName": "historical-instructions-21102"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21408.pdf",
+"FileMime": "application/pdf",
+"FileSize": "79413",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.408 מעמדו של מזכיר הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21408"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50034.pdf",
+"FileMime": "application/pdf",
+"FileSize": "89504",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.034 עבירות לפי התוספת לחוק סדר הדין הפלילי, תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-50034"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_10012.pdf",
+"FileMime": "application/pdf",
+"FileSize": "63156",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "10.012 מחלקת הייעוץ - תפקידים"
+},
+"Description": null,
+"UrlName": "historical-instructions-10012"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21856.pdf",
+"FileMime": "application/pdf",
+"FileSize": "132134",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.856 העסקת קבלנים לעבודות נקיון במשרדי הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21856"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50036.pdf",
+"FileMime": "application/pdf",
+"FileSize": "197925",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.036 נוהל פעולות באי-כוח היועץ המשפטי לממשלה במשרד הסעד בענייני קטינים וחולי נפש"
+},
+"Description": null,
+"UrlName": "historical-instructions-50036"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21553.pdf",
+"FileMime": "application/pdf",
+"FileSize": "233964",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.553 החוק לתיקון סדרי המינהל (הנמקות) (תיקון), התשכ\"ט - 1969 - תחולתו על תלונות למשטרה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21553"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60114.pdf",
+"FileMime": "application/pdf",
+"FileSize": "55391",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.114 נוהל הפסקת הליכים משפטיים בעבירות פליליות בניגוד לפקודת מס הכנסה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60114"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21409.pdf",
+"FileMime": "application/pdf",
+"FileSize": "100785",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.409 העסקת מועמדים לכנסת שלא נבחרו, כעובדי מדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21409"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "21582.pdf",
+"FileMime": "application/pdf",
+"FileSize": "378485",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.582 סעיף 11(א) לחוק פיצויי פיטורים, תשכ\"ג - 1963 - הרעה מוחשית בתנאי העבודה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21582"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60009.pdf",
+"FileMime": "application/pdf",
+"FileSize": "169652",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.009 נוהל להפעלת חוק החוזים האחידים, תשכ\"ד-1964"
+},
+"Description": null,
+"UrlName": "historical-instructions-60009"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53000part1.pdf",
+"FileMime": "application/pdf",
+"FileSize": "576885",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.000 \"דבר מה נוסף\" להודאת נאשם (חלק א')"
+},
+"Description": null,
+"UrlName": "historical-instructions-53000a"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60108.pdf",
+"FileMime": "application/pdf",
+"FileSize": "44470",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.108 שאילתות והצעות חוק פרטיות - יומן מעקב"
+},
+"Description": null,
+"UrlName": "historical-instructions-60108"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21857.pdf",
+"FileMime": "application/pdf",
+"FileSize": "291893",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.857 \"ארגון ציבורי\" לפי חוק שירות המדינה (גמלאות), תשט\"ו - 1955"
+},
+"Description": null,
+"UrlName": "historical-instructions-21857"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24013.pdf",
+"FileMime": "application/pdf",
+"FileSize": "401633",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.013 התקשרות בעיסקה לפי חוק נכסי המדינה, תשי\"א - 1951"
+},
+"Description": null,
+"UrlName": "historical-instructions-24013"
+},
+{
+"Data": {
+"Date": "1970-01-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_53001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "573427",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "53.001 הבעיות המתעוררות בסעיף 6 לחוק לטיפול בחולי נפש, התשט\"ו - 1955 לאור הפסיקה הישראלית"
+},
+"Description": null,
+"UrlName": "historical-instructions-53001"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "46453",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.005 תוקפם של נישואין המתקיימים בניגוד לחוק לתיקון דיני העונשין (ריבוי נישואין) תשי\"ט - 1959"
+},
+"Description": null,
+"UrlName": "historical-instructions-22005"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50027.pdf",
+"FileMime": "application/pdf",
+"FileSize": "34317",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.027 שחרור בערובה בתנאי של הגבלת חופש ומגורים"
+},
+"Description": null,
+"UrlName": "historical-instructions-50027"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50032.pdf",
+"FileMime": "application/pdf",
+"FileSize": "45776",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.032 ערובה להתייצבות לנשיאת עונש"
+},
+"Description": null,
+"UrlName": "historical-instructions-50032"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "80234",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.003 סמכותם של בתי דין רבניים לגבי אזרחים ישראליים"
+},
+"Description": null,
+"UrlName": "historical-instructions-22003"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21458.pdf",
+"FileMime": "application/pdf",
+"FileSize": "101012",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.458 התפטרות חבר ממשלה מחברותו בכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21458"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21154.pdf",
+"FileMime": "application/pdf",
+"FileSize": "200616",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.154 הקמת בתי משפט לשם דיון בתובענות אזרחיות ברמת הגולן"
+},
+"Description": null,
+"UrlName": "historical-instructions-21154"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_80001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "580631",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "80.001 ניסוח חוזים - קבלת שירותים על בסיס קבלני"
+},
+"Description": null,
+"UrlName": "historical-instructions-80001"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_80000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "255535",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "80.000 בוררויות הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-80000"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21581.pdf",
+"FileMime": "application/pdf",
+"FileSize": "183539",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.581 חוק יישוב סכסוכי עבודה (תיקון), תשכ\"ט - 1969 - סעיף 5א'"
+},
+"Description": null,
+"UrlName": "historical-instructions-21581"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21777.pdf",
+"FileMime": "application/pdf",
+"FileSize": "62208",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.777 חוק הבחירות (דרכי תעמולה), התשי\"ט - 1959 - תעמולת בחירות בטלוויזיה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21777"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23014.pdf",
+"FileMime": "application/pdf",
+"FileSize": "89412",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.014 סיוע לביצוע עבירות על חוק השיפוט הצבאי, תשט\"ו - 1956"
+},
+"Description": null,
+"UrlName": "historical-instructions-23014"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60021.pdf",
+"FileMime": "application/pdf",
+"FileSize": "186545",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.021 ויתור על גביית חובות הנובעים מהליכים משפטיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-60021"
+},
+{
+"Data": {
+"Date": "1969-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21457.pdf",
+"FileMime": "application/pdf",
+"FileSize": "52407",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.457 יציאתו של מזכיר הממשלה לחופשה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21457"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "21627.pdf",
+"FileMime": "application/pdf",
+"FileSize": "390857",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.627 הענקת מעמד עדה דתית לכנסיה האנגליקנית בישראל"
+},
+"Description": null,
+"UrlName": "historical-instructions-21627"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "90427",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.004 פקודת סדר הדין הפלילי (מעצר וחיפוש) (נוסח חדש) - הארכת מעצר מעל 30 יום"
+},
+"Description": null,
+"UrlName": "historical-instructions-50004"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "21504.pdf",
+"FileMime": "application/pdf",
+"FileSize": "45237",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.504 בית אריזה - מעמד לענין סעיף 40א של החוק לעידוד השקעות הון, תשי\"ט - 1959"
+},
+"Description": null,
+"UrlName": "historical-instructions-21504"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60107.pdf",
+"FileMime": "application/pdf",
+"FileSize": "94799",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.107 כללים למינוי יועצים משפטיים בחברות ממשלתיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-60107"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21301.pdf",
+"FileMime": "application/pdf",
+"FileSize": "164969",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.301 פתיחת חטיבת הביניים במסגרת חוק לימוד חובה, תש\"ט - 1949"
+},
+"Description": null,
+"UrlName": "historical-instructions-21301"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21925.pdf",
+"FileMime": "application/pdf",
+"FileSize": "162494",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.925 תקפותן של תקנות ההגנה (שעת חירום), 1945 באיזור יהודה והשומרון"
+},
+"Description": null,
+"UrlName": "historical-instructions-21925"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_27000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "369999",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "27.000 חימושן של אניות סוחר להגנתן"
+},
+"Description": null,
+"UrlName": "historical-instructions-27000"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60019.pdf",
+"FileMime": "application/pdf",
+"FileSize": "63169",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.019 תיקון טעות בחוק שנתקבל - נוהל"
+},
+"Description": null,
+"UrlName": "historical-instructions-60019"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21552.pdf",
+"FileMime": "application/pdf",
+"FileSize": "77039",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.552 מסירת פרטי בדיקה רפואית על-פי חיקוק לנבדק"
+},
+"Description": null,
+"UrlName": "historical-instructions-21552"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21062.pdf",
+"FileMime": "application/pdf",
+"FileSize": "149042",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.062 מינוי אפוטרופסים לחולי נפש - הוראות חוק רלוונטיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21062"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24011.pdf",
+"FileMime": "application/pdf",
+"FileSize": "216302",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.011 פינוי ובינוי של איזורי שיקום"
+},
+"Description": null,
+"UrlName": "historical-instructions-24011"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50026.pdf",
+"FileMime": "application/pdf",
+"FileSize": "33094",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.026 הודעה על בקשה להארכת מעצר לסניגורו של נאשם"
+},
+"Description": null,
+"UrlName": "historical-instructions-50026"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "21505.pdf",
+"FileMime": "application/pdf",
+"FileSize": "90279",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.505 פיצויים על נזקי מלחמה שנגרמו לנכסים בהימצאם בשטחים מוחזקים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21505"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21807.pdf",
+"FileMime": "application/pdf",
+"FileSize": "70173",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.807 ועדת המינויים בשביל שופטים לבתי דין לעבודה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21807"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60020.pdf",
+"FileMime": "application/pdf",
+"FileSize": "29969",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.020 הרשאה בהתאם לחוק נכסי המדינה, תשי\"א - 1951"
+},
+"Description": null,
+"UrlName": "historical-instructions-60020"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21061.pdf",
+"FileMime": "application/pdf",
+"FileSize": "92012",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.061 האפוטרופוס הכללי - ביצוע עסקאות במקרקעין של חולי נפש"
+},
+"Description": null,
+"UrlName": "historical-instructions-21061"
+},
+{
+"Data": {
+"Date": "1969-07-31T22:00:00Z",
+"File": [
+{
+"FileName": "21506.pdf",
+"FileMime": "application/pdf",
+"FileSize": "296823",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.506 גביית אגרות נמל ושטר זכיון צינור הנפט"
+},
+"Description": null,
+"UrlName": "historical-instructions-21506"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23009.pdf",
+"FileMime": "application/pdf",
+"FileSize": "132249",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.009 דין המצהיר הצהרה כוזבת לפי סעיף 37 לפקודת העדות"
+},
+"Description": null,
+"UrlName": "historical-instructions-23009"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_26002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "84133",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "26.002 אמצעי הוכחה בתביעות ילדים למזונות"
+},
+"Description": null,
+"UrlName": "historical-instructions-26002"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "41820",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.003 סמכותו של שופט להתנות תנאי מעצר"
+},
+"Description": null,
+"UrlName": "historical-instructions-23003"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "23528",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.004 סירוב למתן טביעת אצבעות בניגוד לתקנות העונשין (דרכי ענישה), 1954"
+},
+"Description": null,
+"UrlName": "historical-instructions-23004"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "59851",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.000 חוק רכישת מקרקעים (אישור פעולות ופיצויים), תשי\"ג1953- - סעיף 3 לחוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-24000"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24007.pdf",
+"FileMime": "application/pdf",
+"FileSize": "71414",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.007 חוק להסדר תפיסת מקרקעים בשעת חירום, תש\"י - 1949"
+},
+"Description": null,
+"UrlName": "historical-instructions-24007"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_25000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "251904",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "25.000 תביעת נזיקין בישראל בשל תאונה שאירעה בשטח מוחזק"
+},
+"Description": null,
+"UrlName": "historical-instructions-25000"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21855.pdf",
+"FileMime": "application/pdf",
+"FileSize": "107494",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.855 מעמד מתמחים בשירות המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21855"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "65687",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.006 פקודת בתי הסוהר, 1946 - סעיפים 71-77 - רשיון חופשה לאסיר"
+},
+"Description": null,
+"UrlName": "historical-instructions-23006"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "64142",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.004 אישור פעולות לפי חוק מקרקעי ישראל, תש\"ך - 1960 - סעיף 2(6)"
+},
+"Description": null,
+"UrlName": "historical-instructions-24004"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_69003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "49706",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "69.003 רשימת תפוצה"
+},
+"Description": null,
+"UrlName": "historical-instructions-69003"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "42581",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.005 החוק לתיקון דיני עונשין (דרכי ענישה), תשי\"ד - 1954 - סעיף 42"
+},
+"Description": null,
+"UrlName": "historical-instructions-23005"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21551.pdf",
+"FileMime": "application/pdf",
+"FileSize": "88119",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.551 קיום חובת התייעצות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21551"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23011.pdf",
+"FileMime": "application/pdf",
+"FileSize": "51563",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.011 רשיון לפי סעיף 71 לפקודת בתי הסוהר, 1946"
+},
+"Description": null,
+"UrlName": "historical-instructions-23011"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "42885",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.010 חוק אימוץ ילדים, תש\"ך - 1960 - סעיף 8"
+},
+"Description": null,
+"UrlName": "historical-instructions-22010"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "86588",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.002 פיצויים על נזקי מלחמה שנגרמו לנכסים בהימצאם בשטחים מוחזקים"
+},
+"Description": null,
+"UrlName": "historical-instructions-24002"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "272277",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.010 חוק בתים משותפים, תשכ\"א - 1961 - בקשה לפי סעיפים 65 ו-67"
+},
+"Description": null,
+"UrlName": "historical-instructions-24010"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23013.pdf",
+"FileMime": "application/pdf",
+"FileSize": "55979",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.013 מאסר בשל בזיון בית דין או אי-מתן גט"
+},
+"Description": null,
+"UrlName": "historical-instructions-23013"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "49838",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.001 הרשאה לפי חוק נכסי המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-24001"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "37032",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.005 חוק נכסי המדינה, תשי\"א - 1951 - הרשאה לייצג את המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-24005"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "67893",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.006 אחריות לביצוע חוק מינהל מקרקעי ישראל, תש\"ך - 1960"
+},
+"Description": null,
+"UrlName": "historical-instructions-24006"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60107.pdf",
+"FileMime": "application/pdf",
+"FileSize": "94799",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.017 התערבות היועץ המשפטי לממשלה בבקשות למתן צוי ירושה, צוואה וכו' בבתי דין רבניים"
+},
+"Description": null,
+"UrlName": "historical-instructions-60017"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51012.pdf",
+"FileMime": "application/pdf",
+"FileSize": "161240",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.012 עבירות בשטחים מוחזקים - העברת נאשם לאיזור"
+},
+"Description": null,
+"UrlName": "historical-instructions-51012"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23008.pdf",
+"FileMime": "application/pdf",
+"FileSize": "44420",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.008 פקודת בתי הסוהר, 1946 - סעיפים 31 ו - 96"
+},
+"Description": null,
+"UrlName": "historical-instructions-23008"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "78481",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.010 סמכות ועדה השחרורים להמליץ על שחרור אסיר שנדון למאסר עולם"
+},
+"Description": null,
+"UrlName": "historical-instructions-23010"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_23012.pdf",
+"FileMime": "application/pdf",
+"FileSize": "78826",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.012 חוק לתיקון דיני העונשין (עבירות מרמה, סחיטה ועושק), תשכ\"ג - 1963 - סעיפים 14-15 לחוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-23012"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_26000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "46880",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "26.000 שיקולי היועץ המשפטי לממשלה לפי סעיף 8 לחוק העזרה המשפטית למדינות זרות, התשט\"ז - 1956"
+},
+"Description": null,
+"UrlName": "historical-instructions-26000"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_69002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "333005",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "69.002 אבטחת רשומות"
+},
+"Description": null,
+"UrlName": "historical-instructions-69002"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21454.pdf",
+"FileMime": "application/pdf",
+"FileSize": "50622",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.454 הטלת תפקיד להרכיב ממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21454"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_24003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "72082",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "24.003 פקודת האפוטרופוס הכללי, 1944 - סעיפים 19 ו - 20 לפקודה"
+},
+"Description": null,
+"UrlName": "historical-instructions-24003"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_26001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "87491",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "26.001 חוק העזרה המשפטית למדינות זרות, התשט\"ז - 1956 - המצאת פסק דין העוסק בעניינים פיסקליים"
+},
+"Description": null,
+"UrlName": "historical-instructions-26001"
+},
+{
+"Data": {
+"Date": "1969-03-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "20959",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.006 טענת התיישנות בהליכים אזרחיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-51006"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21453.pdf",
+"FileMime": "application/pdf",
+"FileSize": "129152",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.453 נטילת סמכויות על-ידי שר - סעיף 32 לחוק יסוד: הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21453"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21580.pdf",
+"FileMime": "application/pdf",
+"FileSize": "48407",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.580 חוק עבודת נשים, תשי\"ד - 1954 - סעיף 9(ב) - היתר פיטורין"
+},
+"Description": null,
+"UrlName": "historical-instructions-21580"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21727.pdf",
+"FileMime": "application/pdf",
+"FileSize": "48777",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.727 מכון התקנים - תקנים ומפרטים"
+},
+"Description": null,
+"UrlName": "historical-instructions-71727"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21801.pdf",
+"FileMime": "application/pdf",
+"FileSize": "46050",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.801 סמכותו של שר המשפטים למנות שופטים לכהונה בפועל בהתאם לחוק השופטים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21801"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "48375",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.004 פניה לבית המשפט למכירת נכסיו של קטין"
+},
+"Description": null,
+"UrlName": "historical-instructions-22004"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21578.pdf",
+"FileMime": "application/pdf",
+"FileSize": "77033",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.578 חוק שירות התעסוקה, תשי\"ט - 1959 - סעיפים 6 ו - 8 לחוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-21578"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21803.pdf",
+"FileMime": "application/pdf",
+"FileSize": "52406",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.803 ועדת מינוי שופטים - נציגי הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21803"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21851.pdf",
+"FileMime": "application/pdf",
+"FileSize": "65220",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.851 העסקת עובדים בכנסת לפי חוזה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21851"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21852.pdf",
+"FileMime": "application/pdf",
+"FileSize": "66321",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.852 חוק שירות המדינה (משמעת), תשכ\"ג - 1963 - החלתו על אנשים שפסקו להיות עובדי מדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21852"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21550.pdf",
+"FileMime": "application/pdf",
+"FileSize": "228528",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.550 החוק לתיקון סדרי המינהל (הנמקות), תשי\"ט - 1958"
+},
+"Description": null,
+"UrlName": "historical-instructions-21550"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21501.pdf",
+"FileMime": "application/pdf",
+"FileSize": "29335",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.501 חובת ההנמקה בקביעת שומה ובהחלטות על השגות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21501"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21575.pdf",
+"FileMime": "application/pdf",
+"FileSize": "77252",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.575 חוק ישוב סכסוכי עבודה, תשי\"ז - 1957 - אי תחולתו על המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21575"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21452.pdf",
+"FileMime": "application/pdf",
+"FileSize": "59000",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.452 סמכויות שר להסדיר ייצור מצרך על-ידי פיקוח"
+},
+"Description": null,
+"UrlName": "historical-instructions-21452"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21753.pdf",
+"FileMime": "application/pdf",
+"FileSize": "177087",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.753 חובת רכבת ישראל לגדר מסילת ברזל בשטח שיפוטן של רשויות מקומיות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21753"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "62734",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.001 מעמדו של ילד שנולד להורים שנישאו בטקס דתי בחו\"ל"
+},
+"Description": null,
+"UrlName": "historical-instructions-22001"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "96092",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.003 אישומים - חוק דיני העונשין (בטחון המדינה, יחסי חוץ וסודות רשמיים), תשי\"ז - 1957"
+},
+"Description": null,
+"UrlName": "historical-instructions-50003"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21750.pdf",
+"FileMime": "application/pdf",
+"FileSize": "128091",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.750 תפקידו של שוטר הנוכח בעת גביית מסים על-ידי רשות מקומית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21750"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "55570",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.002 הדין החל על יחסים שבין בני הזוג"
+},
+"Description": null,
+"UrlName": "historical-instructions-22002"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21579.pdf",
+"FileMime": "application/pdf",
+"FileSize": "97255",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.579 חוק עבודת נשים, תשי\"ד - 1954 - סעיף 9(ב) - פיטורי עובדת בהריון"
+},
+"Description": null,
+"UrlName": "historical-instructions-21579"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21625.pdf",
+"FileMime": "application/pdf",
+"FileSize": "77960",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.625 תקנות הבחירות למועצת הרבנות הראשית, תשכ\"ג1963"
+},
+"Description": null,
+"UrlName": "historical-instructions-21625"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21806.pdf",
+"FileMime": "application/pdf",
+"FileSize": "92393",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.806 תלונה נגד שופט - סעיף 22 לחוק השופטים, תשי\"ג - 1953"
+},
+"Description": null,
+"UrlName": "historical-instructions-21806"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21850.pdf",
+"FileMime": "application/pdf",
+"FileSize": "48722",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.850 חוק שירות המדינה (סיוג פעילות מפלגתית ומגבית כספים), התשי\"ט - 1959 - אסיפות בקשר לבחירות להסתדרות העובדים הכללית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21850"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21751.pdf",
+"FileMime": "application/pdf",
+"FileSize": "141660",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.751 סמכויות שר הפנים והממונה על המחוז להתערב בניהול ענייניהן של עיריות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21751"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60112.pdf",
+"FileMime": "application/pdf",
+"FileSize": "52733",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.112 הודעות לפי החוק לתיקון דיני העונשין (העלמת עבירות), תשי\"ט-1959"
+},
+"Description": null,
+"UrlName": "historical-instructions-60112"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21577.pdf",
+"FileMime": "application/pdf",
+"FileSize": "92076",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.577 חוק שירות התעסוקה, תשי\"ט - 1959 - סעיף 42 לחוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-21577"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60015.pdf",
+"FileMime": "application/pdf",
+"FileSize": "66465",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.015 נוהל טיפול בהצעות חוק של חברי הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-60015"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21502.pdf",
+"FileMime": "application/pdf",
+"FileSize": "74661",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.502 פירוש המונח \"עוור\" בסעיף 9(5) לפקודת מס הכנסה (נוסח חדש)"
+},
+"Description": null,
+"UrlName": "historical-instructions-21502"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21802.pdf",
+"FileMime": "application/pdf",
+"FileSize": "37772",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.802 שופטי תעבורה זמניים - זכות לקבלת מענק"
+},
+"Description": null,
+"UrlName": "historical-instructions-21802"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21901.pdf",
+"FileMime": "application/pdf",
+"FileSize": "54877",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.901 חוק בנינים גבוהים (חובה להתקין מעלית), תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-2901"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "44279",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.000 חוק הירושה, תשכ\"ה - 1965 - סעיף 75 לחוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-22000"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21576.pdf",
+"FileMime": "application/pdf",
+"FileSize": "39589",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.576 פירוש המונח \"הסכם קיבוצי\" המופיע בחוק הגנת השכר, תשי\"ח - 1958"
+},
+"Description": null,
+"UrlName": "historical-instructions-21576"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21804.pdf",
+"FileMime": "application/pdf",
+"FileSize": "58580",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.804 ועדת מינוי שופטים - נציגי הממשלה והכנסת בועדה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21804"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22007.pdf",
+"FileMime": "application/pdf",
+"FileSize": "83070",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.007 לגיטימציה של ילדים שנולדו מחוץ לנישואין"
+},
+"Description": null,
+"UrlName": "historical-instructions-22007"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21450.pdf",
+"FileMime": "application/pdf",
+"FileSize": "189304",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.450 סודיות דיוני הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21450"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21626.pdf",
+"FileMime": "application/pdf",
+"FileSize": "57788",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.626 סמכות מועצה דתית לכלול בתקציבה הקמת מבנים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21626"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21752.pdf",
+"FileMime": "application/pdf",
+"FileSize": "103056",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.752 חקיקת משנה בעלת תוקף למפרע"
+},
+"Description": null,
+"UrlName": "historical-instructions-21752"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21805.pdf",
+"FileMime": "application/pdf",
+"FileSize": "73948",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.805 תשלום מענק לשופטים שכיהנו כשופטי תעבורה זמניים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21805"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_22006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "91987",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "22.006 הוראות חוק אימוץ ילדים, תש\"ך - 1960"
+},
+"Description": null,
+"UrlName": "historical-instructions-22006"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21728.pdf",
+"FileMime": "application/pdf",
+"FileSize": "134299",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.728 קבלת רשיונות חציבה בהתאם לפקודת המכרות"
+},
+"Description": null,
+"UrlName": "historical-instructions-71728"
+},
+{
+"Data": {
+"Date": "1968-11-30T22:00:00Z",
+"File": [
+{
+"FileName": "21729.pdf",
+"FileMime": "application/pdf",
+"FileSize": "153226",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.729 פירוש סעיף 2 לפקודת ההצגות הציבוריות (ביקורת)"
+},
+"Description": null,
+"UrlName": "historical-instructions-71279"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "34952",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.001 משמעות המונח \"תושב\" בחוק האזרחות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21001"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21060.pdf",
+"FileMime": "application/pdf",
+"FileSize": "30222",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.060 מינוי אפוטרופוס לחולה נפש"
+},
+"Description": null,
+"UrlName": "historical-instructions-21060"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21400.pdf",
+"FileMime": "application/pdf",
+"FileSize": "138660",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.400 הצעה לסדר יומה של הכנסת שהוא \"סוביודיצה\""
+},
+"Description": null,
+"UrlName": "historical-instructions-21400"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21404.pdf",
+"FileMime": "application/pdf",
+"FileSize": "40390",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.404 זכותו של חבר כנסת להתקנת טלפון בדירתו ללא הגבלה שהיא"
+},
+"Description": null,
+"UrlName": "historical-instructions-21404"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "192442",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.000 ניסוח כתבי אישום"
+},
+"Description": null,
+"UrlName": "historical-instructions-50000"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21058.pdf",
+"FileMime": "application/pdf",
+"FileSize": "199046",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.058 מוות בלתי טבעי - ניתוח לאחר המוות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21058"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21153.pdf",
+"FileMime": "application/pdf",
+"FileSize": "105016",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.153 סמכות בתי משפט לדון באורח אינצידנטלי בענייני המעמד האישי"
+},
+"Description": null,
+"UrlName": "historical-instructions-21153"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21328.pdf",
+"FileMime": "application/pdf",
+"FileSize": "58120",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.328 תחולת חוק החנינה על קנסות שהוטלו על הפרת הוראות הנזילות (חבות בריבית)"
+},
+"Description": null,
+"UrlName": "historical-instructions-21328"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "28991",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.005 העברת העתקים של כתבי אישום"
+},
+"Description": null,
+"UrlName": "historical-instructions-50005"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60101.pdf",
+"FileMime": "application/pdf",
+"FileSize": "25366",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.101 משרד הסעד - פעולת באי-כוח היועץ המשפטי לממשלה - קשר שוטף"
+},
+"Description": null,
+"UrlName": "historical-instructions-60101"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_70005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "39530",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "70.005 חנינות - דו\"ח חודשי"
+},
+"Description": null,
+"UrlName": "historical-instructions-70005"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_70009.pdf",
+"FileMime": "application/pdf",
+"FileSize": "78105",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "70.009 דיווח - פרקליטות המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-70009"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "117823",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.000 סעיף 20 לחוק יסוד: הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21000"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_64001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "25011",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "64.001 חוזים עם גורמי חוץ - תחולת החוק הישראלי"
+},
+"Description": null,
+"UrlName": "historical-instructions-64001"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_69001.pdf",
+"FileMime": "application/pdf",
+"FileSize": "19911",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "69.001 פנייה לגורמי ממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-69001"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21054.pdf",
+"FileMime": "application/pdf",
+"FileSize": "50925",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.054 שחרור לניסיון של חולה המאושפז לפי צו בית משפט"
+},
+"Description": null,
+"UrlName": "historical-instructions-21054"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21251.pdf",
+"FileMime": "application/pdf",
+"FileSize": "54569",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.251 חוק הדרכונים, תשי\"ב - 1952 - סעיף 6 - שיקול דעתו של שר הפנים בהפעלת סמכויותיו למתן דרכונים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21251"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21326.pdf",
+"FileMime": "application/pdf",
+"FileSize": "362485",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.326 סמכות נשיא המדינה לחון נידונים בבתי דין משמעתיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21326"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51003.pdf",
+"FileMime": "application/pdf",
+"FileSize": "29150",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.003 הזמנת רופאים כעדים"
+},
+"Description": null,
+"UrlName": "historical-instructions-51003"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21101.pdf",
+"FileMime": "application/pdf",
+"FileSize": "305057",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.101 סמכות בית דין רבני לפסוק על פינוי מושכר"
+},
+"Description": null,
+"UrlName": "historical-instructions-21101"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21227.pdf",
+"FileMime": "application/pdf",
+"FileSize": "151891",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.227 חוק הדיינים, תשט\"ו - 1955 - השתתפות רב ראשי בהרכב בית הדין הרבני הגדול"
+},
+"Description": null,
+"UrlName": "historical-instructions-21227"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21228.pdf",
+"FileMime": "application/pdf",
+"FileSize": "76960",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.228 חוק הדיינים, תשט\"ו - 1955 - סעיף 4"
+},
+"Description": null,
+"UrlName": "historical-instructions-21228"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21325.pdf",
+"FileMime": "application/pdf",
+"FileSize": "50023",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.325 חנינה - החובה לתת נימוקים בעת הפעלת סמכות החנינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21325"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "45268",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.006 אזרחות של קטינים - רכישה ואובדנה של אזרחות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21006"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21052.pdf",
+"FileMime": "application/pdf",
+"FileSize": "55401",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.052 השמדת מזון קלוקל - סמכות רופא ממשלתי"
+},
+"Description": null,
+"UrlName": "historical-instructions-21052"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21250.pdf",
+"FileMime": "application/pdf",
+"FileSize": "65838",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.250 חוק הדרכונים, תשי\"ב1952- - קיצור תקופת תוקפם של דרכונים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21250"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21201.pdf",
+"FileMime": "application/pdf",
+"FileSize": "82678",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.201 תוקפו של דבר המלך לא\"י (הכותל המערבי), 1931"
+},
+"Description": null,
+"UrlName": "historical-instructions-21201"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21405.pdf",
+"FileMime": "application/pdf",
+"FileSize": "39964",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.405 זכותו של חבר כנסת לקבל חינם חומר פרסום של הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21405"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21051.pdf",
+"FileMime": "application/pdf",
+"FileSize": "90035",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.051 אחריות פלילית ואזרחית של רופא המבצע ניתוח באדם לפי בקשתו, כשהניתוח אינו דרוש מבחינה רפואית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21051"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21151.pdf",
+"FileMime": "application/pdf",
+"FileSize": "38785",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.151 שיפוט מחוץ לגבולות המדינה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21151"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21152.pdf",
+"FileMime": "application/pdf",
+"FileSize": "62895",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.152 מינוי נשיאים של בתי משפט מחוזיים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21152"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21327.pdf",
+"FileMime": "application/pdf",
+"FileSize": "67496",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.327 חנינה - שאילתות בכנסת בדבר הפעלת הסמכות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21327"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21401.pdf",
+"FileMime": "application/pdf",
+"FileSize": "52687",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.401 סמכויות ועדת הכנסת לפי סעיף 12(א) לתקנון הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21401"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21300.pdf",
+"FileMime": "application/pdf",
+"FileSize": "120528",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.300 חוק חינוך ממלכתי, תשי\"ג - 1953 - סמכויות המועצה לחינוך ממלכתי דתי"
+},
+"Description": null,
+"UrlName": "historical-instructions-21300"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21402.pdf",
+"FileMime": "application/pdf",
+"FileSize": "50028",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.402 חוק גמלאות לחברי הכנסת, תשי\"ח - 1958"
+},
+"Description": null,
+"UrlName": "historical-instructions-21402"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21403.pdf",
+"FileMime": "application/pdf",
+"FileSize": "34581",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.403 חסינות לחבר כנסת גם בתפקידו כעורך עתון"
+},
+"Description": null,
+"UrlName": "historical-instructions-21403"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21407.pdf",
+"FileMime": "application/pdf",
+"FileSize": "237173",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.407 זכותו של חבר כנסת למשלוח מכתבים חינם מבניין הכנסת"
+},
+"Description": null,
+"UrlName": "historical-instructions-21407"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "62168",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.005 הצהרת ויתור על אזרחות לגבי קטינים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21005"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60102.pdf",
+"FileMime": "application/pdf",
+"FileSize": "21495",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.102 מינוי עובדי משרד הסעד כאפוטרופסים"
+},
+"Description": null,
+"UrlName": "historical-instructions-60102"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21226.pdf",
+"FileMime": "application/pdf",
+"FileSize": "41147",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.226 חוק הדיינים, תשט\"ו1955- - מינוי דיינים (כתב מינוי, הצהרת אמונים)"
+},
+"Description": null,
+"UrlName": "historical-instructions-21226"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_10011.pdf",
+"FileMime": "application/pdf",
+"FileSize": "52448",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "10.011 הממונה על החקיקה הפיסקלית"
+},
+"Description": null,
+"UrlName": "historical-instructions-10011"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21050.pdf",
+"FileMime": "application/pdf",
+"FileSize": "51857",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.050 פקודת בריאות העם, קביעת סיבת מוות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21050"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21100.pdf",
+"FileMime": "application/pdf",
+"FileSize": "105616",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.100 דרכי ההוכחה בפני בתי דין רבניים"
+},
+"Description": null,
+"UrlName": "historical-instructions-21100"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21150.pdf",
+"FileMime": "application/pdf",
+"FileSize": "41444",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.150 חוק בתי המשפט, תשי\"ז - 1957 - סעיף 25"
+},
+"Description": null,
+"UrlName": "historical-instructions-21150"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50006.pdf",
+"FileMime": "application/pdf",
+"FileSize": "33093",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.006 עררים על החלטה לא להעמיד לדין - סעיף 60 לחוק סדר הדין הפלילי, תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-50006"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21252.pdf",
+"FileMime": "application/pdf",
+"FileSize": "108764",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.252 חוק הדרכונים, תשי\"ב - 1952 - סמכות שר הפנים לסירוב מתן דרכון או לקיצור תקופת תוקפו"
+},
+"Description": null,
+"UrlName": "historical-instructions-21252"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "25303",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.005 אישום ברצח - צירוף האשמות"
+},
+"Description": null,
+"UrlName": "historical-instructions-51005"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_21009.pdf",
+"FileMime": "application/pdf",
+"FileSize": "298249",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.009 חוק האזרחות - תעודה לפי סעיף 15"
+},
+"Description": null,
+"UrlName": "historical-instructions-21009"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_63000.pdf",
+"FileMime": "application/pdf",
+"FileSize": "52163",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "63.000 חקיקה - נוהל הכנת נוסח חדש ונוסח משולב (סעיף 16 לפקודת סדרי השלטון והמשפט, תש\"ח-1948)"
+},
+"Description": null,
+"UrlName": "historical-instructions-63000"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_70011.pdf",
+"FileMime": "application/pdf",
+"FileSize": "23307",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "70.011 דיווח - שטחים מוחזקים"
+},
+"Description": null,
+"UrlName": "historical-instructions-70011"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51002.pdf",
+"FileMime": "application/pdf",
+"FileSize": "28985",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.002 עבירות לפי החוק לעשיית דין בנאצים ובעוזריהם, תש\"י1950- - אישור היועץ המשפטי לממשלה להגשת כתבי אישום"
+},
+"Description": null,
+"UrlName": "historical-instructions-51002"
+},
+{
+"Data": {
+"Date": "1968-10-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_51004.pdf",
+"FileMime": "application/pdf",
+"FileSize": "361452",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "51.004 חוק לטיפול בחולי נפש, תשט\"ו - 1955 - עדות רופאים בבית משפט"
+},
+"Description": null,
+"UrlName": "historical-instructions-51004"
+},
+{
+"Data": {
+"Date": "1968-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "388803",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.010 נוהל טיפול בהצעות חוק"
+},
+"Description": null,
+"UrlName": "historical-instructions-60010"
+},
+{
+"Data": {
+"Date": "1968-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60014.pdf",
+"FileMime": "application/pdf",
+"FileSize": "28377",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.014 צורת עריכת ההצעה הכחולה"
+},
+"Description": null,
+"UrlName": "historical-instructions-60014"
+},
+{
+"Data": {
+"Date": "1968-09-30T22:00:00Z",
+"File": [
+{
+"FileName": "10010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "225227",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "10.010 חקיקה - תחומי אחריות"
+},
+"Description": null,
+"UrlName": "historical-instructions-10010"
+},
+{
+"Data": {
+"Date": "1967-12-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_50010.pdf",
+"FileMime": "application/pdf",
+"FileSize": "274972",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "50.010 נוהל פעולה בפני ועדת שחרורים"
+},
+"Description": null,
+"UrlName": "historical-instructions-50010"
+},
+{
+"Data": {
+"Date": "1967-08-31T22:00:00Z",
+"File": [
+{
+"FileName": "historical-instructions_60005.pdf",
+"FileMime": "application/pdf",
+"FileSize": "26039",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "60.005 הועדה לניסוח חוזים"
+},
+"Description": null,
+"UrlName": "historical-instructions-60005"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "historical-instructions_21557.pdf",
+"FileMime": "application/pdf",
+"FileSize": "77008",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.557 משא ומתן עם המדינה - שינוי צד לעיסקה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21557"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "historical-instructions_214242.pdf",
+"FileMime": "application/pdf",
+"FileSize": "27666",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.424.2 חוק מימון מפלגות, תשל\"ג - 1973 - סעיף 13 - מימון הוצאות שוטפות: פרישת ח\"כים מסיעתם"
+},
+"Description": null,
+"UrlName": "historical-instructions-214242"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "21584.pdf",
+"FileMime": "application/pdf",
+"FileSize": "642089",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.584 היתרי עבודה במנוחה השבועית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21584"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "historical-instructions_68099.pdf",
+"FileMime": "application/pdf",
+"FileSize": "90555",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "68.099 פרסומים של משרד המשפטים"
+},
+"Description": null,
+"UrlName": "historical-instructions-68099"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "historical-instructions_21867.pdf",
+"FileMime": "application/pdf",
+"FileSize": "44041",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.867 תקשי\"ר: טובת הנאה אסורה לעובד מדינה: השתלמות על חשבון חברה מסחרית"
+},
+"Description": null,
+"UrlName": "historical-instructions-21867"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "historical-instructions_21424.pdf",
+"FileMime": "application/pdf",
+"FileSize": "159734",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.424 חוק מימון מפלגות, תשל\"ג - 1973 - תשלום הוצאות שוטפות"
+},
+"Description": null,
+"UrlName": "historical-instructions-21424"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "historical-instructions_23007.pdf",
+"FileMime": "application/pdf",
+"FileSize": "109788",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "23.007 ערר על החלטת המשטרה שלא להעמיד לדין בהתאם לסעיף 58 לחוק סדר הדין הפלילי, תשכ\"ה - 1965"
+},
+"Description": null,
+"UrlName": "historical-instructions-23007"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "historical-instructions_21433a.pdf",
+"FileMime": "application/pdf",
+"FileSize": "132549",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.433א' ניגוד עניינים בין התפקיד של יו\"ר ועדת הכספים לבין התפקיד של יו\"ר הועדה המייעצת לבנק ישראל"
+},
+"Description": null,
+"UrlName": "historical-instructions-21433a"
+},
+{
+"Data": {
+"File": [
+{
+"FileName": "historical-instructions_21456.pdf",
+"FileMime": "application/pdf",
+"FileSize": "305124",
+"Extension": "pdf",
+"DisplayName": "קובץ ההנחיה"
+}
+],
+"Title": "21.456 הימנעות מהצבעה של חבר ממשלה או של סיעה עליה נמנה חבר הממשלה"
+},
+"Description": null,
+"UrlName": "historical-instructions-21456"
+}
+],
+"fetched": "2026-12-16T09:15:33.187Z"
+}

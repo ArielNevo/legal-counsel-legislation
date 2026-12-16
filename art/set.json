@@ -1,0 +1,142 @@
+{
+ "hero-wide": {
+  "prompt": "A quiet government reading room in Jerusalem at golden hour: tall shelves of bound legal volumes, a long wooden table with open folders and loose blank pages, an arched window with a soft view of stone buildings and cypress trees. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Wide landscape format 16:9, calm composition with quiet space on the right half. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "guides-wide": {
+  "prompt": "A long shelf of old cloth-bound volumes in navy, honey and teal beside a newer row of slim binders, a brass reading lamp, an open blank book on the desk below. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Wide landscape format 16:9, calm composition with quiet space on the right half. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "support-wide": {
+  "prompt": "A community centre courtyard in Israel with several activities at once: children in a drum circle, an elderly couple at a reading table, a volunteer carrying boxes of vegetables, young people on a small stage, seen from a slight distance. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Wide landscape format 16:9, calm composition with quiet space on the right half. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "laws-wide": {
+  "prompt": "A lawyer's desk seen from above at an angle: a thick draft document with blank lines being marked by a hand holding a fountain pen, sticky tabs, a glass of tea, morning light through shutters. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Wide landscape format 16:9, calm composition with quiet space on the right half. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "court-wide": {
+  "prompt": "The stone inner corridor of a modern Jerusalem courthouse with a tall curved wall, a long skylight, and two lawyers in black robes walking away carrying folders. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Wide landscape format 16:9, calm composition with quiet space on the right half. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "links-wide": {
+  "prompt": "An imaginative scene: dozens of blank paper pages floating in a warm stone hall, connected by thin golden threads that gather at one glowing open book. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Wide landscape format 16:9, calm composition with quiet space on the right half. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "elections": {
+  "prompt": "A simple blue ballot box on a wooden table beside a cardboard voting screen in a school classroom in Israel, a hand dropping a blank envelope into it. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "protest": {
+  "prompt": "A peaceful evening demonstration on a wide city boulevard, people seen from behind holding blank plain signs and small lights, no flags. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "government": {
+  "prompt": "An empty cabinet meeting room with a large oval wooden table, leather chairs, microphones and blank folders, tall windows. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "criminal": {
+  "prompt": "An empty courtroom: the judge's raised wooden bench, a gavel, a lawyer's black robe resting on a chair. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "privacy": {
+  "prompt": "A hand holding a phone with a glowing blank screen, a small brass padlock resting on it, soft abstract lights of data behind. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "health": {
+  "prompt": "The entrance of an Israeli hospital with an ambulance, a nurse walking with an older patient, palm trees. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "education": {
+  "prompt": "A sunny schoolyard in Israel, children with backpacks running towards a low school building, large ficus tree. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "culture": {
+  "prompt": "A small theatre stage seen from the wings: a violinist and a dancer rehearsing in warm light, red curtain. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "religion": {
+  "prompt": "An open large old Jewish book with blank painted lines suggesting text blocks, a worn wooden lectern, soft window light in a study hall with bookshelves. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "family": {
+  "prompt": "A parent and a small child walking hand in hand on a path towards a home, seen from behind, late afternoon. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "planning": {
+  "prompt": "A hillside town in Israel with a construction crane, a planner's table with a blank map sheet and a ruler in the foreground. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "economy": {
+  "prompt": "A lively port with container ships, cranes and a market street in front, warm light. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "disability": {
+  "prompt": "A young woman in a wheelchair and a friend moving comfortably along an accessible beach boardwalk, sea behind. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ },
+ "community": {
+  "prompt": "Volunteers packing food boxes and sorting books around a long table in a neighbourhood community centre. The attached pictures are only a reference for the painting technique, colours and light; paint a new scene. Landscape format 3:2, one clear subject in the middle, readable even as a small thumbnail. No writing of any kind anywhere in the picture.",
+  "refs": [
+   "ref1.jpg",
+   "ref2.jpg"
+  ]
+ }
+}

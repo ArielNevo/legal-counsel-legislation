@@ -1,0 +1,5007 @@
+{
+"total": 243,
+"api": "LegalAdvisor/SearchGuidelines",
+"results": [
+{
+"Data": {
+"Title": "קובץ הנחיות היועצת המשפטית לממשלה לקראת הבחירות לכנסת ה-26",
+"Topics": [
+"משפטי מנהלי"
+],
+"Issues": [
+"עקרונות כלליים"
+],
+"InstructionNumber": "1",
+"InstructionDate": "2026-09-10T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yPOV3vifrhL4u6o~DYS8+1HcNAsZ7WMnw4PQWmvm73U=",
+"DisplayName": "קובץ הנחיות היועצת המשפטית לממשלה לקראת הבחירות לכנסת ה-26 .pdf",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "משך טיפול התביעה עד להגשת כתב אישום",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"פיקוח על רשויות תביעה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1202",
+"InstructionDate": "2023-04-20T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsuHvFSQbyBt3mpDrLkbjSPM=",
+"DisplayName": "משך טיפול התביעה עד להגשת כתב אישום",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "התקשרות המדינה בהסכמים בין-לאומיים ועבודה משפטית במסגרת גופים בין-לאומיים",
+"Topics": [
+"משפט בין לאומי"
+],
+"InstructionNumber": "10.300",
+"InstructionDate": "2022-08-14T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/e9~GhUz~~oS7ArbJp93YY2Degm17XRYwza0ZMP2VWyw=",
+"DisplayName": "התקשרות המדינה בהסכמים בין-לאומיים ועבודה משפטית במסגרת גופים בין-לאומיים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חירות ההפגנה",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"InstructionNumber": "3.1200",
+"InstructionDate": "2022-01-05T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/e9~GhUz~~oS7ArbJp93YY+iCnG5cZ2jRGdXIgwg+9PE=",
+"DisplayName": "חירות ההפגנה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עריכת הסדרים למניעת ניגוד עניינים בשירות הציבורי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"ממשלה"
+],
+"InstructionNumber": "1.1555",
+"InstructionDate": "2021-12-01T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWhIZUudfPRSwGaVUuTSWJXc=",
+"DisplayName": "עריכת הסדרים למניעת ניגוד עניינים בשירות הציבורי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "גיבוש עמדת המדינה לגבי תקופת הצינון הראויה לפורשים משירות הציבור",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"ממשלה",
+"אתיקה"
+],
+"InstructionNumber": "1.1711",
+"InstructionDate": "2021-11-09T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTAO3yf75DCkwlDiKiEXHRSE0=",
+"DisplayName": "גיבוש עמדת המדינה לגבי תקופת הצינון הראויה לפורשים משירות הציבור",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "פרשנות סעיפים 2 ו-3 לחוק שירות הציבור (הגבלות לאחר פרישה), התשכ\"ט-1969",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה"
+],
+"InstructionNumber": "1.1714",
+"InstructionDate": "2021-11-09T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTALzcQmeRGyjMa+67wLt+yXU=",
+"DisplayName": "פרשנות סעיפים 2 ו-3 לחוק שירות הציבור (הגבלות לאחר פרישה), התשכ\"ט-1969",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נוהל הנחיות היועץ המשפטי לממשלה",
+"Topics": [
+"כללי",
+"השירות המשפטי הציבורי"
+],
+"InstructionNumber": "9.0000",
+"InstructionDate": "2021-07-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJSnQrTkkGYlCBjEsZ5I~YC0=",
+"DisplayName": "נוהל הנחיות היועץ המשפטי לממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "וועדות שרים וסמכויותיהן",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"ועדות שרים",
+"ממשלה"
+],
+"InstructionNumber": "1.1200",
+"InstructionDate": "2021-06-07T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmR7ACUCrEIVjok8Vt5drNoBk=",
+"DisplayName": "וועדות שרים וסמכויותיהן",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "משך טיפול התביעה עד להגשת כתב אישום",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"פיקוח על רשויות תביעה"
+],
+"InstructionNumber": "4.1202",
+"InstructionDate": "2021-02-03T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74EzcgXqwhrxhJ2CHLsTyNbdc=",
+"DisplayName": "משך טיפול התביעה עד להגשת כתב אישום",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מדיניות אכיפה בעניין חוק איסור צריכת זנות",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1115",
+"InstructionDate": "2020-07-13T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsmCXSdy4W~1XtYAB5DTmMjU=",
+"DisplayName": "מדיניות אכיפה בעניין חוק איסור צריכת זנות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "קווים מנחים למדיניות אכיפה בעבירות הנוגעות למסירת מידע האסור בגילוי",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1114",
+"InstructionDate": "2020-02-04T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsm4FLA5JjSaCgvM3JB+EFi4=",
+"DisplayName": "קווים מנחים למדיניות אכיפה בעבירות הנוגעות למסירת מידע האסור בגילוי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מתן פומבי להסדרים למניעת ניגוד עניינים של עובדי מדינה",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חופש המידע"
+],
+"InstructionNumber": "3.1005",
+"InstructionDate": "2020-01-21T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMmAx+idholNyqbAeJJlvX6g=",
+"DisplayName": "מתן פומבי להסדרים למניעת ניגוד עניינים של עובדי מדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מינויים בתקופת בחירות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי",
+"ממשלה"
+],
+"InstructionNumber": "1.1501",
+"InstructionDate": "2020-01-15T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+IRURA5YH3+uzAXcPbzG+Eys=",
+"DisplayName": "מינויים בתקופת בחירות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מינוי נציג מטעם השר או המשרד הממשלתי בגופים שונים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1505",
+"InstructionDate": "2019-12-31T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWjW3EBdjdDx4A5btSStAuBw=",
+"DisplayName": "מינוי נציג מטעם השר או המשרד הממשלתי בגופים שונים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "כללים מנחים לגיבוש הסדרים דיגיטליים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משרדי הממשלה",
+"סנקציה מנהלית"
+],
+"InstructionNumber": "1.2500",
+"InstructionDate": "2019-10-10T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmvb4hcEjekKe8iJBu8Nl4x4s=",
+"DisplayName": "כללים מנחים לגיבוש הסדרים דיגיטליים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסמך עזר 3 - הרחבה וביאור של ההנחיה ושל מסמכי העזר האחרים שלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משפט ודיגיטציה"
+],
+"InstructionNumber": "1.2500",
+"InstructionDate": "2019-10-10T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmvfak5gmNyggufcipFdKysPU=",
+"DisplayName": "מסמך עזר 3 - הרחבה וביאור של ההנחיה ושל מסמכי העזר האחרים שלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסמך עזר 2 - מידע שימושי בנוגע למעבר מעולם הפיסי לעולם הדיגיטלי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משפט ודיגיטציה"
+],
+"InstructionNumber": "1.2500",
+"InstructionDate": "2019-10-10T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmvZxnQJekDaySgAT0u6lU~FE=",
+"DisplayName": "מסמך עזר 2 - מידע שימושי בנוגע למעבר מעולם הפיסי לעולם הדיגיטלי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "משך הזמן בהליכי אכיפה חלופית [עיצומים כספיים]",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"עקרונות כלליים"
+],
+"InstructionNumber": "1.0003",
+"InstructionDate": "2019-08-19T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/0Tkjs0wa3GkQV922qNt764WbhpfLhZxw9FV1KXTfgeI=",
+"DisplayName": "משך הזמן בהליכי אכיפה חלופית [עיצומים כספיים]",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נוכחות מומחה מטעם ההגנה בנתיחת גופה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות פלליות"
+],
+"InstructionNumber": "4.2203",
+"InstructionDate": "2019-08-07T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHV5mWwBdVqCfn17D6WRj4m4U=",
+"DisplayName": "נוכחות מומחה מטעם ההגנה בנתיחת גופה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נסיעות שרים וסגני שרים לחו\"ל במימון חוץ-ממשלתי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה"
+],
+"InstructionNumber": "1.1713",
+"InstructionDate": "2019-07-02T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTAISlfnvpgp0V4zWtrWWggvs=",
+"DisplayName": "נסיעות שרים וסגני שרים לחו\"ל במימון חוץ-ממשלתי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "השגה על החלטות הפרקליט הצבאי הראשי",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"התביעה הצבאית"
+],
+"InstructionNumber": "4.5003",
+"InstructionDate": "2019-05-12T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsoy4icF~yCZeCKMhb1oVizI=",
+"DisplayName": "השגה על החלטות הפרקליט הצבאי הראשי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הכפפת המדינה לדין זר, לערכאות זרות ולמנגנונים בין-לאומיים ליישוב סכסוכים בחוזים בין-לאומיים בעלי אופי מסחרי",
+"Topics": [
+"משפט בין לאומי"
+],
+"InstructionNumber": "10.200",
+"InstructionDate": "2019-03-05T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HVwE5eoH2BpPiBxPdvlCG0I=",
+"DisplayName": "הכפפת המדינה לדין זר, לערכאות זרות ולמנגנונים בין-לאומיים ליישוב סכסוכים בחוזים בין-לאומיים בעלי אופי מסחרי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הנחיות היועץ המשפטי לממשלה לעבירות מנהליות בתחום התכנון והבניה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1155",
+"InstructionDate": "2018-12-25T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30Vr2+CqRIWi43BDg+wBpQPNY=",
+"DisplayName": "הנחיות היועץ המשפטי לממשלה לעבירות מנהליות בתחום התכנון והבניה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הנחיית היועץ המשפטי לממשלה בעניין הבטחות מינהליות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"עקרונות כלליים"
+],
+"InstructionNumber": "1.0004",
+"InstructionDate": "2018-05-31T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/0Tkjs0wa3GkQV922qNt767Zu3i3fOjjmEcFIkRqsgU8=",
+"DisplayName": "הנחיית היועץ המשפטי לממשלה בעניין הבטחות מינהליות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הגשת עדויות על דרך תצהיר בהליכים אזרחיים מטעם המדינה",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים שהמדינה צד להם"
+],
+"InstructionNumber": "6.1007",
+"InstructionDate": "2018-04-11T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82AEDgmilnotn+TXrGIayiKBo=",
+"DisplayName": "הגשת עדויות על דרך תצהיר בהליכים אזרחיים מטעם המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הנחיה בעניין יישום הסכמים פוליטיים בעלי משמעות תקציבית",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"כללי"
+],
+"InstructionNumber": "1.1801",
+"InstructionDate": "2018-03-14T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTAAQKOtSWe+ozzNMb5hgiuGw=",
+"DisplayName": "הנחיה בעניין יישום הסכמים פוליטיים בעלי משמעות תקציבית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "טיפול בהצעות חוק ממשלתיות",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חקיקה ראשית",
+"חקיקה"
+],
+"InstructionNumber": "2.3005",
+"InstructionDate": "2018-03-05T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDWr2E26d237VQqjQ3sRRcqU=",
+"DisplayName": "טיפול בהצעות חוק ממשלתיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נספח 1 – דוגמאות לשימוש בתמונות מאתרים חינמיים ושמירת תיעוד לגביהם",
+"InstructionNumber": "6.7",
+"InstructionDate": "2017-10-01T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOhGV8Aacm0RIaESit4m03cM=",
+"DisplayName": "נספח 1 – דוגמאות לשימוש בתמונות מאתרים חינמיים ושמירת תיעוד לגביהם",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נספח 2 – נוסח מוצע לרישיון שימוש ביצירה ספציפית",
+"InstructionNumber": "6.7",
+"InstructionDate": "2017-10-01T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOrfLed0gK5fynywtF2p1UoU=",
+"DisplayName": "נספח 2 – נוסח מוצע לרישיון שימוש ביצירה ספציפית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שימוש בתכנים ברשת האינטרנט בידי משרדי הממשלה היבטי קניין רוחני",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"קניין רוחני"
+],
+"InstructionNumber": "6.7000",
+"InstructionDate": "2017-10-01T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOkDTMjDAu3KaXnpSM6ZQvaE=",
+"DisplayName": "שימוש בתכנים ברשת האינטרנט בידי משרדי הממשלה היבטי קניין רוחני",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נספח 1 – דוגמאות לשימוש בתמונות מאתרים חינמיים ושמירת תיעוד לגביהם",
+"InstructionNumber": "6.7000",
+"InstructionDate": "2017-10-01T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/e9~GhUz~~oS7ArbJp93YY2G7C4ICWur3Cog3taj80xw=",
+"DisplayName": "נספח 1 – דוגמאות לשימוש בתמונות מאתרים חינמיים ושמירת תיעוד לגביהם",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נספח 2 – נוסח מוצע לרישיון שימוש ביצירה ספציפית",
+"InstructionNumber": "6.7000",
+"InstructionDate": "2017-10-01T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/e9~GhUz~~oS7ArbJp93YYxKExlu0bhrN4VTxGNsh+QQ=",
+"DisplayName": "נספח 2 – נוסח מוצע לרישיון שימוש ביצירה ספציפית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "יישום חוק הסדר מותנה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי"
+],
+"InstructionNumber": "4.3042",
+"InstructionDate": "2017-09-06T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsof3yAhIG7XMrUwQyaMoBhQ=",
+"DisplayName": "יישום חוק הסדר מותנה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הסמכת תובעים ברשויות מקומיות ובועדות לתכנון ולבניה",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1100",
+"InstructionDate": "2017-09-04T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30ViBEwSciWSSwmldAoEZ7fF0=",
+"DisplayName": "הסמכת תובעים ברשויות מקומיות ובועדות לתכנון ולבניה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עבירת ריבוי נישואין",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1112",
+"InstructionDate": "2017-01-23T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74E~gX3zKo+HqcfkoFK6TGI5k=",
+"DisplayName": "עבירת ריבוי נישואין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שימוש בתקנות ההגנה (שעת חירום) 1945 לאחר חקיקתו של חוק המאבק בטרור התשע",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2102",
+"InstructionDate": "2016-09-13T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LDv4pi4jJt3KQ+J6e3JX~IqlLBZOPv13LsjmCuAGa+E=",
+"DisplayName": "שימוש בתקנות ההגנה (שעת חירום) 1945 לאחר חקיקתו של חוק המאבק בטרור התשע",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "אישור מוקדם להגשת כתב אישום",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"מדיניות תביעה",
+"סוגי עבירות ומבצעי פעולה"
+],
+"InstructionNumber": "4.1004",
+"InstructionDate": "2016-07-29T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuPZzz24AusbZSn5qyITjlsc=",
+"DisplayName": "אישור מוקדם להגשת כתב אישום",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חקירת אישי ציבור",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות פלליות"
+],
+"InstructionNumber": "4.2200",
+"InstructionDate": "2016-07-28T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74E4CMFoo8xf9Cw+xyDZL~gm4=",
+"DisplayName": "חקירת אישי ציבור",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "בדיקה מקדימה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות פלליות"
+],
+"InstructionNumber": "4.2204",
+"InstructionDate": "2015-12-31T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsubakOw36A4Op+DNWj+ooQo=",
+"DisplayName": "בדיקה מקדימה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מתן חסות על ידי עובד ציבור",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה"
+],
+"InstructionNumber": "1.1700",
+"InstructionDate": "2015-11-29T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWhkjlEub1JdgfshqPDYNf5E=",
+"DisplayName": "מתן חסות על ידי עובד ציבור",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מתן רשיון עסק לעסק שאינו עומד בדיני התכנון והבנייה",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1151",
+"InstructionDate": "2015-06-29T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30Vojpk4qj4xaC1hCmbclJMgM=",
+"DisplayName": "מתן רשיון עסק לעסק שאינו עומד בדיני התכנון והבנייה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הפרקליט הצבאי הראשי",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"כללי"
+],
+"InstructionNumber": "9.1002",
+"InstructionDate": "2015-04-16T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LDv4pi4jJt3KQ+J6e3JX~G~XFhAF12U5lX4Dopo9eX8=",
+"DisplayName": "הפרקליט הצבאי הראשי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שר בלי תיק - שר ללא אחריות לתחום פעולה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"שרים",
+"ממשלה"
+],
+"InstructionNumber": "1.1104",
+"InstructionDate": "2010-11-30T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmRxuO03UEXGCeeAyXZvKm8IM=",
+"DisplayName": "שר בלי תיק - שר ללא אחריות לתחום פעולה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חובת התייעצות מכוח חוק",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"עקרונות כלליים"
+],
+"InstructionNumber": "1.0001",
+"InstructionDate": "2010-08-29T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmvSN62ck4yrRUsNQRxe66L~A=",
+"DisplayName": "חובת התייעצות מכוח חוק",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הנחיות מנהליות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"עקרונות כלליים"
+],
+"InstructionNumber": "1.0002",
+"InstructionDate": "2010-08-29T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HYs1xnuwthc3MZRiAgJMOVc=",
+"DisplayName": "הנחיות מנהליות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תפקידי היועץ המשפטי לממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"עקרונות כלליים"
+],
+"InstructionNumber": "1.0000",
+"InstructionDate": "2010-08-15T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmve6Bu7SW3NDkTXOdnuXyjA0=",
+"DisplayName": "תפקידי היועץ המשפטי לממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סמכות קבילה- חוק הלשכה",
+"Topics": [
+"משמעת"
+],
+"Issues": [
+"כללי"
+],
+"InstructionNumber": "10.100",
+"InstructionDate": "2010-03-21T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmva9GMU80uYLWJTJg33Y0Tvs=",
+"DisplayName": "סמכות קבילה- חוק הלשכה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נסיעות רבנים ראשיים לחוץ לארץ במימון גורם שאינו ממשלתי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה",
+"ממשלה"
+],
+"InstructionNumber": "1.1710",
+"InstructionDate": "2010-01-21T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HXaY9V~NkdX4HuC0~jv9iOQ=",
+"DisplayName": "נסיעות רבנים ראשיים לחוץ לארץ במימון גורם שאינו ממשלתי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הגבלות לקראת פרישה ולאחר פרישת שרים וסגני שרים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1907",
+"InstructionDate": "2008-12-01T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEHviaS5tWmozvMfv22SKu~A=",
+"DisplayName": "הגבלות לקראת פרישה ולאחר פרישת שרים וסגני שרים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "העברת חומר המוסרט בוידיאו מלשכת העתונות הממשלתית למפלגות לצורך תעמולת בחירות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1906",
+"InstructionDate": "2008-12-01T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOoNhJ0v9d~jui2w4ZxU5XKc=",
+"DisplayName": "העברת חומר המוסרט בוידיאו מלשכת העתונות הממשלתית למפלגות לצורך תעמולת בחירות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "המדיניות לגבי הקמת בתי דין מנהליים",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"תחומי חקיקיה",
+"חקיקה"
+],
+"InstructionNumber": "2.3203",
+"InstructionDate": "2006-11-29T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMvxL1o5mBQVzyAQSRLx24Fo=",
+"DisplayName": "המדיניות לגבי הקמת בתי דין מנהליים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חקיקת משנה: נוהל והנחיות",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חקיקה ראשית",
+"חקיקה"
+],
+"InstructionNumber": "2.3100",
+"InstructionDate": "2006-11-05T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMjbrDY91faoR1iWMuChUUMg=",
+"DisplayName": "חקיקת משנה: נוהל והנחיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "התייעצות במועצה לבתי-דין מנהליים",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"תחומי חקיקיה",
+"חקיקה"
+],
+"InstructionNumber": "2.3202",
+"InstructionDate": "2006-11-05T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMg+VX0T1I6MRfPqcgt3WwkY=",
+"DisplayName": "התייעצות במועצה לבתי-דין מנהליים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תיקון טעות בחוק שנתקבל - נוהל",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חקיקה ראשית",
+"חקיקה"
+],
+"InstructionNumber": "2.3004",
+"InstructionDate": "2006-11-05T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMqpD9+JsMrNeDhDDr+1wYzQ=",
+"DisplayName": "תיקון טעות בחוק שנתקבל - נוהל",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חקיקה וייעוץ בתחום הקניין הרוחני",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"תחומי חקיקיה",
+"חקיקה"
+],
+"InstructionNumber": "2.3200",
+"InstructionDate": "2006-11-05T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMqDrq9AVQciYuCbzvofZS8g=",
+"DisplayName": "חקיקה וייעוץ בתחום הקניין הרוחני",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מדיניות חקיקה- ערכאת הביקורת השיפוטית על החלטות מנהליות",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"תחומי חקיקיה",
+"חקיקה"
+],
+"InstructionNumber": "2.3201",
+"InstructionDate": "2006-11-05T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMv+~LB+9EWAqN5LqCLl9Kw8=",
+"DisplayName": "מדיניות חקיקה- ערכאת הביקורת השיפוטית על החלטות מנהליות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מועמדים למועצת הרבנות הראשית החברים באסיפה הבוחרת את המועצה - ניגוד עניינים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1553",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HUA9kjCysveM3ySPwlUMSWA=",
+"DisplayName": "מועמדים למועצת הרבנות הראשית החברים באסיפה הבוחרת את המועצה - ניגוד עניינים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "טיפול בתלונות בנוגע לתעמולה אסורה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1903",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEFKCJVCa17k2zWBdEt54ueQ=",
+"DisplayName": "טיפול בתלונות בנוגע לתעמולה אסורה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "כינון הועד המנהל של רשות השידור ומליאתה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1550",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9Hf15azr8BH28pRxgyfqfx8I=",
+"DisplayName": "כינון הועד המנהל של רשות השידור ומליאתה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שימוש ברכב צמוד על-ידי בני משפחה של שרים וסגני שרים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"שכר שרים וסגני שרים"
+],
+"InstructionNumber": "1.1600",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HR1NZMHc2IY3My2paO+41TI=",
+"DisplayName": "שימוש ברכב צמוד על-ידי בני משפחה של שרים וסגני שרים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "החזר הוצאות לשר עבור שכירת דירה בירושלים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"שכר שרים וסגני שרים"
+],
+"InstructionNumber": "1.1601",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HQhtXEFqY~N2PCvWjpLBr8g=",
+"DisplayName": "החזר הוצאות לשר עבור שכירת דירה בירושלים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מדיניות התביעה והאכיפה לפני הבחירות לכנסת ולרשויות המקומיות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1913",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEJADdk52LXkaVhw9ve5g5c0=",
+"DisplayName": "מדיניות התביעה והאכיפה לפני הבחירות לכנסת ולרשויות המקומיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "כריתת חוזים על-ידי ועדת הבחירות המרכזית",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1915",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEH0NTZKRL7n7WHN3MT3sHno=",
+"DisplayName": "כריתת חוזים על-ידי ועדת הבחירות המרכזית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ועדת המינויים לפי חוק בתי הדין הדרוזיים - קרוב משפחה כמועמד",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1551",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HSpJLCiNuOoayGEA+6fiK8c=",
+"DisplayName": "ועדת המינויים לפי חוק בתי הדין הדרוזיים - קרוב משפחה כמועמד",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נוהל קבלת החלטות בנושא הקמת יישובים חדשים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1800",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEAusWRFfC7GygFL0ZsbRIYA=",
+"DisplayName": "נוהל קבלת החלטות בנושא הקמת יישובים חדשים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "התפטרות או חופשה של עובדי ציבור המועמדים לכנסת",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1909",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEK5~kw0s9wI2vUtkrDGhTJk=",
+"DisplayName": "התפטרות או חופשה של עובדי ציבור המועמדים לכנסת",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הפליה גזעית בהסכם קואליציוני",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1914",
+"InstructionDate": "2006-09-21T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEABu9isLc48fhYZLTCa5UuY=",
+"DisplayName": "הפליה גזעית בהסכם קואליציוני",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סדר היום של הממשלה ושל ועדות השרים עם כינון ממשלה חדשה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"רציפות הממשלה וסמכויותיה",
+"ממשלה"
+],
+"InstructionNumber": "1.1401",
+"InstructionDate": "2006-09-07T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HchttoPTcYssLOlipRGXVMs=",
+"DisplayName": "סדר היום של הממשלה ושל ועדות השרים עם כינון ממשלה חדשה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "אחריות שרים לביצוע חוק (חוק מינהל מקרקעי ישראל)",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"רציפות הממשלה וסמכויותיה",
+"ממשלה"
+],
+"InstructionNumber": "1.1451",
+"InstructionDate": "2006-09-07T00:00:00+03:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gzH6kB1zd2B4bbksiFk9HYl~CadN7h8D8dGh8NLXnJs=",
+"DisplayName": "אחריות שרים לביצוע חוק (חוק מינהל מקרקעי ישראל)",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עצמאות התביעה הפלילית",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1001",
+"InstructionDate": "2003-11-09T00:00:00+02:00",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsjsqW~gF2xpthy9D0xnLNdw=",
+"DisplayName": "עצמאות התביעה הפלילית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "המועד בו נפסקת כהונתו של שר שהתפטר או הועבר מכהונתו בממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"שרים"
+],
+"InstructionNumber": "1.1102",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmRy81hxMk1Upnxvj20O1rP6A=",
+"DisplayName": "המועד בו נפסקת כהונתו של שר שהתפטר או הועבר מכהונתו בממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סגן שר - היקף העניינים שניתן למסור לו",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"סגני שרים",
+"ממשלה"
+],
+"InstructionNumber": "1.1301",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+IdBZUiVUrjbTACDbXRYo1OU=",
+"DisplayName": "סגן שר - היקף העניינים שניתן למסור לו",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מינוי והרכב ועדות ציבוריות מייעצות  ודרכי פעולתן",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1502",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+ISTtIa1eDQqZg57zNe9Q6Qg=",
+"DisplayName": "מינוי והרכב ועדות ציבוריות מייעצות  ודרכי פעולתן",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ייצוג הולם למגזרים מסוימים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1503",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+Ic9xPwVkpu6N8qJdTRBK8Gs=",
+"DisplayName": "ייצוג הולם למגזרים מסוימים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ועדות בוחנים במכרזים לקבלת עובדים למשרות בשירות המדינה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1504",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWjCE0cwwBgH~TYjfTHvKUNQ=",
+"DisplayName": "ועדות בוחנים במכרזים לקבלת עובדים למשרות בשירות המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ועדה לאיתור מועמדים - מועמד בעל זיקה לשר משרי הממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1554",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWkIOU5qa~0XldUjTeIoGe6g=",
+"DisplayName": "ועדה לאיתור מועמדים - מועמד בעל זיקה לשר משרי הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חברותם של שרים בעמותות ובגופים אחרים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה"
+],
+"InstructionNumber": "1.1701",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWpyMr8AumERuPliI2xrd3cI=",
+"DisplayName": "חברותם של שרים בעמותות ובגופים אחרים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שימוש בנייר רשמי ובסמל המדינה למטרה פוליטית-מפלגתית",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה"
+],
+"InstructionNumber": "1.1706",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTAHDxtyFfEadb+whlZIBo1bE=",
+"DisplayName": "שימוש בנייר רשמי ובסמל המדינה למטרה פוליטית-מפלגתית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "בוררות דיינים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"דתות",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2301",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDfwnkyELQJXyJ04ohn01z6A=",
+"DisplayName": "בוררות דיינים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "רכישת נכסי המדינה על-ידי חברי כנסת",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"חברי כנסת",
+"סוגיות אתיות"
+],
+"InstructionNumber": "2.1101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMiD2efNLWBQ8SmkSkac3AEc=",
+"DisplayName": "רכישת נכסי המדינה על-ידי חברי כנסת",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חוק חופש המידע, התשנ\"ה-1998",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חופש המידע"
+],
+"InstructionNumber": "3.1000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4NtfJHsuCxXqKEkLLg~oMqw=",
+"DisplayName": "חוק חופש המידע, התשנ\"ה-1998",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הנחיות לתובעים בנושא העמדה לדין בעבירת ה\"סוב-יודיצה\"",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1102",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuFd4a5v1hkzrQsOP7eRnlF4=",
+"DisplayName": "הנחיות לתובעים בנושא העמדה לדין בעבירת ה\"סוב-יודיצה\"",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סיוע לאויב במלחמה -סעיף 99 לחוק העונשין, תשל\"ז-1977",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1106",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuHYTTQ9PbzCJQYQNc02nQNE=",
+"DisplayName": "סיוע לאויב במלחמה -סעיף 99 לחוק העונשין, תשל\"ז-1977",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סמכות עורך-דין להודות באשמה או בעובדות בשם לקוחו, בהעדר הנאשם",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3010",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHVwAtmqmNJXsisW8udiW6MDY=",
+"DisplayName": "סמכות עורך-דין להודות באשמה או בעובדות בשם לקוחו, בהעדר הנאשם",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עיכוב הליכים פליליים",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3030",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF89tImW1QV8V8kfeCDr1s1Go=",
+"DisplayName": "עיכוב הליכים פליליים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "טיפול בבקשות לעיכוב הליכים בתיקי תכנון ובניה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3032",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF87RDaP5lMOOqMzcDtrOpd1A=",
+"DisplayName": "טיפול בבקשות לעיכוב הליכים בתיקי תכנון ובניה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תכנית חסינות בעבירות הגבלים עסקיים",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"הגבלים עסקיים"
+],
+"InstructionNumber": "4.7000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82AEtvWsVZrYOFAH5nu3UtGS8=",
+"DisplayName": "תכנית חסינות בעבירות הגבלים עסקיים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "פשרה בתביעה שהמדינה צד לה- נוהל",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים משפטים",
+"הליכים שהמדינה צד להם"
+],
+"InstructionNumber": "6.1002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMJmTZS0uJRWP2ReOsM~KYPA=",
+"DisplayName": "פשרה בתביעה שהמדינה צד לה- נוהל",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "יישוב סכסוכים בעניינים אזרחיים בין חברה ממשלתית לבין גוף ממשלתי אחר",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"יישוב סכסוכים מחוץ לכתלי בית-המשפט"
+],
+"InstructionNumber": "6.1202",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMEpLKQ6MvRUSLFy1lxW5uds=",
+"DisplayName": "יישוב סכסוכים בעניינים אזרחיים בין חברה ממשלתית לבין גוף ממשלתי אחר",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "יישוב סכסוכים שהמדינה צד להם בדרך של גישור",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"יישוב סכסוכים מחוץ לכתלי בית-המשפט"
+],
+"InstructionNumber": "6.1203",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMOmhQfqnnp85f0BbORitOTs=",
+"DisplayName": "יישוב סכסוכים שהמדינה צד להם בדרך של גישור",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מאסר וצווי הגבלה כאמצעי לכפיית גט",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים משפטים",
+"מאסר אזרחי"
+],
+"InstructionNumber": "6.1301",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMH~Z~PIxUMU3NllZZhhtApw=",
+"DisplayName": "מאסר וצווי הגבלה כאמצעי לכפיית גט",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ערעורים על לוח זכויות והסדר לפי סעיף 59 לפקודת הסדר זכויות במקרקעין",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"קניין"
+],
+"InstructionNumber": "6.3001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQkkGE2urPusyEzFLQI5+vE8=",
+"DisplayName": "ערעורים על לוח זכויות והסדר לפי סעיף 59 לפקודת הסדר זכויות במקרקעין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הגשת אישומים כנגד קבלנים אשר עברו על חוק רישום קבלנים לעבודות הנדסה בנאיות, התשכ\"ט-1969",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1152",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJTvGnDZEnJYUj02LFFPWw44=",
+"DisplayName": "הגשת אישומים כנגד קבלנים אשר עברו על חוק רישום קבלנים לעבודות הנדסה בנאיות, התשכ\"ט-1969",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסירת הודעה למתלוננים על החלטה שלא להעמיד לדין והודעה על הזכות להגיש ערר",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1153",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJbHwnD~Y62Lc7rWkQr~XWtE=",
+"DisplayName": "מסירת הודעה למתלוננים על החלטה שלא להעמיד לדין והודעה על הזכות להגיש ערר",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תחולת הוראות חוק התכנון והבניה על קו צינור הנפט אשקלון- אילת (קצא\"א)",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"סוגיות ייחודיות",
+"תכנון ובניה"
+],
+"InstructionNumber": "8.1200",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJZ++QDW3FOOy4rW~cFhzqZY=",
+"DisplayName": "תחולת הוראות חוק התכנון והבניה על קו צינור הנפט אשקלון- אילת (קצא\"א)",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ייצוג על -ידי עורך - דין",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"ייחוד המקצוע"
+],
+"InstructionNumber": "9.1200",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOuHZhzCD3VjNygZ++E9wzyQ=",
+"DisplayName": "ייצוג על -ידי עורך - דין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תיקון הנחיה 4.1003 מרץ 2018",
+"InstructionNumber": "",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LDv4pi4jJt3KQ+J6e3JX~Nvcn9EbNC7pulI46bA2G~M=",
+"DisplayName": "תיקון הנחיה 4.1003 מרץ 2018",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הופעת נציגי הממשלה בפני ועדות הכנסת -חובה לייצג עמדה התואמת את עמדת הממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אחריות משותפת"
+],
+"InstructionNumber": "1.1005",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmR11avCNgW9lsIsBuL8pxvUc=",
+"DisplayName": "הופעת נציגי הממשלה בפני ועדות הכנסת -חובה לייצג עמדה התואמת את עמדת הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חברות בגופים ציבוריים - עיקרי דברים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה",
+"ממשלה"
+],
+"InstructionNumber": "1.1702",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWuPyAGms3YrNAmvrm3TGwpo=",
+"DisplayName": "חברות בגופים ציבוריים - עיקרי דברים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "1.1708 הגבלה על טיפול בפניית חברי גוף בוחר על ידי נבחרי ציבור",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה",
+"ממשלה"
+],
+"InstructionNumber": "1.1708",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTAKQDtIXuhvX3DlHCE6sW5Gc=",
+"DisplayName": "1.1708 הגבלה על טיפול בפניית חברי גוף בוחר על ידי נבחרי ציבור",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ניגוד עניינים של נבחרי ציבור בגין קבלת תרומה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה"
+],
+"InstructionNumber": "1.1712",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTAOgIQnH0LavQ0ZgQ~Xl1adQ=",
+"DisplayName": "ניגוד עניינים של נבחרי ציבור בגין קבלת תרומה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שימוש ראש הממשלה במסוקים צבאיים למטרות מפלגתיות-פוליטיות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1905",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP3e+~QWVP1kGXGB9knFflMk=",
+"DisplayName": "שימוש ראש הממשלה במסוקים צבאיים למטרות מפלגתיות-פוליטיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "טוהר הבחירות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1910",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP77napj6lp81ejxgvuRIt1M=",
+"DisplayName": "טוהר הבחירות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסירת מידע על-ידי הממשלה לכנסת ולועדותיה",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חופש המידע"
+],
+"InstructionNumber": "3.1001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4CjPI~DBCscnf~r127z7wLw=",
+"DisplayName": "מסירת מידע על-ידי הממשלה לכנסת ולועדותיה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הצורך בקביעת מדיניות מרכזית של חקירה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsgJ4kPnDhue1FTGmXYyMEFM=",
+"DisplayName": "הצורך בקביעת מדיניות מרכזית של חקירה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חקירה והעמדה לדין בעבירה לפי חוק איסור לשון הרע, תשכ\"ה-1965",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1107",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuHyDVbr3i~NqNBOoSAi+yKU=",
+"DisplayName": "חקירה והעמדה לדין בעבירה לפי חוק איסור לשון הרע, תשכ\"ה-1965",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "איסור מתן שוחד לעובד ציבור זר - סעיף 291א לחוק העונשין",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1110",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74E7EB6GcweafRyIQ2bwPmwqI=",
+"DisplayName": "איסור מתן שוחד לעובד ציבור זר - סעיף 291א לחוק העונשין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסירת מידע מחברות הטלפון לגופים בעלי סמכות חקירה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות פלליות"
+],
+"InstructionNumber": "4.2101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74EzM6zmJyM70TCwuCfHZHGow=",
+"DisplayName": "מסירת מידע מחברות הטלפון לגופים בעלי סמכות חקירה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "דין קנסות בחנינה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חנינה"
+],
+"InstructionNumber": "4.4003",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82APkFI0HKhVn8b5OZv1hXA6I=",
+"DisplayName": "דין קנסות בחנינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תקנות ההגנה (שעת חירום) 1945 - העברת משפט לשיפוט בפני בית משפט צבאי",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"התביעה הצבאית"
+],
+"InstructionNumber": "4.5002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82AN3FUPxx4G5mV+j9QMZ2MUE=",
+"DisplayName": "תקנות ההגנה (שעת חירום) 1945 - העברת משפט לשיפוט בפני בית משפט צבאי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "יישוב סכסוכים בעניינים אזרחיים בין המדינה לבין תאגידים ציבוריים או חברות ממשלתיות",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"יישוב סכסוכים מחוץ לכתלי בית-המשפט"
+],
+"InstructionNumber": "6.1201",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMCgMrGsW22bUUPUgWgGlwYs=",
+"DisplayName": "יישוב סכסוכים בעניינים אזרחיים בין המדינה לבין תאגידים ציבוריים או חברות ממשלתיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "אחריות לביצוע התחייבויות חוזיות שהמדינה צד להן",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"חוזים"
+],
+"InstructionNumber": "6.2001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQg76SIrGzeoYogB82vdrKCI=",
+"DisplayName": "אחריות לביצוע התחייבויות חוזיות שהמדינה צד להן",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שחרור משכנתאות",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"קניין"
+],
+"InstructionNumber": "6.3000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQhmqU+WxVxkNsAzAMEsDvUQ=",
+"DisplayName": "שחרור משכנתאות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הפעלת הליכי גבייה מנהליים לפי פקודת המסים (גביה)",
+"Topics": [
+"מסים"
+],
+"Issues": [
+"מיסים"
+],
+"InstructionNumber": "7.1002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30VlL5CWJjV8N+LTKTKNw6WDY=",
+"DisplayName": "הפעלת הליכי גבייה מנהליים לפי פקודת המסים (גביה)",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תפיסת כלים המשמשים לביצוע עבירות בניה",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1154",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJQP86X0ZcOaEcBQZNIlJtOE=",
+"DisplayName": "תפיסת כלים המשמשים לביצוע עבירות בניה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "רכישת שירותים משפטיים חיצוניים על ידי משרדי הממשלה",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"כללי"
+],
+"InstructionNumber": "9.1001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJaPq1iXVxwiTSRxXWUnmKGY=",
+"DisplayName": "רכישת שירותים משפטיים חיצוניים על ידי משרדי הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הערות בית המשפט לעניין תיקוני חקיקה",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"הופעה בבתי משפט"
+],
+"InstructionNumber": "9.1103",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOj4yxZEzLuES2piqMFh053o=",
+"DisplayName": "הערות בית המשפט לעניין תיקוני חקיקה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הצטרפות שר וסגן שר להצעות חוק פרטיות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אחריות משותפת",
+"ממשלה"
+],
+"InstructionNumber": "1.1002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/0Tkjs0wa3GkQV922qNt76z3iAt6DWfzzAm~Kp6C9li4=",
+"DisplayName": "הצטרפות שר וסגן שר להצעות חוק פרטיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "השתתפות שר בדיונים בכנסת",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אחריות משותפת"
+],
+"InstructionNumber": "1.1003",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/0Tkjs0wa3GkQV922qNt760mdJHtCZk~4YNNoq8DVXFk=",
+"DisplayName": "השתתפות שר בדיונים בכנסת",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הפרת עקרון האחריות המשותפת",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אחריות משותפת"
+],
+"InstructionNumber": "1.1004",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/0Tkjs0wa3GkQV922qNt765uoOofMGM7Kgnpp7YRENyc=",
+"DisplayName": "הפרת עקרון האחריות המשותפת",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "כהונת ראש רשות מקומית כחבר הממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"שרים"
+],
+"InstructionNumber": "1.1100",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmR2z8oRcAfsQfHkUXDWTDtnA=",
+"DisplayName": "כהונת ראש רשות מקומית כחבר הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ממלא מקום שר - מעמד וסמכויות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"שרים"
+],
+"InstructionNumber": "1.1101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmR3sfXUM~NMIJl~wSILOnYhU=",
+"DisplayName": "ממלא מקום שר - מעמד וסמכויות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חברי הכנסת המיועדים לכהן כסגני שרים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"סגני שרים"
+],
+"InstructionNumber": "1.1303",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+IcTWnsa2TSW5Q0XqoVwK8yU=",
+"DisplayName": "חברי הכנסת המיועדים לכהן כסגני שרים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סמכויות הממשלה והשרים - העברה ואצילה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"רציפות הממשלה וסמכויותיה",
+"ממשלה"
+],
+"InstructionNumber": "1.1450",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+IS93lch0NvGMM~M2PMufKCQ=",
+"DisplayName": "סמכויות הממשלה והשרים - העברה ואצילה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסמך עזר 1 - תרשים הליך בחינה מומלץ לגיבוש הסדרים דיגיטליים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משפט ודיגיטציה"
+],
+"InstructionNumber": "1.2500",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmvSHODj7I1GtzvEw5xceEnFU=",
+"DisplayName": "מסמך עזר 1 - תרשים הליך בחינה מומלץ לגיבוש הסדרים דיגיטליים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הגנת הפרטיות נטילת דגימת קול מאסירים ושמירתה במאגר",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"הגנתה הפרטיות"
+],
+"InstructionNumber": "3.1103",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMp3n4FpyZz~aC+XD1MXO~Nk=",
+"DisplayName": "הגנת הפרטיות נטילת דגימת קול מאסירים ושמירתה במאגר",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ערבויות מטעם המדינה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משפט כלכלי-פיסקלי",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP7+k16XYfdUosb+ys0FQR0I=",
+"DisplayName": "ערבויות מטעם המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חסינות חברי הכנסת - חיפוש משטרתי בדירת חבר כנסת",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"חברי כנסת",
+"חסינות"
+],
+"InstructionNumber": "2.1003",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDXBmXh055VHd1sPO9qtGSg0=",
+"DisplayName": "חסינות חברי הכנסת - חיפוש משטרתי בדירת חבר כנסת",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הפקדה בגנזך המדינה",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חופש המידע"
+],
+"InstructionNumber": "3.1003",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4LGHAf0mZe3iLgKnKj+kqmc=",
+"DisplayName": "הפקדה בגנזך המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חוק לתיקון סדרי המינהל (החלטות והנמקות), התשי\"ט-1958",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חופש המידע"
+],
+"InstructionNumber": "3.1004",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4HxF~SwSb+tsdQEqFe9bQX0=",
+"DisplayName": "חוק לתיקון סדרי המינהל (החלטות והנמקות), התשי\"ט-1958",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מדיניות תביעה כלפי חיילי או\"ם - נוהל ושיקולים בדבר העמדתם לדין פלילי",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"מדיניות תביעה",
+"סוגי עבירות ומבצעי פעולה"
+],
+"InstructionNumber": "4.1100",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuGqtALZheoM22BDD2v62q8U=",
+"DisplayName": "מדיניות תביעה כלפי חיילי או\"ם - נוהל ושיקולים בדבר העמדתם לדין פלילי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "דרכי הטיפול של רשויות המדינה בכתבי סירוב המוצאים על ידי בתי דין דתיים",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1111",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74Eywlvk2u5bUNHNXLZYIL6ac=",
+"DisplayName": "דרכי הטיפול של רשויות המדינה בכתבי סירוב המוצאים על ידי בתי דין דתיים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עד מדינה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות פלליות"
+],
+"InstructionNumber": "4.2201",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74E~sXeORsB4MCZfJwNFSj56c=",
+"DisplayName": "עד מדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הארכת מעצר מעל שלושים ימים",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"הליכים משפטים",
+"סדר הדין הפלילי"
+],
+"InstructionNumber": "4.3000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHVysaeQeFuqk5aK60vEpYfaU=",
+"DisplayName": "הארכת מעצר מעל שלושים ימים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "התליית הליכים בשל חוסר אפשרות לאתר נאשם",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3011",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHV1vHfIqP2C5hUNjFyxCnSVg=",
+"DisplayName": "התליית הליכים בשל חוסר אפשרות לאתר נאשם",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תאונות קטלניות בצה\"ל",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"התביעה הצבאית"
+],
+"InstructionNumber": "4.5000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82AB5MYPgs~qE+MzY8LZVU4jk=",
+"DisplayName": "תאונות קטלניות בצה\"ל",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ביצוע פסקי דין של בתי המשפט נגד המדינה",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים שהמדינה צד להם"
+],
+"InstructionNumber": "6.1006",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMHCARmd72d9Qv+NESpubnFY=",
+"DisplayName": "ביצוע פסקי דין של בתי המשפט נגד המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חובת דיווח - אגודות עותמאניות",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"תאגידים אחרים",
+"תאגידים"
+],
+"InstructionNumber": "6.5101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSB9zAdH6ATo4QdiGTMRQpPRY=",
+"DisplayName": "חובת דיווח - אגודות עותמאניות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מענקים לגופים שמחוץ לתחום רשות מקומית",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"רשויות מקומיות"
+],
+"InstructionNumber": "8.2001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJQ+W1TsswlweBscSqor1zss=",
+"DisplayName": "מענקים לגופים שמחוץ לתחום רשות מקומית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חובת רכבת ישראל לגדר מסילות ברזל בשטח שיפוטן של רשויות מקומיות",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"רשויות מקומיות"
+],
+"InstructionNumber": "8.2003",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJSuxYmBsvnTNDihN74LJS0E=",
+"DisplayName": "חובת רכבת ישראל לגדר מסילות ברזל בשטח שיפוטן של רשויות מקומיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "דין החלטה של ועדת שרים \"על דעת הממשלה\"",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"ועדות שרים",
+"ממשלה"
+],
+"InstructionNumber": "1.1201",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmR3ae9qVfoHqIBSnxvbTEPsc=",
+"DisplayName": "דין החלטה של ועדת שרים \"על דעת הממשלה\"",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "פרסום מודעות על-ידי עובדי ציבור ונושאי משרה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה",
+"ממשלה"
+],
+"InstructionNumber": "1.1705",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWhDXZ9FA52nEMhNEWpyjaA0=",
+"DisplayName": "פרסום מודעות על-ידי עובדי ציבור ונושאי משרה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הגבלה על קבלת הזמנות וכרטיסים למופעים ואירועים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה"
+],
+"InstructionNumber": "1.1709",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTAMDHUhcwGFK2Bq7qfPY0XPs=",
+"DisplayName": "הגבלה על קבלת הזמנות וכרטיסים למופעים ואירועים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תחולת חוקי עזר של רשויות מקומיות על תעמולת בחירות ועל שלטים ומודעות בעלי מסר פוליטי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות"
+],
+"InstructionNumber": "1.1912",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP73mlwyMkszHfXbqHUZWw4c=",
+"DisplayName": "תחולת חוקי עזר של רשויות מקומיות על תעמולת בחירות ועל שלטים ומודעות בעלי מסר פוליטי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עצמאות שיקול הדעת בהטלת סנקציה מנהלית",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משרדי הממשלה",
+"סנקציה מנהלית"
+],
+"InstructionNumber": "1.2400",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmvavcGgub6hh3mV4BXqqE6oE=",
+"DisplayName": "עצמאות שיקול הדעת בהטלת סנקציה מנהלית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "רציפות פעולות החקיקה עם כינון ממשלה",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חקיקה ראשית"
+],
+"InstructionNumber": "2.3000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDXF6rzRVQLFfkv6OClUrtKM=",
+"DisplayName": "רציפות פעולות החקיקה עם כינון ממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סמכות האכיפה של המדינה בעבירות תכנון ובנייה",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30Vu0c4~MCWgexwog+Ie9vidY=",
+"DisplayName": "סמכות האכיפה של המדינה בעבירות תכנון ובנייה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סמכותו של שר האוצר להורות על פתיחת הבורסה באופן חלקי או מותנה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משרדי הממשלה",
+"משפט כלכלי-פיסקלי"
+],
+"InstructionNumber": "1.2000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP8+Ib7mrzMEoYBAxJwiKZ1c=",
+"DisplayName": "סמכותו של שר האוצר להורות על פתיחת הבורסה באופן חלקי או מותנה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נסיעת נשיא המדינה לשטח מוחזק",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בטחון המדינה",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEGEOlGJ6pSGZClIbAefzCTY=",
+"DisplayName": "נסיעת נשיא המדינה לשטח מוחזק",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "אשפוז כפוי בשל מחלה מידבקת - שחפת הריאות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בריאות",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2201",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDSW562HsfWOlotE+Q4hk7nQ=",
+"DisplayName": "אשפוז כפוי בשל מחלה מידבקת - שחפת הריאות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חסינות חברי הכנסת - נוהל לביצוע עיקול לחבר הכנסת",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"חברי כנסת",
+"חסינות"
+],
+"InstructionNumber": "2.1002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDdhu~RoAokXR97YoIT5AgoY=",
+"DisplayName": "חסינות חברי הכנסת - נוהל לביצוע עיקול לחבר הכנסת",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסירת מידע מישיבות ממשלה - פניות מן הציבור",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חופש המידע"
+],
+"InstructionNumber": "3.1002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4MHQPZ65EM57MLuvDAaSEn8=",
+"DisplayName": "מסירת מידע מישיבות ממשלה - פניות מן הציבור",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסירת ידיעות על פרטי רישום במרשם האוכלוסין",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"הגנתה הפרטיות"
+],
+"InstructionNumber": "3.1100",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4GokQ1qrhEz9+i2jAeOFR0k=",
+"DisplayName": "מסירת ידיעות על פרטי רישום במרשם האוכלוסין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מדיניות העמדה לדין של רשויות מקומיות ושל נושאי תפקידים בהן בתחום איכות הסביבה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1108",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuAaQb~eXTZ7mKUKPJ2PPoVQ=",
+"DisplayName": "מדיניות העמדה לדין של רשויות מקומיות ושל נושאי תפקידים בהן בתחום איכות הסביבה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מדיניות חקירה ותביעה בעבירות של החזקת אגרופן או סכין, ואיסור סחר בהם או מכירתם לקטין",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1109",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuGF4lU1oJiUhmz~LZyBjbSY=",
+"DisplayName": "מדיניות חקירה ותביעה בעבירות של החזקת אגרופן או סכין, ואיסור סחר בהם או מכירתם לקטין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "זכותה של המשטרה לקבל סלילי הקלטה של שידור",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות פלליות"
+],
+"InstructionNumber": "4.2100",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74E7ZUbMd6a~MnXGq6SoF+LMI=",
+"DisplayName": "זכותה של המשטרה לקבל סלילי הקלטה של שידור",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חקירת עורכי-דין",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות פלליות"
+],
+"InstructionNumber": "4.2202",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHV2xmQneVxD1rdeQuLtvrN7E=",
+"DisplayName": "חקירת עורכי-דין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חוקרים פרטיים - העסקתם על-ידי גופים ממשלתיים",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות אחרות"
+],
+"InstructionNumber": "4.2300",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHV7YfK~h1nTzEHZNezlGgOYc=",
+"DisplayName": "חוקרים פרטיים - העסקתם על-ידי גופים ממשלתיים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "טיעון לפני הגשת כתב אישום פלילי (שימוע)",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHV3KHB62B0s5D7sz7PUGg82U=",
+"DisplayName": "טיעון לפני הגשת כתב אישום פלילי (שימוע)",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "יישוב של סכסוכים שהמדינה צד להם באמצעות בוררות",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים משפטים",
+"יישוב סכסוכים מחוץ לכתלי בית-המשפט"
+],
+"InstructionNumber": "6.1205",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVME4y8eDN~D4KqJVko8NHK6E=",
+"DisplayName": "יישוב של סכסוכים שהמדינה צד להם באמצעות בוררות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הסמכות להתחייב בחוזה בשם המדינה",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"חוזים"
+],
+"InstructionNumber": "6.2000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQnvflcuEtPO~NW3aSTDRRgQ=",
+"DisplayName": "הסמכות להתחייב בחוזה בשם המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "\"בית דין לגירושין\" בצד בתי הדין הרבניים",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"כשרות משפטית ומעמד אישי"
+],
+"InstructionNumber": "6.4500",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQuFOA0198X91+ZwXd4ugqXs=",
+"DisplayName": "\"בית דין לגירושין\" בצד בתי הדין הרבניים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "רשימות מעוכבי נישואין",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"כשרות משפטית ומעמד אישי"
+],
+"InstructionNumber": "6.4501",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQiSYBuXwMficZNC9tGzbRIM=",
+"DisplayName": "רשימות מעוכבי נישואין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "פירוש המושג \"יהודי\" בחוק שיפוט בתי דין רבניים (נישואין וגירושין), התשי\"ג-1953",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"כשרות משפטית ומעמד אישי"
+],
+"InstructionNumber": "6.4502",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQubbpeD9WKuqBaN2B2kOZSI=",
+"DisplayName": "פירוש המושג \"יהודי\" בחוק שיפוט בתי דין רבניים (נישואין וגירושין), התשי\"ג-1953",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חוק החברות הממשלתיות אצילת הסמכויות מן הממשלה לשרים",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"חברות ממשלתיות"
+],
+"InstructionNumber": "6.5001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSB6KNgfPtl5A+natrQ4ECr5o=",
+"DisplayName": "חוק החברות הממשלתיות אצילת הסמכויות מן הממשלה לשרים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ניגוד עניינים בין חברות בועד עובדים לבין תפקיד במשרד ממשלתי",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"סוגיות שונות",
+"עבודה"
+],
+"InstructionNumber": "6.6200",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSBzrtAkOMRoazA6GYLbPM5eI=",
+"DisplayName": "ניגוד עניינים בין חברות בועד עובדים לבין תפקיד במשרד ממשלתי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נוהל לחיוב אישי של נושא משרה ברשות מקומית",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"רשויות מקומיות"
+],
+"InstructionNumber": "8.2000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJVelMBOhLDuyOkxQuTigL+o=",
+"DisplayName": "נוהל לחיוב אישי של נושא משרה ברשות מקומית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "בקשות מטעם המדינה בענין פסלות שופט וטיפול בבקשות פסילה של צדדים אחרים",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"הופעה בבתי משפט"
+],
+"InstructionNumber": "9.1100",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOkXoZ5g85aX1+1hkhBh1oek=",
+"DisplayName": "בקשות מטעם המדינה בענין פסלות שופט וטיפול בבקשות פסילה של צדדים אחרים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הטלת הוצאות אישיות על עורכי-דין לטובת אוצר המדינה",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"הופעה בבתי משפט"
+],
+"InstructionNumber": "9.1102",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOjmxnNd5qdlJBusrRN~Fy5I=",
+"DisplayName": "הטלת הוצאות אישיות על עורכי-דין לטובת אוצר המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "המעמד של החלטת ממשלה בעניין מסוים כלפי השר המוסמך באותו עניין",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אחריות משותפת",
+"ממשלה"
+],
+"InstructionNumber": "1.1001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/0Tkjs0wa3GkQV922qNt766VbKI1ofkBp3ERou7~6jGk=",
+"DisplayName": "המעמד של החלטת ממשלה בעניין מסוים כלפי השר המוסמך באותו עניין",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "השתתפות בדיוני ועדות שרים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"ועדות שרים",
+"ממשלה"
+],
+"InstructionNumber": "1.1202",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmR0Phkl41eeeqsTKtBumM5UY=",
+"DisplayName": "השתתפות בדיוני ועדות שרים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "השתתפות סגן שר דרך קבע בכל ישיבות הממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"סגני שרים",
+"ממשלה"
+],
+"InstructionNumber": "1.1302",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+Id7LT9CGdOI9yT1Fce3nOsA=",
+"DisplayName": "השתתפות סגן שר דרך קבע בכל ישיבות הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "בדיקת מינויים על-ידי היועצים המשפטיים למשרדי הממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"מינויים בשירות הציבורי"
+],
+"InstructionNumber": "1.1500",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+IYcid12xJbh~jYnNvHFPT3k=",
+"DisplayName": "בדיקת מינויים על-ידי היועצים המשפטיים למשרדי הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הסתייעות ביועצים חיצוניים בלשכות חברי הממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה",
+"ממשלה"
+],
+"InstructionNumber": "1.1707",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTANAkDCC3Z0ZrlciMFRVkD1o=",
+"DisplayName": "הסתייעות ביועצים חיצוניים בלשכות חברי הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הבטחת משרה במסגרת הסכם פוליטי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1911",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP6+Vy28uPWihI+sfGPLBOOw=",
+"DisplayName": "הבטחת משרה במסגרת הסכם פוליטי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "היועצים המשפטיים למשרדי הממשלה",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"כללי"
+],
+"InstructionNumber": "9.1000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/8nOlmZ1fX7TnHOxGlCiHJRFOHzXalYjJmgHSiF5W5X4=",
+"DisplayName": "היועצים המשפטיים למשרדי הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נטילת זרע לאחר המוות ושימוש בו",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בריאות",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2202",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDZOU+UE0aNgLjnXmOFodso4=",
+"DisplayName": "נטילת זרע לאחר המוות ושימוש בו",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חסינות חברי הכנסת - יציאה מן הארץ בניגוד לצו שיפוטי לעיכוב היציאה",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"חברי כנסת",
+"חסינות"
+],
+"InstructionNumber": "2.1000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDXwUUZBfE6NroMwyD7EgSds=",
+"DisplayName": "חסינות חברי הכנסת - יציאה מן הארץ בניגוד לצו שיפוטי לעיכוב היציאה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חסינות חברי הכנסת מפני מעצר אזרחי בשל אי-תשלום חוב",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"חברי כנסת",
+"חסינות"
+],
+"InstructionNumber": "2.1001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDRBnbrspQzaTh4vnI6IjjdQ=",
+"DisplayName": "חסינות חברי הכנסת מפני מעצר אזרחי בשל אי-תשלום חוב",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תשדירי שירות בנושאים שנויים במחלוקת ציבורית - מקרי גבול",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"חופש המידע"
+],
+"InstructionNumber": "3.1201",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4I~SjkfJ73eoOLGWdnzZ7Wc=",
+"DisplayName": "תשדירי שירות בנושאים שנויים במחלוקת ציבורית - מקרי גבול",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מדיניות בבקשות להיתר נישואי קטינים",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1113",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74E6e7kFhoyl0OuYiKj0IVpf0=",
+"DisplayName": "מדיניות בבקשות להיתר נישואי קטינים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שתיקת הנאשם במשפטו כ\"דבר מה נוסף\" להודאה שמסר במהלך חקירתו",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3012",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF83eEuay6bZdCKfFs72LNyag=",
+"DisplayName": "שתיקת הנאשם במשפטו כ\"דבר מה נוסף\" להודאה שמסר במהלך חקירתו",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תלונה, חקירה והעמדה לדין - עבירות שניתן להגיש בגינן קובלנה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3020",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF865e6SuEc4nQB7ZX31Ta6Ho=",
+"DisplayName": "תלונה, חקירה והעמדה לדין - עבירות שניתן להגיש בגינן קובלנה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "קובלנות פליליות על עובדי המדינה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי"
+],
+"InstructionNumber": "4.3021",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF84Oj0DUmgxxoEklnqa439dw=",
+"DisplayName": "קובלנות פליליות על עובדי המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ביטול הודעות תשלום קנס-הנחייה לתובעים",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3040",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF8738D2AKZNjBg6rryEjNZos=",
+"DisplayName": "ביטול הודעות תשלום קנס-הנחייה לתובעים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נוהל והנחיות להפעלת חוק העבירות המינהליות, התשמ\"ו-1985",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3041",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF8wXWYQJ5WVUWQlNkULqMHFY=",
+"DisplayName": "נוהל והנחיות להפעלת חוק העבירות המינהליות, התשמ\"ו-1985",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סמכות נשיא המדינה לחון נידונים בבתי דין משמעתיים",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חנינה"
+],
+"InstructionNumber": "4.4001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF84KIslozD7tPFzBv4vg5ix0=",
+"DisplayName": "סמכות נשיא המדינה לחון נידונים בבתי דין משמעתיים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הפקעת מקרקעין לצרכי ציבור - שימוע הבעלים",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"קניין"
+],
+"InstructionNumber": "6.3002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQlbkP1u5m0Qq0c2eVwKxHxw=",
+"DisplayName": "הפקעת מקרקעין לצרכי ציבור - שימוע הבעלים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מינוי עובדי משרד הרווחה ומשרד האפוטרופוס הכללי כאפוטורופסים",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"כשרות משפטית ומעמד אישי"
+],
+"InstructionNumber": "6.4001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQkkNhzxw+vsL0HHQZuPhC1g=",
+"DisplayName": "מינוי עובדי משרד הרווחה ומשרד האפוטרופוס הכללי כאפוטורופסים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נקיטת עמדה בפומבי על-ידי ממלאי תפקידים בשירות הציבורי בנושא מדיני שנוי במחלוקת",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"עבודה"
+],
+"InstructionNumber": "6.6100",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSB7iTCrxncBVZD9QNB4~OWLQ=",
+"DisplayName": "נקיטת עמדה בפומבי על-ידי ממלאי תפקידים בשירות הציבורי בנושא מדיני שנוי במחלוקת",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שיקולי שר או נציגו במוסדות תכנון",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30VshJp4u~x10Gdw7~dUh6NZo=",
+"DisplayName": "שיקולי שר או נציגו במוסדות תכנון",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מכתבי התראה מטעם המדינה",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"אתיקה"
+],
+"InstructionNumber": "9.1300",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOvJArZsJSvu6hvcGfC1XTgU=",
+"DisplayName": "מכתבי התראה מטעם המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "שימוש בבדיקות פוליגרף על-ידי רשויות המדינה",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"הגנתה הפרטיות"
+],
+"InstructionNumber": "3.1102",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4Bn~kZV7PiGOYtYiK1LDOvw=",
+"DisplayName": "שימוש בבדיקות פוליגרף על-ידי רשויות המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מחויבות שרים וסגני שרים להחלטות הממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אחריות משותפת",
+"ממשלה"
+],
+"InstructionNumber": "1.1000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/0Tkjs0wa3GkQV922qNt765Y810xyK08qB8AGaOOtmsk=",
+"DisplayName": "מחויבות שרים וסגני שרים להחלטות הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תוקף הצעות לסדר היום ועררים של שר שפרש",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"שרים",
+"ממשלה"
+],
+"InstructionNumber": "1.1103",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmRy9K8TsVxkegVIj~1IrgQlY=",
+"DisplayName": "תוקף הצעות לסדר היום ועררים של שר שפרש",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מעמדו של סגן שר",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"סגני שרים",
+"ממשלה"
+],
+"InstructionNumber": "1.1300",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ty9xDsOS7mfGJCQCEGHmR3VWcK1ht3pIwW9ah5Es3xw=",
+"DisplayName": "מעמדו של סגן שר",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "איסור אצילת סמכויות סטטוטוריות לסגן שר",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"סגני שרים"
+],
+"InstructionNumber": "1.1304",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+IXE4wfBfnX1k3RzxxHs811E=",
+"DisplayName": "איסור אצילת סמכויות סטטוטוריות לסגן שר",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "רציפות הממשלה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"רציפות הממשלה וסמכויותיה",
+"ממשלה"
+],
+"InstructionNumber": "1.1400",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AofqWQp0mXWwDd4OUHp+IXwdqEMzlHLVrQTPDRzOMek=",
+"DisplayName": "רציפות הממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עריכת סקרים על-ידי משרדי הממשלה בתקופת הבחירות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1901",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP3Kr6IoZNOvRBGzuZyELNV0=",
+"DisplayName": "עריכת סקרים על-ידי משרדי הממשלה בתקופת הבחירות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מסמך עזר 4 - חוות דעת טכנולוגית של רשות התקשוב הממשלתי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משפט ודיגיטציה"
+],
+"InstructionNumber": "1.2500",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmvQZ0b~UyJIFW85~QN4u8ccI=",
+"DisplayName": "מסמך עזר 4 - חוות דעת טכנולוגית של רשות התקשוב הממשלתי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "רכישת אמצעי שליטה בתאגיד בנקאי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משפט כלכלי-פיסקלי",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/evNX8rVlJqaymAaSiVtmvZIN7hPwMrkHXsanIpsQh5c=",
+"DisplayName": "רכישת אמצעי שליטה בתאגיד בנקאי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "תמיכת המדינה במוסדות ציבור לפי סעיף 3א לחוק יסודות התקציב, התשמ\"ה-1985",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"משפט כלכלי-פיסקלי",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2005",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgENC7FwxhxNZ5QeHclFmAMUs=",
+"DisplayName": "תמיכת המדינה במוסדות ציבור לפי סעיף 3א לחוק יסודות התקציב, התשמ\"ה-1985",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מוות בלתי טבעי - ניתוח לאחר המוות ורשיון קבורה",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בריאות",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2200",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/yqI~fINowZVui30LncJgEN68OFA+9sVfI3JQASv34YQ=",
+"DisplayName": "מוות בלתי טבעי - ניתוח לאחר המוות ורשיון קבורה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "כהונת רבנים מקומיים במועצות דתיות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"דתות",
+"משרדי הממשלה"
+],
+"InstructionNumber": "1.2300",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/AtwOTY4ESBq3cBm+tvKRDREg2mXFS1rbLKSobWvxOks=",
+"DisplayName": "כהונת רבנים מקומיים במועצות דתיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "סייגים למינוי חברי הכנסת לתפקידים ממשלתיים",
+"Topics": [
+"משפט חוקתי: חברי הכנסת וחקיקה"
+],
+"Issues": [
+"חברי כנסת",
+"סוגיות אתיות"
+],
+"InstructionNumber": "2.1100",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/+uq~cjICapJZeVuKxY3xMgXvxLXbWOBEYLaHnn2LAfk=",
+"DisplayName": "סייגים למינוי חברי הכנסת לתפקידים ממשלתיים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הגנת הפרטיות - שימוש במידע שבמאגר מידע שלא כחוק",
+"Topics": [
+"משפט חוקתי: זכויות חוקתיות"
+],
+"Issues": [
+"הגנתה הפרטיות"
+],
+"InstructionNumber": "3.1101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/zV04yFkaYMIcnHaV9Hja4C1wIC9gorZQn+qgF+cv220=",
+"DisplayName": "הגנת הפרטיות - שימוש במידע שבמאגר מידע שלא כחוק",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "קווים מנחים לרשויות האכיפה בענין פרסומים מחקירות",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"כללי",
+"מדיניות תביעה"
+],
+"InstructionNumber": "41003",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/3oVXKsUlrwGAK3tY3YWSsh0H6+xuqQdX9Us0uLiybmU=",
+"DisplayName": "קווים מנחים לרשויות האכיפה בענין פרסומים מחקירות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הגשת כתבי אישום בעבירות של העלבת עובד ציבור וזילות בית-המשפט",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1103",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuGcnBrvYAswhuYJuh4oTjDA=",
+"DisplayName": "הגשת כתבי אישום בעבירות של העלבת עובד ציבור וזילות בית-המשפט",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הכרזת ידיעות סודיות לפי סעיף 113(ד) לחוק העונשין, תשל\"ז-1977",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סוגי עבירות ומבצעי פעולה",
+"מדיניות תביעה"
+],
+"InstructionNumber": "4.1104",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/dhW5+BQWGkxYpWQC9nvwuGNZQxoZqpZqXdd3owxbNLQ=",
+"DisplayName": "הכרזת ידיעות סודיות לפי סעיף 113(ד) לחוק העונשין, תשל\"ז-1977",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ביקורים במתקני כליאה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"פיקוח על רשויות תביעה"
+],
+"InstructionNumber": "4.1201",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Pj1Upo7nF8fU7OFTyX74EwD+dB1Ec7mHZDPzscrF+hI=",
+"DisplayName": "ביקורים במתקני כליאה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ועדות בירור פנימיות",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות אחרות"
+],
+"InstructionNumber": "4.2301",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHV09mS2qfCi1dtxJ15LaKWN4=",
+"DisplayName": "ועדות בירור פנימיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עיון בדו\"ח סודי של ועדת חקירה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חקירות אחרות"
+],
+"InstructionNumber": "4.2302",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHVyBm8hukWJGXQXmO7hNX2WI=",
+"DisplayName": "עיון בדו\"ח סודי של ועדת חקירה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עיכוב הודעה על מעצר - סעיף 36 לחסד\"פ (סמכויות אכיפה- מעצרים), התשנ\"ו-1996",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי",
+"הליכים משפטים"
+],
+"InstructionNumber": "4.3002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/fFUPhdaEzCLqXagOyFEHVycyFZZKDQNXF0ttpka02AE=",
+"DisplayName": "עיכוב הודעה על מעצר - סעיף 36 לחסד\"פ (סמכויות אכיפה- מעצרים), התשנ\"ו-1996",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עיכוב הליכים בעבירות פיסקליות וכלכליות",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"סדר הדין הפלילי"
+],
+"InstructionNumber": "4.3031",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF81S9eUKRLhwdntJq+t6xA4E=",
+"DisplayName": "עיכוב הליכים בעבירות פיסקליות וכלכליות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נוהל טיפול בבקשות חנינה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חנינה"
+],
+"InstructionNumber": "4.4000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/iPZILOH4IBrvyoToBADF8w4gCbYOaIiivssA9GB2R2w=",
+"DisplayName": "נוהל טיפול בבקשות חנינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חתימת קיום לחתימת נשיא המדינה בחנינות",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"חנינה"
+],
+"InstructionNumber": "4.4002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82AJf9XsvAkWorTjPi9FCJssY=",
+"DisplayName": "חתימת קיום לחתימת נשיא המדינה בחנינות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הוראות נוהל לטיפול בבקשות הסגרה",
+"Topics": [
+"משפט פלילי"
+],
+"Issues": [
+"בינלאומי"
+],
+"InstructionNumber": "4.6000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82APq~A8hJ2NtSU5PfTqsNgvI=",
+"DisplayName": "הוראות נוהל לטיפול בבקשות הסגרה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "דרישות נגד המדינה בטרם הגשת תביעה לבית המשפט",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים שהמדינה צד להם"
+],
+"InstructionNumber": "6.1000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82APtZgNcBg0EnZz5j71vDfjM=",
+"DisplayName": "דרישות נגד המדינה בטרם הגשת תביעה לבית המשפט",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הגשת תביעות בשם המדינה וטיפול בתובענות המוגשות נגדה - נוהל",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים משפטים",
+"הליכים שהמדינה צד להם"
+],
+"InstructionNumber": "6.1001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82AE6oxxtIDC+y2BgUcr~4vgg=",
+"DisplayName": "הגשת תביעות בשם המדינה וטיפול בתובענות המוגשות נגדה - נוהל",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הוצאה לפועל של פסקי דין נגד המדינה",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים משפטים",
+"הליכים שהמדינה צד להם"
+],
+"InstructionNumber": "6.1003",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMH1AQ2DPfu1m2ZT7h8puPL4=",
+"DisplayName": "הוצאה לפועל של פסקי דין נגד המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "פקודת בזיון בית המשפט- נקיטה בהליכים מטעם המדינה והוראות מעקב",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים שהמדינה צד להם"
+],
+"InstructionNumber": "6.1005",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMEEQgrSZGlslXl3nKQHUKPU=",
+"DisplayName": "פקודת בזיון בית המשפט- נקיטה בהליכים מטעם המדינה והוראות מעקב",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "התדיינות בין המדינה לבין רשויות מקומיות",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"הליכים משפטים",
+"יישוב סכסוכים מחוץ לכתלי בית-המשפט"
+],
+"InstructionNumber": "6.1200",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/LRiMLkd2HnHGZbCyEQuVMAs7kje6p4o~jolYNOOTO+g=",
+"DisplayName": "התדיינות בין המדינה לבין רשויות מקומיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "ביטול צו עיכוב יציאה מהארץ הסותר צו גירוש/ הסגרה",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"מאסר אזרחי"
+],
+"InstructionNumber": "6.1302",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/qbzy6YGclFcfnCFYoj1MQtt2vIUoIlrl7FHApGyvf6A=",
+"DisplayName": "ביטול צו עיכוב יציאה מהארץ הסותר צו גירוש/ הסגרה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עמותות ליד משרדי ממשלה - נוהל לשיתוף פעולה בין משרדי ממשלה לבין עמותות",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"תאגידים",
+"תאגידים אחרים"
+],
+"InstructionNumber": "6.5100",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSB7~dVklFAjO6Ix6oMB14ABs=",
+"DisplayName": "עמותות ליד משרדי ממשלה - נוהל לשיתוף פעולה בין משרדי ממשלה לבין עמותות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נוהל ייצוג המדינה בערכאות בענייני עבודה",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"עבודה",
+"כללי"
+],
+"InstructionNumber": "6.6000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSB1jp~UeEbcQERQvH+mvgylE=",
+"DisplayName": "נוהל ייצוג המדינה בערכאות בענייני עבודה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חוק שירות המדינה (משמעת), התכ\"ג-1963 - פרסום התראה או נזיפה שניתנו על-ידי שר או מנהל כללי",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"עבודה"
+],
+"InstructionNumber": "6.6101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSB+ocBVCHL1WfBJq8WtROH9Q=",
+"DisplayName": "חוק שירות המדינה (משמעת), התכ\"ג-1963 - פרסום התראה או נזיפה שניתנו על-ידי שר או מנהל כללי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הליכים משמעתיים נגד עובדי מדינה",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"עבודה"
+],
+"InstructionNumber": "6.6102",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSB9DVZn7oTY2cixVTx1BTfFM=",
+"DisplayName": "הליכים משמעתיים נגד עובדי מדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מעצר עובדי מדינה",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"סוגיות שונות",
+"עבודה"
+],
+"InstructionNumber": "6.6201",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSBw~Rut~GvYaQMgUuPxAGeCs=",
+"DisplayName": "מעצר עובדי מדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "פטור ממכס לטובין שיובאו לשימוש נשיא המדינה",
+"Topics": [
+"מסים"
+],
+"Issues": [
+"מיסים"
+],
+"InstructionNumber": "7.1000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/DdYlxuASkU4pCZ5DmIuSB1ULswpX1atpQqZUzR2U680=",
+"DisplayName": "פטור ממכס לטובין שיובאו לשימוש נשיא המדינה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "חוק המכס הבלו ומס הקניה (ביטול פטור מיוחד), התשי\"ז-1957 - תחולתו על הסוכנות היהודית",
+"Topics": [
+"מסים"
+],
+"Issues": [
+"מיסים"
+],
+"InstructionNumber": "7.1001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30VnXBRCb5nzgDNBwPpYnA3wE=",
+"DisplayName": "חוק המכס הבלו ומס הקניה (ביטול פטור מיוחד), התשי\"ז-1957 - תחולתו על הסוכנות היהודית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נציגי הרשויות המקומיות בועדות התכנון והבניה",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1001",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30ViC3s7Fs4WdH9pKdPFk3f50=",
+"DisplayName": "נציגי הרשויות המקומיות בועדות התכנון והבניה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "נציגי שר המשפטים במוסדות התכנון ויועצים משפטיים בועדות מחוזיות",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1002",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30VsKRRA1NyFZoY3BtH91ASsI=",
+"DisplayName": "נציגי שר המשפטים במוסדות התכנון ויועצים משפטיים בועדות מחוזיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "בקשות לדחית דיון בהליכים פליליים בשל הגשת בקשה להיתר או לתוכנית",
+"Topics": [
+"תכנון ובניה ושלטון מקומי"
+],
+"Issues": [
+"תכנון ובניה",
+"משפט פלילי"
+],
+"InstructionNumber": "8.1150",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/HZyB6sIAxns+UeFWSl30VtZeHAv1FMJirQSk0zIQ1DA=",
+"DisplayName": "בקשות לדחית דיון בהליכים פליליים בשל הגשת בקשה להיתר או לתוכנית",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "דיווח פרקליטים על ליקויים בסדרי מינהל",
+"Topics": [
+"השירות המשפטי הציבורי"
+],
+"Issues": [
+"הופעה בבתי משפט"
+],
+"InstructionNumber": "9.1101",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/BNN9pwvZ~Vg6Fv2g2cGxOtruRYCpOUNS~j57KskbuvY=",
+"DisplayName": "דיווח פרקליטים על ליקויים בסדרי מינהל",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הבטחות או התחייבויות לחלוקת הטבות או להקצאת תקציבים במהלך סיורי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות"
+],
+"InstructionNumber": "1.1904",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP+MbAXMkG0yOb+71Y+oOjug=",
+"DisplayName": "הבטחות או התחייבויות לחלוקת הטבות או להקצאת תקציבים במהלך סיורי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "הנחיות היועץ המשפטי לממשלה",
+"InstructionNumber": "",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/gUj1tAjQRRTmSX171aafiww6uaI2GqjD6vp70wrHJDY=",
+"DisplayName": "הנחיות היועץ המשפטי לממשלה",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "מינויים בחברות ממשלתיות ובתאגידים ציבוריים",
+"Topics": [
+"משפט אזרחי"
+],
+"Issues": [
+"חברות ממשלתיות",
+"תאגידים"
+],
+"InstructionNumber": "6.5000",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ps+JHMfWK~dRqjsJY~82AFwssgdaBzAi7uxB4LR5TXw=",
+"DisplayName": "מינויים בחברות ממשלתיות ובתאגידים ציבוריים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "איסור על תעמולת בחירות במימון כספי גוף",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1900",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/R5E7wZhMYrKR3EmXEExTAIfZyIWWGBPvrHFQcpj7NrQ=",
+"DisplayName": "איסור על תעמולת בחירות במימון כספי גוף",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "עריכת אירועים על-ידי משרדי הממשלה בתקופת בחירות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1908",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP1~HMAE6j5fLjv0KXZ9uBHI=",
+"DisplayName": "עריכת אירועים על-ידי משרדי הממשלה בתקופת בחירות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "פעילות מפלגתית של עובדי מדינה ועובדי רשויות מקומיות",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"בחירות",
+"ממשלה"
+],
+"InstructionNumber": "1.1902",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/ePMr4rfAB7MZflZGTwvjP4uLF1DPjNzUBQBbpKfWFMs=",
+"DisplayName": "פעילות מפלגתית של עובדי מדינה ועובדי רשויות מקומיות",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "השתתפות נבחרי ציבור ועובדי מדינה בפרסום ממשלתי",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה",
+"ממשלה"
+],
+"InstructionNumber": "1.1703",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWt3eYkBg5mkT0BQbgxNOSR4=",
+"DisplayName": "השתתפות נבחרי ציבור ועובדי מדינה בפרסום ממשלתי",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+},
+{
+"Data": {
+"Title": "פעילות מפלגתית בלשכות שרים",
+"Topics": [
+"משפט מנהלי"
+],
+"Issues": [
+"אתיקה",
+"ממשלה"
+],
+"InstructionNumber": "1.1704",
+"Document": [
+{
+"FileName": "https://free-justice.openapi.gov.il/free/moj/portal/rest/searchpredefinedapi/v1/SearchPredefinedApi/Documents/LegalAdvisor/Ua2bFHpkC6X~IglsjRloWpF7dIMDsioBK9W6DMRp8dM=",
+"DisplayName": "פעילות מפלגתית בלשכות שרים",
+"Extension": "pdf"
+}
+],
+"DocSummary": {}
+}
+}
+],
+"fetched": "2026-12-16T09:15:33.187Z"
+}

@@ -1,0 +1,574 @@
+<!doctype html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script src="js/release.js?v=1"></script>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ייעוץ וחקיקה, מאגר פתוח</title>
+<meta name="description" content="חיפוש אחד בחוות הדעת, בהנחיות היועצת המשפטית לממשלה, בעמדות שהוגשו לבתי המשפט, במבחני התמיכה ובתזכירי החוק שפורסמו. פרויקט של יחידת ה־CDO במשרד המשפטים.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="he_IL">
+<meta property="og:title" content="ייעוץ וחקיקה, מאגר פתוח">
+<meta property="og:description" content="מה כתב הייעוץ המשפטי לממשלה, ואיפה זה כתוב? חיפוש אחד בחוות דעת, בהנחיות, בעמדות, במבחני תמיכה ובתזכירים.">
+<meta property="og:image" content="https://arielnevo.github.io/legal-counsel-legislation/media/og.jpg?v=1">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="ייעוץ וחקיקה, מאגר פתוח: חיפוש, הנחיות, מבחני תמיכה ותזכירים">
+<meta property="og:url" content="https://arielnevo.github.io/legal-counsel-legislation/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#102a43">
+<link rel="icon" href="media/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="fonts/frank-hebrew.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css?v=1">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 113.6 2.2c-.8.4-1.1.9-1.1 1.8M12 17h.01"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-hands" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.6A3.9 3.9 0 0112 8a3.9 3.9 0 017 2.4C19 15.600 12 20 12 20z"/></symbol><symbol id="i-scales" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M5 7l-2.500 6a2.700 2.700 0 005 0L5 7zM19 7l-2.500 6a2.700 2.700 0 005 0L19 7z"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-1.600-5-2-8-2v14c3 0 6 .4 8 2 2-1.600 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4M13 20h7"/></symbol></svg>
+<a class="skip" href="#main">דילוג לתוכן</a>
+
+<header class="top">
+  <div class="wrap top-in">
+    <a class="brand" href="#" data-view="search">
+      <img src="media/logo.svg" width="38" height="38" alt="">
+      <span><b>ייעוץ וחקיקה</b><span>מאגר פתוח, לא רשמי</span></span>
+    </a>
+    <nav class="nav" id="nav" aria-label="ניווט ראשי">
+      <button type="button" data-view="search" class="on">חיפוש</button>
+      <button type="button" data-view="guides">הנחיות</button>
+      <button type="button" data-view="support">מבחני תמיכה</button>
+      <button type="button" data-view="memos">תזכירים</button>
+      <button type="button" data-view="court">עמדות בבתי המשפט</button>
+      <button type="button" data-view="links">מפת הידע</button>
+      <button type="button" data-view="trends">מגמות</button>
+      <button type="button" data-view="body">מי זה ייעוץ וחקיקה</button>
+      <button type="button" data-view="about">על המאגר</button>
+      <button type="button" data-view="quality">איכות הנתונים</button>
+    </nav>
+    <div class="tools">
+      <button type="button" class="tool" id="go-search" title="מעבר לתיבת החיפוש. אפשר גם ללחוץ על /"><svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><span class="sr">מעבר לתיבת החיפוש</span></button>
+      <button type="button" class="tool" id="help-btn" aria-haspopup="dialog" title="איך מחפשים"><svg class="ic" aria-hidden="true"><use href="#i-help"/></svg><span class="sr">איך מחפשים</span></button>
+      <button type="button" class="tool" id="menu" aria-expanded="false" aria-controls="nav"><svg class="ic" aria-hidden="true"><use href="#i-menu"/></svg><span>תפריט</span></button>
+    </div>
+  </div>
+</header>
+
+<main id="main">
+<!-- ======================= SEARCH ======================= -->
+<section id="view-search" class="view">
+  <div class="hero">
+    <div class="hero-art" aria-hidden="true"></div>
+    <div class="wrap hero-grid">
+      <div class="hero-main">
+      <p class="kicker">פרויקט של יחידת ה־CDO, משרד המשפטים</p>
+      <h1>מה כתב הייעוץ המשפטי לממשלה,<br> ואיפה זה כתוב?</h1>
+      <p class="lead">שאלה, שם של חוק או מספר של הנחיה. החיפוש עובר יחד על חוות הדעת, ההנחיות, העמדות שהוגשו לבתי המשפט, מבחני התמיכה, תזכירי החוק וחוות הדעת במשפט העברי.</p>
+      <form id="qform" class="prompt" role="search" autocomplete="off">
+        <div class="prompt-in">
+          <label for="q" class="sr">שאלה, שם של חוק או מספר הנחיה</label>
+          <svg class="ic" aria-hidden="true"><use href="#i-search"/></svg><textarea id="q" rows="1" placeholder="" enterkeyhint="search"></textarea>
+          <button class="send" type="submit">חיפוש</button>
+        </div>
+      </form>
+      <div class="prompt-tools">
+        <div class="modes" role="radiogroup" aria-label="סוג חיפוש">
+          <button type="button" role="radio" aria-checked="true" data-mode="smart" class="on">חכם</button>
+          <button type="button" role="radio" aria-checked="false" data-mode="exact" tabindex="-1">מילים מדויקות</button>
+        </div>
+        <button type="button" id="morph-btn" class="morph on" aria-pressed="true" title="מוצא גם צורות אחרות של המילה: ההנחיה, בהנחיות, והנחייתו"><i aria-hidden="true"></i>חיפוש מורפולוגי</button>
+        <button type="button" id="syntax-btn" class="guide-btn" aria-haspopup="dialog">מדריך החיפוש</button>
+        <span id="model-state" class="model-state" aria-live="polite"><i class="dot"></i><span>המודל ייטען בחיפוש הראשון</span><span class="bar-mini" hidden><i></i></span></span>
+      </div>
+      <div class="suggest" id="suggest"></div>
+      </div>
+      <div class="uses-card">
+        <h2>באיזה תחום?</h2>
+        <p>לחיצה על ציור מציגה את כל המסמכים בתחום, מכל המקורות.</p>
+        <div class="uses" id="uses" role="group" aria-label="סינון לפי תחום">
+          <button type="button" class="use" data-use="government" aria-pressed="false" style="--uc:#2459a6"><img src="media/art/government.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>ממשל ומינהל</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="elections" aria-pressed="false" style="--uc:#e88d54"><img src="media/art/elections.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>בחירות ומפלגות</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="protest" aria-pressed="false" style="--uc:#f4bf36"><img src="media/art/protest.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>חוקה וזכויות</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="criminal" aria-pressed="false" style="--uc:#526475"><img src="media/art/criminal.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>פלילי ואכיפה</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="privacy" aria-pressed="false" style="--uc:#319c9b"><img src="media/art/privacy.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>פרטיות ומידע</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="economy" aria-pressed="false" style="--uc:#a88200"><img src="media/art/economy.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>כלכלה ומיסים</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="planning" aria-pressed="false" style="--uc:#6b9a4b"><img src="media/art/planning.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>מקרקעין ותכנון</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="health" aria-pressed="false" style="--uc:#e06c6c"><img src="media/art/health.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>בריאות</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="education" aria-pressed="false" style="--uc:#74b4e8"><img src="media/art/education.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>חינוך ומדע</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="culture" aria-pressed="false" style="--uc:#8c6bb1"><img src="media/art/culture.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>תרבות וספורט</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="family" aria-pressed="false" style="--uc:#c4523a"><img src="media/art/family.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>משפחה</b><small>&nbsp;</small></button>
+          <button type="button" class="use" data-use="religion" aria-pressed="false" style="--uc:#102a43"><img src="media/art/religion.webp" width="360" height="240" alt="" loading="lazy" decoding="async"><b>דת ומשפט עברי</b><small>&nbsp;</small></button>
+        </div>
+        <p class="credit-line">הציורים נוצרו בבינה מלאכותית ומשמשים להמחשה.</p>
+      </div>
+    </div>
+  </div>
+  <div class="strip"><div class="wrap sources" id="sources" role="group" aria-label="המקורות במאגר. לחיצה מסננת לפי סוג מסמך"></div></div>
+
+  <div class="wrap">
+    <div id="home">
+      <section class="sec saved" id="saved" aria-labelledby="saved-t" hidden><h2 id="saved-t">החיפושים ששמרתם</h2><ul id="saved-list"></ul></section>
+      <section class="sec" aria-labelledby="start-t">
+        <h2 id="start-t">מאיפה להתחיל?</h2>
+        <p>ארבע שאלות שאנשים מגיעים איתן, והעמוד שעונה על כל אחת.</p>
+        <div class="starts">
+          <button type="button" class="start" data-view="support"><span class="ico"><svg class="ic" aria-hidden="true"><use href="#i-hands"/></svg></span><small>עמותות ומוסדות ציבור</small><b>לפי איזה מבחן המדינה תומכת בפעילות כמו שלנו?</b><span class="how">ארבע שאלות קצרות, והמבחנים שמתאימים לתשובות</span><span class="go">להתחיל כאן ←</span></button>
+          <button type="button" class="start" data-view="memos"><span class="ico"><svg class="ic" aria-hidden="true"><use href="#i-pen"/></svg></span><small>כל מי שחקיקה נוגעת לו</small><b>על מה אפשר להעיר עכשיו, ועד מתי?</b><span class="how">תזכירים וטיוטות שפתוחים לציבור, ותזכורת ליומן</span><span class="go">להתחיל כאן ←</span></button>
+          <button type="button" class="start" data-view="guides"><span class="ico"><svg class="ic" aria-hidden="true"><use href="#i-book"/></svg></span><small>עובדות ועובדי ציבור</small><b>מה ההנחיה אומרת, ומה היה בה קודם?</b><span class="how">קובץ ההנחיות לפי פרקים, קישור לכל סעיף והנוסח ההיסטורי</span><span class="go">להתחיל כאן ←</span></button>
+          <button type="button" class="start" data-view="court"><span class="ico"><svg class="ic" aria-hidden="true"><use href="#i-scales"/></svg></span><small>עורכי דין, חוקרות וחוקרים</small><b>מה נטען בשם היועצת, ומה קבע בית המשפט?</b><span class="how">השאלה, העמדה ופסק הדין, כשהוא פורסם יחד איתה</span><span class="go">להתחיל כאן ←</span></button>
+        </div>
+      </section>
+
+      <div class="sec duo">
+        <section class="dyk" aria-labelledby="dyk-t">
+          <h2 id="dyk-t">הידעתם?</h2>
+          <div class="dyk-body" id="dyk-body"></div>
+          <div class="dyk-nav">
+            <button type="button" id="dyk-prev" aria-label="העובדה הקודמת">›</button>
+            <button type="button" id="dyk-next" aria-label="העובדה הבאה">‹</button>
+          </div>
+        </section>
+        <section class="open-card" aria-labelledby="open-h">
+          <p class="kicker">חקיקה בהתהוות</p>
+          <div class="open-top"><b class="num" id="open-n">&nbsp;</b><h2 id="open-h">הצעות פתוחות להערות</h2></div>
+          <ul id="open-list"></ul>
+          <button type="button" class="btn primary" data-view="memos">לכל ההצעות הפתוחות</button>
+        </section>
+      </div>
+
+      <div class="convo-head"><h2>המסמכים האחרונים שפורסמו</h2><p>מכל המקורות, מהחדש לישן.</p></div>
+    </div>
+
+    <section class="convo" aria-label="תוצאות">
+      <div id="turn" aria-live="polite"></div>
+      <div class="toolbar">
+        <b id="count" class="count-line" role="status"></b>
+        <span class="grow"></span>
+        <button type="button" class="chipbtn" id="open-filters">סינון <span class="count" id="fcount" hidden>0</span></button>
+        <button type="button" class="chipbtn" id="save" aria-pressed="false">שמירת החיפוש</button>
+        <button type="button" class="chipbtn" id="share">העתקת קישור</button>
+        <select id="opt-sort" aria-label="מיון">
+          <option value="rel">לפי רלוונטיות</option>
+          <option value="new">מהחדש לישן</option>
+          <option value="old">מהישן לחדש</option>
+          <option value="close">פתוחים להערות תחילה</option>
+        </select>
+        <button type="button" class="link" id="export">ייצוא לאקסל</button>
+      </div>
+      <div id="active" class="active"></div>
+      <div id="notice"></div>
+      <ol id="list" class="list"></ol>
+      <button id="more" class="btn" type="button" hidden>עוד תוצאות</button>
+    </section>
+  </div>
+</section>
+
+<!-- ======================= GUIDELINES ======================= -->
+<section id="view-guides" class="view" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">הנחיות</span></nav>
+      <p class="kicker">הנחיות היועצת המשפטית לממשלה</p>
+      <h1>מה ההנחיה אומרת, ומה היה בה קודם?</h1>
+      <p class="lede">קובץ ההנחיות העדכני לפי פרקים. בכל הנחיה יש קישור לסעיפים, תאריכי העדכון, המסמכים שמפנים אליה, והנוסח ההיסטורי כשאפשר היה לזהות אותו.</p>
+    </div>
+    <img class="banner" src="media/art/guides-wide.webp" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <div class="mp-bar"><label for="gq" class="sr">שם או מספר של הנחיה</label><input id="gq" type="search" placeholder="שם או מספר: בחירות, 4.1004, חנינה…"><button class="btn" type="button" id="gq-full">חיפוש בטקסט ההנחיות</button></div>
+    <div class="pick" role="radiogroup" aria-label="סדר ההנחיות">
+      <button type="button" role="radio" data-gmode="chapter">לפי פרקים</button><button type="button" role="radio" data-gmode="new">לפי העדכון האחרון</button><button type="button" role="radio" data-gmode="cited">לפי מספר ההפניות</button>
+    </div>
+    <p class="muted"><b id="g-count" class="num" role="status"></b> בקובץ העדכני. <button type="button" class="link" data-srcf="hi">להנחיות ההיסטוריות</button></p>
+    <div id="guides"></div>
+  </div>
+</section>
+
+<!-- ======================= SUPPORT TESTS ======================= -->
+<section id="view-support" class="view" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">מבחני תמיכה</span></nav>
+      <p class="kicker">תמיכת המדינה במוסדות ציבור</p>
+      <h1>לפי איזה מבחן המדינה תומכת בפעילות כמו שלנו?</h1>
+      <p class="lede">ענו על מה שמתאים ודלגו על השאר. הרשימה מתעדכנת אחרי כל לחיצה.</p>
+    </div>
+    <img class="banner" src="media/art/support-wide.webp" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <div class="caution"><b>מבחן תמיכה הוא לא קול קורא.</b> המבחן קובע לפי אילו כללים מחלקים את הכסף, והוא נשאר ברשימה גם בשנה שאין לו תקציב. לפני שמכינים בקשה, בודקים שהמשרד פרסם קול קורא ומה המועד האחרון להגשה. <a href="https://tmichot.mof.gov.il/call-for-proposals/" target="_blank" rel="noopener">קולות קוראים באתר התמיכות של משרד האוצר</a></div>
+    <div class="finder">
+      <div>
+        <div id="su-ask"></div>
+        <div class="cf-bar">
+          <label>משרד <select id="su-office"></select></label>
+          <label>עדכון <select id="su-since"></select></label>
+          <label class="mp-tog"><input type="checkbox" id="su-wide" checked> גם מבחנים לציבור הרחב ובלי אזור מסוים</label>
+        </div>
+        <button type="button" class="btn primary to-res" id="su-go">הצגת המבחנים</button>
+      </div>
+      <div>
+        <div class="su-head"><h2 id="su-count" role="status">טוען…</h2><button type="button" class="link" id="su-clear" hidden>ניקוי התשובות</button></div>
+        <ol id="su-list" class="list"></ol>
+        <button type="button" class="btn more" id="su-more" hidden>עוד מבחנים</button>
+      </div>
+    </div>
+    <form id="su-form" class="mp-bar" autocomplete="off"><label for="su-q" class="sr">תיאור הפעילות במילים שלכם</label><input id="su-q" type="search" placeholder="או תארו את הפעילות במילים: ליווי קשישים בבית, תזמורת נוער…"><button class="btn primary" type="submit">חיפוש בטקסט המבחנים</button></form>
+    <section class="sec" aria-labelledby="su-next"><h2 id="su-next">מצאתם מבחן שמתאים. מה עכשיו?</h2>
+      <ol class="cm-timeline">
+        <li><span class="when num">1</span><b>קוראים את תנאי הסף</b><span>ותק של הגוף, היקף פעילות, מחזור כספי ושיעור התמיכה המרבי. לכל תנאי יש סעיף במבחן.</span></li>
+        <li><span class="when num">2</span><b>בודקים אם נפתח קול קורא</b><span>המשרד מפרסם בכל שנה אם יש תקציב, ומה המועד האחרון להגשה.</span></li>
+        <li><span class="when num">3</span><b>קוראים את הנוהל</b><span>הגשת הבקשה, ועדת התמיכות והפיקוח מוסדרים בנוהל של שר האוצר. <button type="button" class="link" data-ask="כותרת:נוהל כותרת:תמיכות" data-askmode="exact" data-askk="su">לנהלים שבמאגר</button></span></li>
+        <li><span class="when num">4</span><b>מוודאים את הנוסח</b><span>הנוסח הקובע הוא זה שפורסם ברשומות. כאן ובאתר הרשמי מופיע נוסח משולב.</span></li>
+      </ol></section>
+    <details class="how"><summary>איך נקבעה ההתאמה</summary>
+      <p>תחום הפעילות, האוכלוסייה, סוג הגוף והאזור זוהו לפי מילים בכותרת, במטרה ובהגדרות של כל מבחן. מבחן שלא נוסח במילים הצפויות עלול להישאר בחוץ, ולכן כדאי גם לחפש במילים שלכם. המפתח ההיסטורי והנהלים לא מופיעים ברשימה הזאת, אבל החיפוש הכללי מוצא גם אותם.</p></details>
+  </div>
+</section>
+
+<!-- ======================= MEMORANDA ======================= -->
+<section id="view-memos" class="view" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">תזכירים</span></nav>
+      <p class="kicker">תזכירי חוק, טיוטות תקנות ונהלים</p>
+      <h1>על מה אפשר להעיר עכשיו, ועד מתי?</h1>
+      <p class="lede">לפני שהצעה מגיעה לממשלה או לשר, היא מתפרסמת וכל אדם יכול להעיר עליה. כאן נמצאים התזכירים והטיוטות של משרד המשפטים, ומה שעדיין פתוח מופיע ראשון.</p>
+    </div>
+    <img class="banner" src="media/art/laws-wide.webp" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <section class="sec" aria-labelledby="mm-o"><h2 id="mm-o">פתוח להערות</h2><div id="mm-open"></div></section>
+    <section class="sec" aria-labelledby="mm-g"><h2 id="mm-g">נסגר לאחרונה</h2><div id="mm-gone"></div></section>
+    <section class="sec" aria-labelledby="mm-h"><h2 id="mm-h">איך כותבים הערה שאפשר לעבוד איתה</h2>
+      <div class="locks">
+        <div><b>מצביעים על הסעיף</b><p>כותבים לאיזה סעיף בהצעה ההערה מתייחסת, ומה בו בעייתי.</p></div>
+        <div><b>מביאים מקרה</b><p>מי ייפגע או ירוויח, וכמה פעמים זה קורה. מי שמנסח את החוק לא תמיד מכיר את השטח.</p></div>
+        <div><b>מציעים נוסח</b><p>ניסוח חלופי, גם חלקי, מקל לאמץ את ההערה.</p></div>
+        <div><b>שמים לב לפרטים אישיים</b><p>לפני השליחה בודקים באתר החקיקה אם ההערה והשם יוצגו לציבור.</p></div>
+      </div>
+      <p>לפי <button type="button" class="link" data-open="gl-d85f52e9">הנחיה 2.3005</button>, תזכיר חוק מתפרסם ככלל ל־21 ימים לפחות. ההנחיה מבהירה שזה אינו פרק זמן קשיח, ולכן בודקים את המועד של כל הצעה.</p></section>
+    <section class="fig"><h2>כמה הצעות פורסמו בכל שנה</h2><p>תזכירים, טיוטות תקנות וטיוטות נהלים של משרד המשפטים שיש להם קובץ באתר החקיקה.</p><div id="mm-keys"></div><div id="mm-years" class="chart"></div><div id="mm-years-t"></div></section>
+    <section class="fig" id="mm-window-h"><h2>כמה זמן ניתן לציבור להעיר</h2><p>החציון, בימים, מיום הפרסום ועד המועד האחרון להערות.</p><div id="mm-window" class="chart"></div><div id="mm-window-t"></div></section>
+    <section class="sec" aria-labelledby="mm-l"><h2 id="mm-l">כל ההצעות שפורסמו</h2>
+      <div class="pick" id="mm-types" role="radiogroup" aria-label="סוג הפרסום"></div>
+      <div class="cf-bar"><label>שנה <select id="mm-year"></select></label><label>חוק או תקנות <input id="mm-law" type="search" list="mm-laws" placeholder="למשל: חוק העונשין"><datalist id="mm-laws"></datalist></label><b id="mm-count" class="num" role="status"></b></div>
+      <ul id="mm-list" class="near grid"></ul><button type="button" class="btn more" id="mm-more" hidden>עוד הצעות</button></section>
+  </div>
+</section>
+
+<!-- ======================= COURT ======================= -->
+<section id="view-court" class="view" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">עמדות בבתי המשפט</span></nav>
+      <p class="kicker">התייצבות היועץ או היועצת בהליכים</p>
+      <h1>מה טען הייעוץ המשפטי לממשלה, ומה קבע בית המשפט?</h1>
+      <p class="lede">לפעמים היועץ או היועצת המשפטית לממשלה מצטרפים להליך בין צדדים אחרים, כדי להציג עמדה בשאלה שחשובה לציבור. כאן מופיעות השאלה והעמדה, וכשפסק הדין פורסם איתן, גם מה שכתוב בו.</p>
+    </div>
+    <img class="banner" src="media/art/court-wide.webp" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <div class="caution"><b>עמדה היא לא פסיקה.</b> העמדה מייצגת את מה שנטען בפני בית המשפט. אם פסק הדין לא פורסם יחד איתה, אין כאן מידע על התוצאה, וצריך לחפש את ההליך במאגרי הפסיקה.</div>
+    <div class="mp-bar"><label for="ct-q" class="sr">חיפוש בכותרת, בשאלה ובעמדה</label><input id="ct-q" type="search" placeholder="נושא, צד או מושג: ספאם, ירושה, תובענה ייצוגית…"><button class="btn" type="button" id="ct-full">חיפוש בטקסט המלא</button></div>
+    <div class="pick" id="ct-tags" role="radiogroup" aria-label="נושא"></div>
+    <div class="cf-bar"><label>ערכאה <select id="ct-court"></select></label><label class="mp-tog"><input type="checkbox" id="ct-only"> רק כשפורסם גם פסק הדין</label><b id="ct-count" class="num" role="status"></b></div>
+    <ol id="ct-list" class="list"></ol><button type="button" class="btn more" id="ct-more" hidden>עוד הליכים</button>
+    <details class="how"><summary>איך נבחרו הציטוטים</summary><p>השאלה נלקחה מהרשימה הרשמית. העמדה ודברי בית המשפט הם משפטים שהועתקו מהמסמך לפי כללים קבועים, למשל משפט שפותח ב"עמדת היועצת היא". האתר לא קובע אם העמדה התקבלה, כי את זה צריך לקרוא בפסק הדין עצמו.</p></details>
+  </div>
+</section>
+
+<!-- ======================= LINKS ======================= -->
+<section id="view-links" class="view" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">מפת הידע</span></nav>
+      <p class="kicker">חיקוקים, סעיפים ופסקי דין</p>
+      <h1>איפה עוסקים בחוק הזה?</h1>
+      <p class="lede">בחרו חוק, תקנות או פקודה, וראו באילו מסמכים הם נזכרים, באילו סעיפים עסקו ואילו חיקוקים מופיעים לידם.</p>
+    </div>
+    <img class="banner" src="media/art/links-wide.webp" width="1600" height="900" loading="lazy" decoding="async" alt="">
+    <form id="lk-form" class="mp-bar" autocomplete="off"><label for="lk-in" class="sr">שם החיקוק</label><input id="lk-in" type="search" list="lk-names" placeholder="חוק הגנת הפרטיות"><datalist id="lk-names"></datalist><button class="btn primary" type="submit">הצגה</button></form>
+    <div class="pick" id="lk-top" role="group" aria-label="חיקוקים שכיחים"></div>
+    <section class="fig"><h2 id="lk-title" aria-live="polite"></h2><p id="lk-lead"></p>
+      <div id="lk-net" class="chart"></div>
+      <div class="two"><div><h3>הסעיפים שנזכרים הכי הרבה</h3><ul id="lk-secs" class="hb"></ul></div><div><h3>חיקוקים שמופיעים באותם מסמכים</h3><ul id="lk-near" class="near"></ul></div></div></section>
+    <section class="sec" aria-labelledby="lk-l"><h2 id="lk-l">המסמכים</h2><div class="pick" id="lk-kinds" role="group" aria-label="סינון לפי סוג מסמך"></div><p id="lk-count" class="muted" role="status"></p><ul id="lk-list" class="near grid"></ul><button type="button" class="btn more" id="lk-more" data-lkmore hidden>עוד מסמכים</button></section>
+    <div class="sec two"><section aria-labelledby="lk-c"><h2 id="lk-c" class="h-s">פסקי הדין שנזכרים הכי הרבה</h2><ul id="lk-cases" class="near"></ul></section><section aria-labelledby="lk-g"><h2 id="lk-g" class="h-s">ההנחיות שמפנים אליהן הכי הרבה</h2><ul id="lk-guides" class="near"></ul></section></div>
+    <details class="how"><summary>איך זוהו הקשרים</summary><p>שמות החיקוקים, מספרי הסעיפים ומספרי ההליכים זוהו בטקסט של כל מסמך. חיקוקים מופיעים זה ליד זה כשהם נזכרים באותם מסמכים יותר ממה שהיה צפוי במקרה. קשר כזה לא אומר שחוק אחד מפנה לאחר.</p></details>
+  </div>
+</section>
+
+<!-- ======================= TRENDS ======================= -->
+<section id="view-trends" class="view" hidden>
+  <div class="wrap">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">מגמות</span></nav>
+      <p class="kicker">מגמות ותובנות</p>
+      <h1>במה עוסקים המסמכים שפורסמו?</h1>
+      <p class="lede">מתי פורסם כל סוג של מסמך, באילו תחומים הוא עוסק, ומה אפשר ללמוד מזה על מה שיש ועל מה שחסר.</p>
+    </div>
+    <div id="trends"></div>
+  </div>
+</section>
+
+<!-- ======================= THE BODY ======================= -->
+<section id="view-body" class="view" hidden>
+  <div class="cm-hero"><div class="cm-art" aria-hidden="true"></div>
+    <div class="cm-hero-in wrap">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">מי זה ייעוץ וחקיקה</span></nav>
+      <p class="kicker">מערך ייעוץ וחקיקה, משרד המשפטים</p>
+      <h1>לפני שהממשלה מחליטה או מציעה חוק, מישהו צריך לבדוק מה הדין מאפשר</h1>
+      <p>זו עבודתו של מערך ייעוץ וחקיקה. לפי העמוד הרשמי יש לו שני תפקידים: ליווי משפטי של הכנת החקיקה בממשלה ובכנסת, וייעוץ משפטי לממשלה ולרשויות ציבוריות נוספות.</p>
+      <div class="cm-cta"><a class="btn primary" href="https://www.gov.il/he/departments/legal_counsel_and_legislative_affairs" target="_blank" rel="noopener">לאתר הרשמי של ייעוץ וחקיקה</a><a class="btn ghost" href="https://www.gov.il/he/pages/about-advice-and-legislation" target="_blank" rel="noopener">אודות, במילים שלהם</a></div>
+    </div>
+  </div>
+  <div class="wrap cm prose">
+    <div class="subnav" role="group" aria-label="בעמוד הזה">
+      <button type="button" data-to="b-why">למה זה נוגע אליכם</button><button type="button" data-to="b-what">סוגי המסמכים</button><button type="button" data-to="b-law">הדרך של הצעת חוק</button><button type="button" data-to="b-do">מה אפשר לעשות</button><button type="button" data-to="b-org">מי עומד בראש כל מחלקה</button><button type="button" data-to="b-tel">טלפונים</button>
+    </div>
+    <div class="tale">
+      <article class="reveal" id="b-why">
+        <h3 aria-level="2">למה זה נוגע אליכם</h3>
+        <p>משרד רוצה לפטר עובדת, עירייה אוסרת הפגנה, עמותה מבקשת תמיכה, והכנסת דנה בחוק שישנה את תנאי השכירות. בכל אחד מהמקרים יש שאלה משפטית שהממשלה צריכה לענות עליה לפני שהיא פועלת. חלק מהתשובות נכתבות, וחלק מאלה שנכתבות מתפרסמות.</p>
+        <p>המאגר הזה אוסף את מה שפורסם, כדי שכל אדם יוכל לקרוא את הכללים שלפיהם הרשויות אמורות לפעול.</p>
+      </article>
+      <article class="reveal" id="b-what">
+        <h3 aria-level="2">מה ההבדל בין המסמכים</h3>
+        <div class="locks">
+          <div><b>הנחיה</b><p>כלל לכל משרדי הממשלה, שממשיך לחול גם במקרה הבא. ההנחיות מסודרות לפי פרקים ומתעדכנות. <button type="button" class="link" data-view="guides">לקובץ ההנחיות</button></p></div>
+          <div><b>חוות דעת</b><p>תשובה לשאלה אחת שעלתה, בדרך כלל לבקשת משרד או גוף ציבורי. <button type="button" class="link" data-srcf="op">לחוות הדעת</button></p></div>
+          <div><b>עמדה בבית משפט</b><p>מה שהיועץ או היועצת טענו בהליך מסוים. בית המשפט רשאי לקבוע אחרת. <button type="button" class="link" data-view="court">לעמדות</button></p></div>
+          <div><b>תזכיר או טיוטה</b><p>הצעה בלבד, שמתפרסמת כדי שהציבור יעיר. היא עוד לא חוק. <button type="button" class="link" data-view="memos">לתזכירים</button></p></div>
+          <div><b>מבחן תמיכה</b><p>הכללים שלפיהם משרד מחלק כסף לעמותות ולמוסדות ציבור. השר קובע אותם אחרי התייעצות עם היועצת המשפטית לממשלה. <button type="button" class="link" data-view="support">למבחנים</button></p></div>
+          <div><b>חוות דעת במשפט העברי</b><p>מה אומרים מקורות המשפט העברי על שאלה שעומדת לדיון בחקיקה או בפסיקה. <button type="button" class="link" data-srcf="jl">לחוות הדעת</button></p></div>
+        </div>
+        <p><b>עד כמה זה מחייב?</b> לפי העמוד הרשמי, חוות הדעת של היועצת קובעת את הפירוש המחייב של הדין עבור הגופים הממשלתיים. <button type="button" class="link" data-open="gl-4cd9f100">הנחיה 1.0000</button> מפרטת את התפקיד ואת מקורותיו. בית המשפט רשאי לפרש את הדין אחרת. היקף הסמכות הזאת נמצא גם בדיון ציבורי ובהליכי חקיקה, והמאגר לא נוקט בו עמדה.</p>
+      </article>
+      <article class="reveal" id="b-law">
+        <h3 aria-level="2">הדרך של הצעת חוק ממשלתית</h3>
+        <ol class="cm-timeline three">
+          <li><span class="when num">1</span><b>עבודת מטה</b><span>המשרד שיוזם את החוק מכין נוסח ראשון, יחד עם הלשכה המשפטית שלו.</span></li>
+          <li class="now"><span class="when num">2</span><b>תזכיר לציבור</b><span>התזכיר מתפרסם, ככלל ל־21 ימים לפחות. זה השלב שבו כל אדם יכול להעיר.</span></li>
+          <li><span class="when num">3</span><b>בדיקת ההערות</b><span>המשרד וייעוץ וחקיקה דנים בהערות ומתקנים את הנוסח.</span></li>
+          <li><span class="when num">4</span><b>בדיקה משפטית</b><span>משנה ליועצת המשפטית לממשלה מאשר שאין מניעה משפטית לקדם את ההצעה.</span></li>
+          <li><span class="when num">5</span><b>ועדת שרים</b><span>ועדת השרים לענייני חקיקה מאשרת, והצעת החוק מתפרסמת ברשומות.</span></li>
+          <li><span class="when num">6</span><b>הכנסת</b><span>קריאה ראשונה, דיון בוועדה, קריאה שנייה ושלישית ופרסום החוק.</span></li>
+        </ol>
+        <p>המקור: <button type="button" class="link" data-open="gl-d85f52e9">הנחיה 2.3005, טיפול בהצעות חוק ממשלתיות</button>. הצעות חוק פרטיות של חברי הכנסת עוברות בדרך אחרת.</p>
+        <p><button type="button" class="btn" data-view="memos">מה פתוח עכשיו להערות</button></p>
+      </article>
+    </div>
+
+    <h3 aria-level="2" id="b-do">מה אפשר לעשות</h3>
+    <div class="paths">
+      <details class="path" open><summary><b>קיבלתי החלטה של רשות, ואני רוצה לדעת אם היא פעלה לפי הכללים</b><span>הנחיות וחוות דעת</span></summary>
+        <ol>
+          <li><b>מחפשים את הכלל.</b> כותבים בחיפוש את המצב, למשל <button type="button" class="link" data-ask="מתי רשות חייבת לערוך שימוע" data-askmode="smart">מתי רשות חייבת לערוך שימוע</button>.</li>
+          <li><b>פותחים את הסעיף.</b> בכל הנחיה אפשר להעתיק קישור לסעיף המדויק ולצרף אותו לפנייה.</li>
+          <li><b>פונים לרשות.</b> מתחילים בפנייה בכתב לגוף שקיבל את ההחלטה. ייעוץ וחקיקה מייעץ לממשלה, ולא נותן ייעוץ פרטי.</li>
+        </ol></details>
+      <details class="path"><summary><b>הצעת חוק עומדת לפגוע בי או בארגון שלי</b><span>להעיר בזמן</span></summary>
+        <ol>
+          <li><b>בודקים אם היא פתוחה.</b> בעמוד <button type="button" class="link" data-view="memos">התזכירים</button> מופיע המועד האחרון של כל הצעה.</li>
+          <li><b>קוראים מה כבר נכתב.</b> פותחים את החוק ב<button type="button" class="link" data-view="links">מפת הידע</button> ורואים הנחיות, עמדות ותזכירים קודמים.</li>
+          <li><b>כותבים הערה.</b> מגישים אותה <a href="https://www.tazkirim.gov.il" target="_blank" rel="noopener">באתר החקיקה הממשלתי</a>.</li>
+        </ol></details>
+      <details class="path"><summary><b>אנחנו עמותה ומחפשים תמיכה</b><span>למצוא מבחן ולבדוק אם הוא פתוח</span></summary>
+        <ol>
+          <li><b>מאתרים מבחן.</b> עונים על ארבע שאלות בעמוד <button type="button" class="link" data-view="support">מבחני התמיכה</button>.</li>
+          <li><b>בודקים תקציב ומועד.</b> המבחן נשאר בתוקף גם בשנה שאין לו תקציב, ולכן מחפשים קול קורא של המשרד.</li>
+          <li><b>קוראים את הכללים לכולם.</b> <button type="button" class="link" data-open="gl-a354c531">הנחיה 1.2005</button> מסבירה מי נחשב מוסד ציבור ומתי אי אפשר לתמוך.</li>
+        </ol></details>
+    </div>
+
+    <h3 aria-level="2" id="b-org">מי עומד בראש כל מחלקה</h3>
+    <div class="oc-top"><b>היועצת המשפטית לממשלה</b><ul><li>גלי בהרב־מיארה, מפברואר 2022</li></ul></div>
+    <div class="oc-arms">
+      <div><h4 aria-level="3">ניהול ותפקידים מיוחדים</h4><p>שרון אפק, משנה ליועצת ומנהל מערך ייעוץ וחקיקה</p></div>
+      <div><h4 aria-level="3">משפט ציבורי־מינהלי</h4><p>ד"ר גיל לימון, משנה ליועצת</p></div>
+      <div><h4 aria-level="3">משפט ציבורי־חוקתי</h4><p>אביטל סומפולינסקי, משנה ליועצת</p></div>
+      <div><h4 aria-level="3">משפט אזרחי</h4><p>כרמית יוליס, משנה ליועצת</p></div>
+      <div><h4 aria-level="3">משפט בין־לאומי</h4><p>ד"ר גיל־עד נועם, משנה ליועצת</p></div>
+      <div><h4 aria-level="3">משפט פלילי, משפט כלכלי</h4><p>בעמוד הרשמי לא מופיע כרגע שם של משנה ליועצת לשתי המחלקות האלה.</p></div>
+    </div>
+    <p class="small muted">לפי רשימת בעלי התפקידים <a href="https://www.gov.il/he/departments/legal_counsel_and_legislative_affairs" target="_blank" rel="noopener">בעמוד הרשמי</a>, כפי שנקראה ב־16.12.2026.</p>
+
+    <div class="contact" id="b-tel">
+      <div><h4 aria-level="3">יצירת קשר עם המחלקות</h4>
+        <p>ציבורי־מינהלי <a class="num" href="tel:+97273-3925592" dir="ltr">073-3925592</a> · ציבורי־חוקתי <a class="num" href="tel:+97273-3925549" dir="ltr">073-3925549</a> · אזרחי <a class="num" href="tel:+97273-3925547" dir="ltr">073-3925547</a> · פלילי <a class="num" href="tel:+97273-3925566" dir="ltr">073-3925566</a> · כלכלי <a class="num" href="tel:+97273-3925409" dir="ltr">073-3925409</a> · בין־לאומי <a class="num" href="tel:+97273-3928752" dir="ltr">073-3928752</a> · ניהול ותפקידים מיוחדים <a class="num" href="tel:+97273-3925676" dir="ltr">073-3925676</a></p>
+        <p>ימים א׳ עד ה׳, 10:00–14:00. שד' וולפסון 2, קריית הממשלה ע"ש דוד בן־גוריון, ירושלים.</p></div>
+      <a class="btn primary" href="https://www.gov.il/he/pages/contact-legal-legislative" target="_blank" rel="noopener">לעמוד יצירת הקשר</a>
+    </div>
+    <p class="small muted">הסימן שבראש האתר נוצר עבור המאגר הזה, ואינו סמל רשמי. מקורות: <a href="https://www.gov.il/he/pages/about-advice-and-legislation" target="_blank" rel="noopener">אודות ייעוץ וחקיקה</a>, <a href="https://www.gov.il/he/departments/units/supports" target="_blank" rel="noopener">תמיכות המדינה במוסדות ציבור</a> וההנחיות שבמאגר, כפי שנקראו בדצמבר 2026. אם יש סתירה בין הכתוב כאן לבין הדין, הדין קובע.</p>
+  </div>
+</section>
+
+<!-- ======================= ABOUT ======================= -->
+<section id="view-about" class="view" hidden>
+  <div class="wrap prose">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">על המאגר</span></nav>
+      <p class="kicker">על המאגר</p>
+      <h1>מה יש כאן, ואיך זה נבנה?</h1>
+      <p class="lede">המאגר נבנה כפרויקט ראשוני (פיילוט) של יחידת ה־CDO במשרד המשפטים. הוא מראה איך אפשר להנגיש ידע משפטי ציבורי עם חיפוש, ניתוח ובינה מלאכותית, בלי שרתים ובלי עלות לכל חיפוש.</p>
+    </div>
+    <div class="org reveal">
+      <img src="media/cdo-logo-sm.png" width="354" height="360" loading="lazy" alt="לוגו יחידת ה־CDO, משרד המשפטים: DATA. AI. IMPACT.">
+      <div>
+        <h3 aria-level="2">יחידת ה־CDO · משרד המשפטים</h3>
+        <p>יחידת ה־CDO, ראשי תיבות של <span lang="en" dir="ltr">Chief Data Officer</span>, אחראית במשרד המשפטים על תחום הנתונים והבינה המלאכותית. הנושאים המרכזיים שהיחידה מובילה הם ניהול מבוסס נתונים, מדידה, אנליטיקה מתקדמת ובינה מלאכותית. מטרתה המרכזית של יחידת ה־CDO היא לסייע בהגנה על הזכויות של אזרחי מדינת ישראל תוך שימוש בדאטה וב־AI, ובהתמקדות ביצירת אימפקט.</p>
+      </div>
+    </div>
+    <h3 aria-level="2">מה יש כאן שאין באתרים הרשמיים</h3>
+    <ul>
+      <li>חיפוש אחד בטקסט המלא של שבעה מקורות, שמפורסמים היום ברשימות נפרדות.</li>
+      <li>התאמה של מבחני תמיכה לעמותה, לפי תחום הפעילות, האוכלוסייה, סוג הגוף והאזור.</li>
+      <li>קישור לסעיף מסוים בהנחיה, והנוסח ההיסטורי שקדם לה.</li>
+      <li>השאלה, העמדה ודברי בית המשפט זה לצד זה, כשפסק הדין פורסם יחד עם העמדה.</li>
+      <li>לכל חוק: המסמכים שמזכירים אותו, הסעיפים שעסקו בהם והחיקוקים שמופיעים לידו.</li>
+      <li>תזכורת ליומן על המועד האחרון להערות.</li>
+    </ul>
+    <p><b>זהו מאגר לא רשמי.</b> הנוסח המחייב הוא המסמך המקורי, ולכל מסמך יש קישור אליו. הפרטים שזוהו אוטומטית והכיסוי שלהם מפורטים בדף <a href="#" data-view="quality">איכות הנתונים</a>. המאגר אינו ייעוץ משפטי.</p>
+    <h3 aria-level="2">איך זה עובד</h3>
+    <ul>
+      <li><b>טקסט.</b> הטקסט חולץ מכל קובץ. מסמכים סרוקים עברו זיהוי תווים, ויש על כך הערה בתוך המסמך.</li>
+      <li><b>משמעות.</b> מודל השפה <span lang="en" dir="ltr">multilingual-e5-small</span> קוצץ לעברית, נדחס ונשמר באתר עצמו. הוא רץ בדפדפן שלכם, והשאלות לא נשלחות לשום שרת.</li>
+      <li><b>מילים.</b> במקביל רץ חיפוש מילים שמכיר תחיליות, נטיות ונגזרות, ושתי רשימות התוצאות מתמזגות.</li>
+      <li><b>ציטוט.</b> התשובה היא משפטים שהועתקו מהמסמכים. אין מודל שמנסח טקסט חדש בזמן השאלה.</li>
+      <li><b>קשרים.</b> חיקוקים, סעיפים, פסקי דין והנחיות זוהו בתוך הטקסט, ומהם נבנתה מפת הידע.</li>
+    </ul>
+    <h3 aria-level="2">הבית החדש של משרד המשפטים</h3>
+    <div class="gallery reveal">
+      <img src="media/building-front.webp" width="1500" height="981" loading="lazy" decoding="async" alt="איור בסגנון ציור של מגדל משרד המשפטים החדש ורחבת הכניסה">
+      <img src="media/building-courtyard.webp" width="1500" height="1128" loading="lazy" decoding="async" alt="איור בסגנון ציור של חצר פנימית עם בריכת מים">
+      <img src="media/building-aerial.webp" width="1392" height="1500" loading="lazy" decoding="async" alt="איור בסגנון ציור של החצר והגנים במבט מלמעלה">
+      <img src="media/moj-blue-hour.webp" width="1280" height="720" loading="lazy" decoding="async" alt="ציור של מגדל משרד המשפטים בשעת ערב, והחלונות מוארים">
+      <img src="media/moj-courtyard.webp" width="1280" height="720" loading="lazy" decoding="async" alt="ציור של חצר הקריה, בריכת המים והגשר שמחבר בין הבניינים">
+      <img src="media/moj-entrance.webp" width="1280" height="720" loading="lazy" decoding="async" alt="ציור של הכניסה לקריית משרד המשפטים">
+    </div>
+    <p class="small muted">איורים בסגנון ציור שנוצרו מתמונות והדמיות של קריית משרד המשפטים. ההדמיה החזיתית: אמיר מן–עמי שנער אדריכלים ומתכנני ערים.</p>
+    <div class="org person reveal">
+      <div class="logo-anim" id="an-logo" role="img" aria-label="לוגו Ariel Nevo: Data, Insight, Decision, Impact"></div>
+      <div>
+        <p class="credit">הפרויקט פותח והובל על ידי יחידת ה־CDO, ברוח הגישה <span lang="en" dir="ltr">human-centered intelligence</span>: מנתונים לתובנה, מתובנה להחלטה ומהחלטה להשפעה.</p>
+      </div>
+    </div>
+    <p class="small muted" style="margin-top:20px">המסמכים נאספו מהרשימות הפומביות ב־gov.il ומאתר החקיקה הממשלתי. המאגר אינו מחליף את הפרסומים הרשמיים.</p>
+  </div>
+</section>
+
+<!-- ======================= QUALITY ======================= -->
+<section id="view-quality" class="view" hidden>
+  <div class="wrap prose" style="max-width:1000px">
+    <div class="page-head">
+      <nav class="crumbs" aria-label="המיקום באתר"><button type="button" class="link" data-view="search">המאגר</button><span aria-hidden="true">‹</span><span aria-current="page">איכות הנתונים</span></nav>
+      <p class="kicker">איכות הנתונים</p>
+      <h1>ועד כמה אפשר לסמוך על הנתונים?</h1>
+      <p class="lede">מאיפה הגיע כל פרט, איך הוא זוהה ובכמה מסמכים הוא חסר.</p>
+    </div>
+    <div id="quality"></div>
+  </div>
+</section>
+</main>
+
+<!-- FILTER DRAWER -->
+<div class="drawer" id="drawer" hidden>
+  <div class="scrim" data-close-drawer></div>
+  <div class="panel" role="dialog" aria-modal="true" aria-labelledby="drawer-title" tabindex="-1">
+    <div class="fhead"><h2 id="drawer-title">סינון</h2><button class="x" type="button" data-close-drawer aria-label="סגירה">✕</button></div>
+    <fieldset><legend>שנה</legend>
+      <div class="years"><label>משנת <select id="y-from"></select></label><label>עד <select id="y-to"></select></label></div>
+    </fieldset>
+    <fieldset><legend>סוג מסמך</legend><div id="f-k" class="facet"></div></fieldset>
+    <fieldset><legend>הצגה</legend><div id="f-x" class="facet"></div></fieldset>
+    <fieldset><legend>תחום</legend><div id="f-f" class="facet scroll"></div></fieldset>
+    <fieldset><legend>חיקוק שנזכר במסמך</legend><input id="law-in" class="f-in" type="search" list="f-laws" placeholder="חוק יסודות התקציב" aria-label="הוספת חיקוק לסינון"><datalist id="f-laws"></datalist><div id="f-l" class="facet"></div></fieldset>
+    <fieldset><legend>פרק בקובץ ההנחיות</legend><div id="f-ch" class="facet scroll"></div></fieldset>
+    <fieldset><legend>מחלקה</legend><div id="f-dp" class="facet scroll"></div></fieldset>
+    <fieldset><legend>חתימה על חוות הדעת</legend><div id="f-sg" class="facet scroll"></div></fieldset>
+    <fieldset><legend>ערכאה</legend><div id="f-ct" class="facet scroll"></div></fieldset>
+    <fieldset><legend>נושא, לפי הסיווג הרשמי</legend><div id="f-tg" class="facet scroll"></div></fieldset>
+    <fieldset><legend>משרד שמפרסם מבחן תמיכה</legend><div id="f-of" class="facet scroll"></div></fieldset>
+    <fieldset><legend>תחום הפעילות הנתמכת</legend><div id="f-ac" class="facet scroll"></div></fieldset>
+    <fieldset><legend>אוכלוסייה</legend><div id="f-po" class="facet scroll"></div></fieldset>
+    <fieldset><legend>סוג הגוף הנתמך</legend><div id="f-bo" class="facet scroll"></div></fieldset>
+    <fieldset><legend>אזור</legend><div id="f-ar" class="facet scroll"></div></fieldset>
+    <fieldset><legend>תזכיר או טיוטה</legend><div id="f-mt" class="facet"></div></fieldset>
+    <div class="drawer-foot"><button class="btn primary" type="button" data-close-drawer id="show-results">הצגת התוצאות</button><button class="btn" type="button" id="clear">ניקוי הכול</button></div>
+  </div>
+</div>
+
+<!-- SEARCH GUIDE -->
+<dialog id="guide" class="guide" aria-labelledby="guide-title">
+  <div class="guide-in">
+    <div class="doc-head"><h2 id="guide-title">איך מחפשים במאגר</h2><button class="x" type="button" data-close-guide aria-label="סגירה">✕</button></div>
+    <div class="guide-body">
+      <section class="g-modes">
+        <div class="g-card"><h3>חיפוש חכם</h3>
+          <p>כותבים שאלה כמו שהייתם שואלים יועצת משפטית: <button type="button" class="ex" data-gq="האם שר יכול למנות חבר קרוב לדירקטוריון">האם שר יכול למנות חבר קרוב לדירקטוריון</button>. המסמכים מדורגים לפי משמעות ולפי מילים, ולמעלה מופיעים משפטים מתוכם.</p></div>
+        <div class="g-card"><h3>מילים מדויקות</h3>
+          <p>רק מסמכים שהמילים עצמן מופיעות בהם. מתאים למונח, לשם או למספר הליך. כל סימן תחביר מהטבלה מעביר למצב הזה מעצמו.</p></div>
+      </section>
+      <section><h3>מספר של הנחיה</h3>
+        <p>כותבים <button type="button" class="ex" data-gq="הנחיה 4.1004">הנחיה 4.1004</button>, או רק את המספר. ההנחיה עצמה תופיע ראשונה, ואחריה המסמכים שמפנים אליה.</p></section>
+      <section><h3>חיפוש מורפולוגי</h3>
+        <p>כברירת מחדל, חיפוש של <button type="button" class="ex" data-gq="חנינה" data-gm="exact">חנינה</button> מוצא גם החנינה, בחנינות ולחנינתו. מתחת לתשובה מופיעה השורה "חיפשנו גם את הצורות", ובה כל צורה שנמצאה. אפשר לכבות את זה בכפתור שמתחת לתיבת החיפוש.</p></section>
+      <section><h3>תחביר מתקדם</h3>
+        <table class="g-table">
+          <thead><tr><th scope="col">כותבים</th><th scope="col">מה זה עושה</th><th scope="col">דוגמה (לחיצה מריצה)</th></tr></thead>
+          <tbody>
+            <tr><td><code>מילה מילה</code></td><td>כל המילים חייבות להופיע במסמך</td><td><button type="button" class="ex" data-gq="דירקטור כשירות" data-gm="exact">דירקטור כשירות</button></td></tr>
+            <tr><td><code>"צירוף מדויק"</code></td><td>המילים צמודות ובסדר הזה</td><td><button type="button" class="ex" data-gq='"ניגוד עניינים"'>"ניגוד עניינים"</button></td></tr>
+            <tr><td><code>OR</code> או <code>או</code></td><td>לפחות אחת מהמילים</td><td><button type="button" class="ex" data-gq="רחפן OR מצלמה">רחפן OR מצלמה</button></td></tr>
+            <tr><td><code>-מילה</code></td><td>בלי מסמכים שהמילה מופיעה בהם</td><td><button type="button" class="ex" data-gq="חנינה -נשיא">חנינה -נשיא</button></td></tr>
+            <tr><td><code>מילה*</code></td><td>כל מילה שמתחילה כך</td><td><button type="button" class="ex" data-gq="ביומטר*">ביומטר*</button></td></tr>
+            <tr><td><code>=מילה</code></td><td>הצורה הזאת בלבד</td><td><button type="button" class="ex" data-gq="=שימוע">=שימוע</button></td></tr>
+            <tr><td><code>כותרת:מילה</code></td><td>רק בכותרת</td><td><button type="button" class="ex" data-gq="כותרת:בחירות">כותרת:בחירות</button></td></tr>
+          </tbody>
+        </table></section>
+      <section class="g-tips"><h3>כדאי לדעת</h3>
+        <ul>
+          <li>הציורים מסננים לפי תחום, והמספרים שמתחתם לפי סוג המסמך.</li>
+          <li>"שמירת החיפוש" שומרת אותו בדפדפן הזה בלבד. הכתובת בדפדפן כוללת את החיפוש, את הסינון ואת המסמך הפתוח, ואפשר לשלוח אותה.</li>
+          <li>בתוך מסמך פתוח יש שורת חיפוש משלו, ו־Enter עובר בין ההופעות.</li>
+          <li>החיפוש נעשה כולו בדפדפן. השאלות שלכם לא נשלחות אלינו ולא נשמרות אצלנו.</li>
+        </ul></section>
+    </div>
+  </div>
+</dialog>
+
+<!-- DOCUMENT DIALOG -->
+<dialog id="doc" aria-labelledby="doc-title">
+  <div class="doc-in">
+    <div class="doc-head">
+      <div><div id="doc-meta" class="meta"></div><h2 id="doc-title" tabindex="-1"></h2></div>
+      <button class="x" id="doc-close" type="button" aria-label="סגירה">✕</button>
+    </div>
+    <div id="doc-actions" class="actions"></div>
+    <div class="doc-body">
+      <div class="doc-main" tabindex="0" role="region" aria-label="תוכן המסמך">
+        <div id="doc-summary"></div>
+        <div class="findbar" role="search">
+          <input type="search" id="find-in" placeholder="חיפוש במסמך" aria-label="חיפוש בתוך המסמך">
+          <span id="find-count" class="num" aria-live="polite"></span>
+          <button type="button" id="find-prev" aria-label="ההופעה הקודמת">▲</button>
+          <button type="button" id="find-next" aria-label="ההופעה הבאה">▼</button>
+        </div>
+        <div id="doc-text" class="doc-text"></div>
+      </div>
+      <aside class="doc-side" id="doc-side" tabindex="0" aria-label="פרטים וקישורים"></aside>
+    </div>
+  </div>
+</dialog>
+
+<footer class="foot">
+  <div class="wrap foot-in">
+    <div>
+      <b class="display" style="font-size:1.3rem">ייעוץ וחקיקה, מאגר פתוח</b>
+      <p>מאגר לא רשמי, פיילוט של יחידת ה־CDO במשרד המשפטים, על בסיס הפרסומים ב־gov.il ובאתר החקיקה הממשלתי. הנוסח המחייב הוא המסמך המקורי. המאגר אינו ייעוץ משפטי.</p>
+      <div class="foot-links">
+        <a href="data/documents.csv" download>כל הרשומות ב־CSV</a>
+        <a href="accessibility.html">הצהרת נגישות</a>
+        <a href="https://www.gov.il/he/departments/legal_counsel_and_legislative_affairs" target="_blank" rel="noopener">האתר הרשמי של ייעוץ וחקיקה</a>
+      </div>
+    </div>
+    <a class="foot-logos" href="#" data-view="about" aria-label="על המאגר ועל יחידת ה־CDO">
+      <img src="media/cdo-logo-sm.png" width="73" height="74" loading="lazy" alt="">
+    </a>
+  </div>
+</footer>
+<script type="module" src="js/main.js?v=1"></script>
+</body>
+</html>
