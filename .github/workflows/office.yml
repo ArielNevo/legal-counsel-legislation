@@ -1,0 +1,54 @@
+# Runs the folder for the internal server for real: nginx in Docker, IIS and PowerShell 5.1.
+name: Office folder
+on:
+  push:
+    branches: [main]
+    paths: [deploy/**, scripts/test_nav.mjs, .github/workflows/office.yml]
+  workflow_dispatch:
+permissions: {contents: read}
+jobs:
+  linux:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: {fetch-depth: 0}
+      - name: Build the folder
+        run: |
+          bash deploy/make_office_bundle.sh "$RUNNER_TEMP/office"
+          cd "$RUNNER_TEMP/office" && shasum -a 256 -c --quiet MANIFEST.sha256 && git bundle verify source/repo.bundle
+      - name: nginx in Docker
+        run: |
+          cd "$RUNNER_TEMP/office"; docker build -q -f server/Dockerfile -t legal .; docker run -d --name legal -p 8080:8080 legal; sleep 3; docker exec legal nginx -t
+          has() { curl -sSI "http://localhost:8080/$1" | tr -d '\r' | tee /dev/stderr | grep -qiE "$2"; }
+          has '' '^x-content-type-options: nosniff'; has '' '^cache-control: no-cache'; has nothing.html '^HTTP/1.1 404'
+          has "$(cd app; find . -name '*.mjs' | head -1)" '^content-type: text/javascript'; has "$(cd app; find . -name '*.wasm' | head -1)" '^content-type: application/wasm'; has data/documents.csv '^content-type: text/csv'
+      - name: Every screen, from nginx
+        run: npm i --silent --prefix ~/.cache/ariel-site playwright-core@1 && node scripts/test_nav.mjs http://localhost:8080/
+      - run: cd "$RUNNER_TEMP" && tar -cf office.tar office
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: {name: office, path: '${{ runner.temp }}/office.tar', retention-days: 1, compression-level: 0}
+  windows:
+    needs: linux
+    runs-on: windows-latest
+    defaults: {run: {shell: powershell}}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: {name: office, path: 'C:\in'}
+      - run: tar -xf C:\in\office.tar -C C:\ ; Rename-Item C:\office C:\legal; $PSVersionTable.PSVersion.ToString()
+      - name: The check of the files, and that it notices a change
+        run: |
+          powershell -ExecutionPolicy Bypass -File C:\legal\server\verify.ps1; if ($LASTEXITCODE) { throw 'verify failed' }
+          Add-Content C:\legal\README.md 'x'; powershell -ExecutionPolicy Bypass -File C:\legal\server\verify.ps1; if (-not $LASTEXITCODE) { throw 'a change was not noticed' }; exit 0
+      - run: npm i --silent --prefix "$HOME\.cache\ariel-site" playwright-core@1; if ($LASTEXITCODE) { throw 'npm' }
+      - name: The small PowerShell server
+        run: |
+          $p = Start-Process powershell -PassThru -ArgumentList '-ExecutionPolicy','Bypass','-File','C:\legal\server\start-windows.ps1','-NoBrowser'; Start-Sleep 5
+          node C:\legal\source\scripts\test_nav.mjs http://localhost:8370/; if ($LASTEXITCODE) { throw 'screens' }
+          try { Invoke-WebRequest 'http://localhost:8370/..%5cREADME.md' -UseBasicParsing | Out-Null; throw 'left the folder' } catch { if ("$_" -eq 'left the folder') { throw } }
+          Stop-Process $p.Id
+      - name: IIS
+        run: |
+          Install-WindowsFeature Web-Server | Out-Null; Import-Module WebAdministration
+          icacls C:\legal\app /grant 'IIS_IUSRS:(OI)(CI)RX' /T /Q | Out-Null; icacls C:\legal\app /grant 'IUSR:(OI)(CI)RX' /T /Q | Out-Null
+          New-Website -Name legal -Port 8090 -PhysicalPath C:\legal\app | Out-Null; Start-Website legal; Start-Sleep 3
+          node C:\legal\source\scripts\test_nav.mjs http://localhost:8090/; if ($LASTEXITCODE) { throw 'screens' }

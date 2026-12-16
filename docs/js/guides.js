@@ -1,5 +1,5 @@
 /* The book of guidelines: chapters by number, what was updated lately, and which guidelines the other documents refer to. */
-import {$, $$, esc, nf, many, load, fmtDate, store} from "./util.js?v=2";
+import {$, $$, esc, nf, many, load, fmtDate, store} from "./util.js?v=3";
 const NOTE = {"משפט מינהלי": "ממשלה, שרים, משרדים, בחירות, מינויים, התקשרויות ומידע.", "משפט פלילי": "חקירה, תביעה, מדיניות אכיפה וחנינה.", "משפט אזרחי": "הליכים שהמדינה צד להם, תאגידים, עבודה ומעמד אישי.", "תכנון ובנייה ושלטון מקומי": "ועדות תכנון, אכיפה ורשויות מקומיות.",
   "חברי הכנסת וחקיקה": "חסינות, הצעות חוק ועבודה מול הכנסת.", "זכויות חוקתיות": "ביטוי, הפגנה, פרטיות ושוויון.", "השירות המשפטי הציבורי": "היועצים המשפטיים במשרדים ודרכי עבודתם.", "משפט בין־לאומי": "הסכמים וקשרים עם מדינות אחרות.", "מיסים": "גבייה והליכים פליליים במס."};
 const key = n => { const m = (n || "0.0").match(/^(\d+)(?:\.(\d+))?(.*)$/) || [0, 99, 0, ""]; return +m[1] * 1e5 + +(m[2] || 0) + (m[3] ? .5 : 0); };
@@ -10,7 +10,7 @@ export async function start(c) {
     const g = G[d.i] || {}, up = last(d), bits = [up && `עדכון אחרון ${fmtDate(up)}`, g.cl > 2 && `${nf(g.cl)} סעיפים`, g.by && many(g.by, "מסמך אחד מפנה אליה", "מסמכים מפנים אליה"), g.older?.length && "יש נוסח היסטורי"].filter(Boolean);
     return `<li><button type="button" data-open="${esc(d.id)}"><b class="num">${esc(d.no || "")}</b><span>${esc(d.t)}<small>${bits.join(" · ")}</small></span></button></li>`;
   };
-  const phone = matchMedia("(max-width:700px)"), shut = () => phone.matches && mode !== "cited" && !q.value.trim();
+  const shut = () => mode !== "cited" && !q.value.trim();      // closed lists: the names of the chapters are the overview
   const sec = (h, note, r, i = 0) => r.length ? `<details class="gl"${shut() && i ? "" : " open"}><summary><h2>${esc(h)} <span class="num muted small">${nf(r.length)}</span></h2></summary>${note ? `<p>${esc(note)}</p>` : ""}<ul>${r.map(row).join("")}</ul></details>` : "";
   const draw = () => {
     const w = q.value.trim().split(/\s+/).filter(Boolean), r = L.filter(d => w.every(x => `${d.no || ""} ${d.t} ${(G[d.i]?.is || []).join(" ")}`.includes(x)));

@@ -1,7 +1,7 @@
 /* The map of the country: which places the documents name. Our own drawing, so nothing is loaded from another site.
    The picture is for the eye and the mouse; the lists beside it hold the same regions and places as buttons. */
-import {$, esc, nf, many, KIND} from "./util.js?v=2";
-import {bindTips} from "./charts.js?v=2";
+import {$, esc, nf, many, KIND} from "./util.js?v=3";
+import {bindTips} from "./charts.js?v=3";
 let C, M, A, W, H;
 // where the name of each region stands, and for the narrow ones a line from the sea
 const AREA = [[70, 88, 160, 110], [45, 190, 136, 205], [35, 262, 118, 300], [35, 330, 112, 345], [40, 400, 150, 418], [140, 640], [325, 300, 258, 325]];
@@ -25,14 +25,14 @@ export function draw(box) {
   const top = per.map((L, r) => [r, L.length]).sort((a, b) => b[1] - a[1]), src = z === "" ? [] : Object.keys(KIND).map(x => [x, per[z].filter(i => C.D[i].k === x).length]).filter(x => x[1]).sort((a, b) => b[1] - a[1]);
   const gaza = z === "" ? A.ids.filter(i => C.D[i].gz) : [];
   box.innerHTML = `<section class="fig"><h2>${z === "" ? "אילו מקומות בארץ המסמכים מזכירים" : `${esc(R[z])}: ${many(per[z].length, "מסמך אחד", "מסמכים")}`}</h2><p>המספר הוא של מסמכים שמזכירים יישוב, רשות מקומית או את שם האזור. ${z === "" ? `${nf(some.size)} מתוך ${nf(A.ids.length)} המסמכים שנבחרו מזכירים מקום. ` : ""}לחיצה על אזור מגדילה אותו.</p>
-    <div class="an-bar in"><label class="chk"><input type="checkbox" id="an-lv"${main() ? " checked" : ""}> רק מסמכים שעוסקים במקום עצמו</label><label>חיפוש מקום<input type="search" id="an-pl" list="an-pls" autocomplete="off" placeholder="למשל: אריאל"><datalist id="an-pls">${[...C.V.places].sort((a, b) => a.localeCompare(b, "he")).map(x => `<option value="${esc(x)}">`).join("")}</datalist></label>${z === "" ? "" : `<button type="button" class="btn" data-z="">חזרה לכל הארץ</button>`}</div>
+    <div class="an-bar in"><label class="chk"><input type="checkbox" id="an-lv"${main() ? " checked" : ""}> רק מסמכים שעוסקים במקום עצמו</label><label>חיפוש מקום<input type="search" id="an-pl" list="an-pls" autocomplete="off" placeholder="למשל: באר שבע"><datalist id="an-pls">${[...C.V.places].sort((a, b) => a.localeCompare(b, "he")).map(x => `<option value="${esc(x)}">`).join("")}</datalist></label>${z === "" ? "" : `<button type="button" class="btn" data-z="">חזרה לכל הארץ</button>`}</div>
     <div class="mapgrid"><div class="mapbox">${svg}</div><div>
       ${z === "" ? `<h3>אזורים</h3><ul class="hb">${top.map(([r, n]) => `<li><button type="button" data-z="${r}"><span>${esc(R[r])}</span><span class="t" style="width:${Math.max(1, 100 * n / max)}%"></span><span class="num">${nf(n)}</span></button></li>`).join("")}</ul>`
         : `<button type="button" class="btn primary" data-rd="${z}"${per[z].length ? "" : " disabled"}>כל המסמכים שמזכירים את האזור</button><h3>מאילו מקורות</h3><ul class="an-rows">${src.map(([x, n]) => `<li><span>${KIND[x].label}</span><span class="b"><i style="width:${80 * n / src[0][1]}%;background:var(${KIND[x].c})"></i><em class="num">${nf(n)}</em></span></li>`).join("")}</ul>`}
       <h3>${z === "" ? "המקומות שנזכרים הכי הרבה" : "יישובים ורשויות באזור"}</h3>${P.length ? `<div class="pick">${P.slice(0, z === "" ? 16 : 40).map(([p, n]) => `<button type="button" data-pl="${p}">${esc(C.V.places[p])} <small>${nf(n)}</small></button>`).join("")}</div>` : `<p class="muted small">המסמכים שנבחרו מזכירים את שם האזור, ולא יישוב מסוים.</p>`}
       ${gaza.length ? `<p class="small muted">${many(gaza.length, "מסמך אחד מזכיר", "מסמכים מזכירים")} את חבל עזה או את רצועת עזה, בעיקר בעניין ההתנתקות. <button type="button" class="link" data-rd="gz">למסמכים</button></p>` : ""}
     <p class="src-note"><b>מה המספרים לא אומרים.</b> המאגר לא כולל פניות של אזרחים, ולכן המפה אינה מראה כמה פניות הגיעו מכל אזור. המקומות זוהו אוטומטית לפי ההקשר. כתובות, שמות של בתי משפט ופסקי דין מצוטטים לא נספרו, ומקום שנכתב בצורה לא רגילה עלול להיות חסר.</p>
-    <p class="src-note">הגבולות הם שרטוט להתמצאות, ואין בהם קביעה משפטית. מקורות: המרכז למיפוי ישראל (GovMap), רשימת היישובים של רשות האוכלוסין, ‏Natural Earth וויקינתונים.</p></div></div></section>`;
+    <p class="src-note">האזורים משורטטים באופן סכמטי. מקורות: המרכז למיפוי ישראל (GovMap), רשימת היישובים של רשות האוכלוסין, ‏Natural Earth וויקינתונים.</p></div></div></section>`;
   bindTips($(".mapbox", box)); $(".mapsvg", box).addEventListener("click", e => { const t = e.target.closest("[data-pl],[data-z]"); if (t) click(t.dataset); });
 }
 function place(p) {

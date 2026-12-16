@@ -16,6 +16,7 @@ import findings, topics
 
 ROOT = Path(__file__).resolve().parent.parent
 OUT = ROOT / "docs/data"
+COLLECTED = "2026-12-16"                                            # the day the lists were read; change it when 01_download.py runs again
 KINDS = ["op", "gl", "hi", "ap", "jl", "su", "me"]
 NAME = {"op": "חוות דעת", "gl": "הנחיות היועץ המשפטי לממשלה", "hi": "הנחיות היסטוריות", "ap": "עמדות בבתי המשפט", "jl": "משפט עברי", "su": "מבחני תמיכה", "me": "תזכירי חוק וטיוטות תקנות"}
 CHAP = {"1": "משפט מינהלי", "2": "חברי הכנסת וחקיקה", "3": "זכויות חוקתיות", "4": "משפט פלילי", "6": "משפט אזרחי", "7": "מיסים", "8": "תכנון ובנייה ושלטון מקומי", "9": "השירות המשפטי הציבורי", "10": "משפט בין־לאומי"}
@@ -142,7 +143,7 @@ def main():
     stats = {"n": len(R), "years": [ys[0], ys[-1]], "kinds": {k: len(v) for k, v in by.items()}, "perYear": {k: {str(y): sum(yr(r) == y for r in v) for y in ys if any(yr(r) == y for r in v)} for k, v in by.items()},
              "memoTypes": {str(y): dict(Counter(r["mtype"] for r in by["me"] if yr(r) == y)) for y in ys if y >= 1995}, "window": {str(y): [statistics.median(win[y]), len(win[y])] for y in recent if win[y]}, "short": {str(y): sh[y] for y in recent if sh[y][1]},
              "fields": {f: {k: sum(f in r["fields"] for r in v) for k, v in by.items()} for f in topics.FIELDS}, "offices": Counter(o for r in by["su"] for o in r.get("office") or [] if o).most_common(), "courts": Counter(r["court"] for r in by["ap"] if r.get("court")).most_common(),
-             "tags": Counter(t for r in by["ap"] for t in r.get("tags") or [] if t).most_common(12), "built": date.today().isoformat()}
+             "tags": Counter(t for r in by["ap"] for t in r.get("tags") or [] if t).most_common(12), "built": COLLECTED}
     stats["insights"] = insights(R, by, L, links, vocab, ix, G, yr, sh, win)
     dump(OUT / "stats.json", stats)
     FI = findings.build(R, by, L, vocab, PL, sh, yr, days); dump(OUT / "findings.json", FI)

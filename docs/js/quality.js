@@ -1,5 +1,5 @@
 /* Where every field came from, how much of it is missing, and what was found to be wrong in the source. */
-import {$, esc, nf, load, KIND, fmtDate} from "./util.js?v=2";
+import {$, esc, nf, load, KIND, fmtDate} from "./util.js?v=3";
 export async function start(c) {
   const q = await load("quality.json"), p = (a, b) => b ? Math.round(100 * a / b) : 0, total = q.rows.reduce((a, r) => a + r.n, 0), text = q.rows.reduce((a, r) => a + r.text, 0), ocr = q.rows.reduce((a, r) => a + r.ocr, 0), R = q.rules;
   const items = L => `<ul>${L.map(i => `<li><button type="button" class="link" data-open="${esc(c.D[i].id)}">${esc(c.D[i].t)}</button></li>`).join("")}</ul>`;
@@ -39,5 +39,5 @@ export async function start(c) {
     <h3 aria-level="2">הנתונים להורדה</h3>
     <p><a class="btn" href="data/documents.csv" download>כל הרשומות בקובץ לאקסל</a></p>
     <h3 aria-level="2">עדכונים</h3>
-    <ul><li><b class="num">16.12.2026</b> נוסף הטאב "ניתוחים ומפה", ונוסף סינון לפי אזור ולפי יישוב.</li><li><b class="num">16.12.2026</b> גרסה ראשונה.</li></ul>`;
+    <ul><li><b class="num">17.12.2026</b> האתר סודר מחדש: ארבע לשוניות ולשוניות משנה, עמוד "כל המקורות" ותיבת חיפוש בכל עמוד.</li><li><b class="num">16.12.2026</b> נוספו ניתוחים ומפה, ונוסף סינון לפי אזור ולפי יישוב.</li><li><b class="num">16.12.2026</b> גרסה ראשונה.</li></ul>`;
 }

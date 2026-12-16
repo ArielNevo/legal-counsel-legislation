@@ -1,5 +1,5 @@
 /* Small helpers shared by every view. */
-export const REL = "v=2";                                   // bumped on each release by scripts/bump_release.py
+export const REL = "v=3";                                   // bumped on each release by scripts/bump_release.py
 export const $ = (s, el = document) => el.querySelector(s);
 export const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 export const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;"}[c]));
@@ -39,7 +39,13 @@ export const oneOf = (d, V) => d.k === "me" && d.mt !== undefined ? V.mtypes[d.m
 export const daysTo = s => { const t = new Date().toLocaleDateString("en-CA", {timeZone: "Asia/Jerusalem"}); return Math.round((Date.parse(s) - Date.parse(t)) / 864e5); };
 export const leftText = n => n === 0 ? "היום הוא היום האחרון" : n === 1 ? "נשאר יום אחד" : n === 2 ? "נשארו יומיים" : `נשארו ${nf(n)} ימים`;
 export function toast(msg, ms = 2400) { const t = document.createElement("div"); t.className = "toast"; t.setAttribute("role", "status"); t.textContent = msg; ($("dialog[open]") || document.body).appendChild(t); setTimeout(() => t.remove(), ms); }
-export const copy = (text, msg) => navigator.clipboard.writeText(text).then(() => toast(msg), () => toast("ההעתקה לא הצליחה"));
+/** an internal server without https has no clipboard service in the browser, so there the old way is used */
+export async function copy(text, msg) {
+  try { await navigator.clipboard.writeText(text); toast(msg); return; } catch { /* the old way */ }
+  const back = document.activeElement, t = document.createElement("textarea"); t.value = text; t.style.cssText = "position:fixed;top:0;opacity:0"; ($("dialog[open]") || document.body).appendChild(t); t.select();
+  let ok = false; try { ok = document.execCommand("copy"); } catch { /* reported below */ }
+  t.remove(); back?.focus?.({preventScroll: true}); toast(ok ? msg : "ההעתקה לא הצליחה");
+}
 export function highlight(text, re) {
   const src = String(text ?? ""); if (!re) return esc(src);
   let out = "", last = 0;

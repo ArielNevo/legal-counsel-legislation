@@ -1,9 +1,16 @@
 /* The research tab: one row of filters over five tools (cross-table, comparison, map, findings, research table). Everything is counted in the browser. */
-import {$, $$, esc, nf, many, fmtDate, load, KIND, oneOf, csvText, download, copy} from "./util.js?v=2";
-import {columns, responsive} from "./charts.js?v=2";
-import * as map from "./map.js?v=2";
-let C, D, V, st = {}, box, ids = [], docs = null;
-const TOOLS = {build: "ניתוח לפי בחירה", compare: "השוואה בין שתי קבוצות", map: "מפת הארץ", findings: "תובנות מהנתונים", table: "טבלת מחקר"};
+import {$, $$, esc, nf, many, fmtDate, load, KIND, oneOf, csvText, download, copy} from "./util.js?v=3";
+import {columns, responsive} from "./charts.js?v=3";
+import * as map from "./map.js?v=3";
+let C, D, V, st = {}, box, ids = [], docs = null, FACTS = [];
+/** the title and the opening line of each tool; the tools themselves are sub-tabs of the page */
+const TOOLS = {
+  findings: ["מה המספרים מראים?", "תובנות שחושבו מהמסמכים. מתחת לכל אחת אפשר לפתוח את ההסבר איך היא חושבה ומה היא לא מוכיחה."],
+  build: ["ניתוח לפי בחירה", "בוחרים שני היבטים, למשל תחום ומשרד, ומקבלים טבלה. לחיצה על מספר פותחת את המסמכים שמאחוריו."],
+  compare: ["השוואה בין שתי קבוצות", "שני תחומים, שני אזורים או שני עשורים זה מול זה."],
+  map: ["מפת הארץ", "אילו יישובים, רשויות ואזורים נזכרים במסמכים."],
+  table: ["טבלת מחקר", "בוחרים אילו מסמכים ואילו עמודות, ומורידים קובץ שנפתח ב־Excel."],
+};
 const DEF = {tool: "build", k: "", f: "", rg: "", y0: "", y1: "", r: "f", c: "k", m: "n", all: "", dim: "f", a: "", b: "", z: "", pl: "", lv: "", cols: "d,k,t,f", sort: "new", th: ""};
 const asc = (a, b) => (a < b ? -1 : a > b ? 1 : 0), yr = d => C.year(d);
 /** the aspects a document can be counted by. g: the matching filter of the search page */
@@ -32,18 +39,21 @@ function asFilter(parts) {
 
 export async function start(c) {
   C = c; D = c.D; V = c.V; box = $("#analysis");
-  const [M, F] = await Promise.all([load("map.json"), load("findings.json")]); st.F = F; map.init(c, M, {set, showDocs, get st() { return st; }, get ids() { return ids; }});
+  const [M, F, T] = await Promise.all([load("map.json"), load("findings.json"), load("stats.json")]); st.F = F; FACTS = T.insights; map.init(c, M, {set, showDocs, get st() { return st; }, get ids() { return ids; }});
   box.addEventListener("click", click); box.addEventListener("change", change); show(c.param);
 }
 /** the address decides what is shown */
 export function show(p) { const F = st.F, q = new URLSearchParams(p || ""); st = {F}; for (const k in DEF) st[k] = q.get(k) ?? DEF[k]; if (!TOOLS[st.tool]) st.tool = "build"; for (const k of ["r", "dim"]) if (!DIM[st[k]]) st[k] = DEF[k]; if (st.c !== "none" && !DIM[st.c]) st.c = DEF.c; docs = null; draw(); }
 
+/** another tool on the same documents: the filters stay */
+export const tool = t => set({...DEF, ...Object.fromEntries(["k", "f", "rg", "y0", "y1"].map(k => [k, st[k]])), tool: t});
+
 function draw() {
+  $("#an-h1").textContent = TOOLS[st.tool][0]; $("#an-lede").textContent = TOOLS[st.tool][1];
   const focus = document.activeElement?.id; ids = [];
   D.forEach((d, i) => { const y = yr(d); if ((!st.k || d.k === st.k) && (!st.f || C.valsOf.f(d).includes(st.f)) && (!st.rg || C.valsOf.rg(d).includes(st.rg)) && (!st.y0 || y >= +st.y0) && (!st.y1 || (y && y <= +st.y1))) ids.push(i); });
   const ys = [...new Set(D.map(yr))].filter(Boolean).sort((a, b) => b - a).map(y => [y, y]), on = st.k || st.f || st.rg || st.y0 || st.y1;
-  box.innerHTML = `<div class="pick an-tools" role="group" aria-label="כלי הניתוח">${Object.entries(TOOLS).map(([t, n]) => `<button type="button" id="an-t-${t}" data-tool="${t}" class="${t === st.tool ? "on" : ""}" aria-pressed="${t === st.tool}">${n}</button>`).join("")}</div>
-  ${st.tool === "findings" ? "" : `<div class="an-bar" role="group" aria-label="על אילו מסמכים"><label>מקור<select id="an-k" data-st="k">${opts(Object.entries(KIND).map(([k, x]) => [k, x.label]), st.k, "הכול")}</select></label><label>תחום<select id="an-f" data-st="f">${opts(V.fields.map(x => [x, x]), st.f, "הכול")}</select></label>${st.tool === "map" ? "" : `<label>אזור בארץ<select id="an-rg" data-st="rg">${opts(V.regions.map(x => [x, x]), st.rg, "הכול")}</select></label>`}
+  box.innerHTML = `${st.tool === "findings" ? "" : `<div class="an-bar" role="group" aria-label="על אילו מסמכים"><label>מקור<select id="an-k" data-st="k">${opts(Object.entries(KIND).map(([k, x]) => [k, x.label]), st.k, "הכול")}</select></label><label>תחום<select id="an-f" data-st="f">${opts(V.fields.map(x => [x, x]), st.f, "הכול")}</select></label>${st.tool === "map" ? "" : `<label>אזור בארץ<select id="an-rg" data-st="rg">${opts(V.regions.map(x => [x, x]), st.rg, "הכול")}</select></label>`}
     <label>משנת<select id="an-y0" data-st="y0">${opts(ys, st.y0, "ההתחלה")}</select></label><label>עד<select id="an-y1" data-st="y1">${opts(ys, st.y1, "היום")}</select></label>${on ? `<button type="button" class="link" data-act="reset">ניקוי</button>` : ""}<b class="num" role="status">${many(ids.length, "מסמך אחד", "מסמכים")}</b></div>`}
   <div id="an-main"></div><div id="an-docs"></div>`;
   if (!ids.length && st.tool !== "findings") $("#an-main").innerHTML = `<p class="notice">אין מסמכים שמתאימים לכל הבחירות. אפשר להרחיב את השנים, או לבטל אחת מהן.</p>`;
@@ -97,9 +107,10 @@ function compare() {
 /* ---------- 4. findings ---------- */
 function findings() {
   const F = st.F, th = [...new Set(F.map(x => x.th))], L = F.filter(x => !st.th || x.th === st.th);
-  $("#an-main").innerHTML = `<p class="an-lead">${nf(F.length)} תובנות שחושבו מהמסמכים. לכל אחת רשום איך היא חושבה, מה היא לא מוכיחה, ואיפה אפשר לבדוק אותה.</p><div class="pick" role="group" aria-label="נושא">${[["", "הכול"], ...th.map(x => [x, x])].map(([v, t]) => `<button type="button" data-th="${esc(v)}" id="an-th-${th.indexOf(v) + 1}" class="${v === st.th ? "on" : ""}" aria-pressed="${v === st.th}">${t}</button>`).join("")}</div>
+  $("#an-main").innerHTML = `<div class="pick" role="group" aria-label="נושא">${[["", "הכול"], ...th.map(x => [x, x])].map(([v, t]) => `<button type="button" data-th="${esc(v)}" id="an-th-${th.indexOf(v) + 1}" class="${v === st.th ? "on" : ""}" aria-pressed="${v === st.th}">${t}</button>`).join("")}</div>
     <div class="an-find">${L.map((x, i) => { const mx = Math.max(...x.rows.map(r => r[1])), go = x.go.p ? `data-p="${esc(x.go.p)}"` : `data-view="${esc(x.go.view)}"`; return `<article class="fig"><p class="kicker">${esc(x.th)}</p><h2>${esc(x.t)}</h2><p>${esc(x.x)}</p>${x.kind === "cols" ? `<div class="chart" id="an-c${i}"></div>` : `<ul class="an-rows">${x.rows.map(([n, v]) => `<li><span>${esc(n)}</span><span class="b"><i style="width:${Math.max(1, (x.u.length > 1 ? 58 : 80) * v / mx)}%;background:var(${x.c})"></i><em class="num">${nf(v)}${esc(x.u)}</em></span></li>`).join("")}</ul>`}
-      <dl class="an-how"><dt>איך חושב</dt><dd>${esc(x.how)}</dd><dt>מה זה לא מוכיח</dt><dd>${esc(x.limit)}</dd></dl><button type="button" class="btn" ${go}>לבדיקה בנתונים</button></article>`; }).join("")}</div>`;
+      <details class="how"><summary>איך חושב, ומה זה לא מוכיח</summary><dl class="an-how"><dt>איך חושב</dt><dd>${esc(x.how)}</dd><dt>מה זה לא מוכיח</dt><dd>${esc(x.limit)}</dd></dl></details><button type="button" class="btn" ${go}>לבדיקה בנתונים</button></article>`; }).join("")}</div>
+    ${st.th ? "" : `<section class="sec" aria-labelledby="an-f"><h2 id="an-f">עוד עובדות קצרות</h2><ul class="an-facts">${FACTS.map(x => `<li><b class="num">${esc(x.big)}</b><span>${esc(x.text)} ${x.f ? `<button type="button" class="link" data-only="${esc(JSON.stringify(x.f))}">לרשימה</button>` : x.law !== undefined ? `<button type="button" class="link" data-law="${esc(V.laws[x.law])}">למסמכים על החוק</button>` : x.doc ? `<button type="button" class="link" data-open="${esc(x.doc)}">למסמך</button>` : x.view ? `<button type="button" class="link" data-view="${x.view}">עוד על זה</button>` : ""}</span></li>`).join("")}</ul></section>`}`;
   L.forEach((x, i) => { if (x.kind === "cols") responsive($("#an-c" + i), w => columns(w, x.rows.map(([n, v]) => ({label: w / x.rows.length < 96 ? n.replace("שנות ה־", "") : n, v, tip: `<b>${esc(n)}</b><br>${nf(v)}${x.u}`})), {h: 190, color: x.c, fmt: v => nf(v) + x.u, every: Math.max(1, Math.ceil(x.rows.length / (w / 44))), title: `${x.t}. ${x.rows.map(r => r[0] + ": " + r[1] + x.u).join(", ")}`})); });
 }
 
@@ -127,8 +138,7 @@ function drawDocs() {
 
 function click(e) {
   const b = e.target.closest("button"); if (!b) return; const x = b.dataset;
-  if (x.tool) set({...DEF, ...Object.fromEntries(["k", "f", "rg", "y0", "y1"].map(k => [k, st[k]])), tool: x.tool});
-  else if (x.p !== undefined) { const q = new URLSearchParams(x.p), o = {...DEF}; for (const [k, v] of q) o[k] = v; docs = null; Object.assign(st, o); C.setParam(keep()); draw(); $("#an-t-" + st.tool).focus({preventScroll: true}); box.scrollIntoView({block: "start", behavior: "instant"}); }
+  if (x.p !== undefined) { const q = new URLSearchParams(x.p), o = {...DEF}; for (const [k, v] of q) o[k] = v; docs = null; Object.assign(st, o); C.setParam(keep()); draw(); $("#an-h1").focus({preventScroll: true}); scrollTo({top: 0, behavior: "instant"}); }
   else if (x.th !== undefined) set({th: x.th}); else if (x.cell !== undefined) { const c = cells[+x.cell]; showDocs(c.t, c.L, c.f); }
   else if (x.act === "reset") set({k: "", f: "", rg: "", y0: "", y1: ""}); else if (x.act === "all") set({all: st.all ? "" : "1"}); else if (x.act === "link") copy(location.href, "הקישור הועתק");
   else if (x.act === "csv") download("ניתוח.csv", csvText(build.csv())); else if (x.act === "rows") download("טבלת-מחקר.csv", csvText(table.csv())); else if (x.act === "docs") download("רשימת-מסמכים.csv", csvText(docs.csv()));

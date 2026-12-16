@@ -54,8 +54,8 @@ def build(R, by, L, vocab, places, short, yr, days):
     reg = Counter(); src = {}; pl = {l["id"]: l for l in L}
     for l in L:
         for g in l.get("rg", []): reg[g] += 1; src.setdefault(g, Counter())[l["k"]] += 1
-    NAME = {"su": "מבחני תמיכה", "me": "תזכירים וטיוטות", "ap": "עמדות בבתי המשפט", "op": "חוות דעת", "gl": "הנחיות", "hi": "הנחיות היסטוריות"}; t = reg.most_common(1)[0][0]; js = vocab["regions"].index("יהודה ושומרון"); ms = [(NAME[k], v) for k, v in src[js].most_common(2)]
-    add(ALL, f"אזור ה{vocab['regions'][t]} נזכר ביותר מסמכים מכל אזור אחר", f"{nf(reg[t])} מסמכים מזכירים מקום בו. את יהודה ושומרון מזכירים {nf(reg[js])} מסמכים, בעיקר {ms[0][0]} ({ms[0][1]}) ו{ms[1][0]} ({ms[1][1]}).", [[vocab["regions"][g], v] for g, v in reg.most_common()],
+    NAME = {"su": "מבחני תמיכה", "me": "תזכירים וטיוטות", "ap": "עמדות בבתי המשפט", "op": "חוות דעת", "gl": "הנחיות", "hi": "הנחיות היסטוריות"}; t = reg.most_common(1)[0][0]; g2, n2 = reg.most_common(2)[1]
+    add(ALL, f"אזור ה{vocab['regions'][t]} נזכר ביותר מסמכים מכל אזור אחר", f"{nf(reg[t])} מסמכים מזכירים מקום בו. הבא ברשימה הוא {vocab['regions'][g2]}, עם {nf(n2)} מסמכים.", [[vocab["regions"][g], v] for g, v in reg.most_common()],
         "שמות של יישובים, רשויות ואזורים שזוהו בטקסט לפי ההקשר. כתובות, שמות של בתי משפט ופסקי דין מצוטטים לא נספרו.", "זה מספר המסמכים שמזכירים מקום, ולא מספר הפניות שהגיעו ממנו. המאגר לא כולל פניות של אזרחים.", {"p": "tool=map"}, "", "--c1")
     # 10 · length
     W = {k: round(statistics.median(len(r["text"].split()) for r in by[k] if r.get("text"))) for k in ("gl", "me", "su", "op", "ap")}; o = sorted(W, key=W.get)

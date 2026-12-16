@@ -23,7 +23,7 @@ MEDIA_RE = re.compile(r'(media/[^"\'?\s]+)\?v=(\d+)')
 
 
 def files():
-    return [DOCS / "index.html", *sorted((DOCS / "js").glob("*.js"))]
+    return [DOCS / "index.html", DOCS / "accessibility.html", *sorted((DOCS / "js").glob("*.js"))]
 
 
 def current():

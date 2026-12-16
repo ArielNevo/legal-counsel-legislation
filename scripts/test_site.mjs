@@ -6,10 +6,10 @@ const url = process.argv[2] || "http://localhost:8796/", b = await chromium.laun
 const wait = (p, ms) => p.waitForTimeout(ms), say = (ok, t) => { if (!ok) bad++; console.log(ok ? "ok  " : "FAIL", t); };
 for (const [w, h, dark] of [[1280, 860, 0], [375, 800, 0], [375, 800, 1], [1280, 860, 1]]) {
   const c = await b.newContext({viewport: {width: w, height: h}, colorScheme: dark ? "dark" : "light", reducedMotion: "reduce", locale: "he-IL", bypassCSP: true});
-  for (const v of ["", "#view=guides", "#view=support", "#view=memos", "#view=court", "#view=links", "#view=trends", "#view=analysis", "#view=analysis&p=tool%3Dcompare", "#view=analysis&p=tool%3Dmap", "#view=analysis&p=tool%3Dmap%26z%3D6", "#view=analysis&p=tool%3Dfindings", "#view=analysis&p=tool%3Dtable", "#view=body", "#view=about", "#view=quality", "#q=חנינה&mode=exact", "DOC", "DRAWER", "GUIDE", "accessibility.html"]) {
+  for (const v of ["", "#view=sources", "#view=guides", "#view=support", "#view=memos", "#view=court", "#view=links", "#view=trends", "#view=analysis", "#view=analysis&p=tool%3Dcompare", "#view=analysis&p=tool%3Dmap", "#view=analysis&p=tool%3Dmap%26z%3D6", "#view=analysis&p=tool%3Dfindings", "#view=analysis&p=tool%3Dtable", "#view=body", "#view=about", "#view=quality", "#q=חנינה&mode=exact", "DOC", "DRAWER", "GUIDE", "accessibility.html"]) {
     const p = await c.newPage(), errs = []; p.on("pageerror", e => errs.push(e.message));
     await p.goto(url + (v === "DOC" ? "#doc=gl-a354c531" : /^[A-Z]+$/.test(v) ? "" : v)); await wait(p, 1800);
-    if (v === "DRAWER") await p.click("#open-filters"); if (v === "GUIDE") await p.click("#syntax-btn"); await wait(p, 300);
+    if (v === "DRAWER") await p.click("#adv"); if (v === "GUIDE") await p.click("#syntax-btn"); await wait(p, 300);
     if (w < 400) { const o = await p.evaluate(() => document.documentElement.scrollWidth - innerWidth); if (o > 0) errs.push("sideways " + o); }
     const r = await new Axe({page: p}).withTags(["wcag2a", "wcag2aa", "wcag21a", "wcag21aa"]).analyze();
     say(!r.violations.length && !errs.length, `${w}${dark ? " dark" : ""} ${v || "home"} ${errs.join(" | ")} ${r.violations.map(x => `${x.id}(${x.nodes.length}): ${x.nodes.slice(0, 2).map(n => n.target.join(" ") + " " + (n.any[0]?.message || "").slice(0, 130)).join(" ; ")}`).join(" || ")}`);

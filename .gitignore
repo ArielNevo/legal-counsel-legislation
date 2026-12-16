@@ -34,3 +34,6 @@ data/corpus.jsonl
 # painting originals; the site uses docs/media/art
 art/out/
 art/ref*.jpg
+
+# the folder for the internal server: built from git by deploy/make_office_bundle.sh
+office-deployment/

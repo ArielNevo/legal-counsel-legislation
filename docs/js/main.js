@@ -1,7 +1,7 @@
 /* Search, results, the open document, filters and the address bar. The other tabs load their own module on first use. */
-import {KIN, Engine, hlRegex, tokenize, reEsc} from "./engine.js?v=2";
-import {Semantic, sentences} from "./semantic.js?v=2";
-import {REL, $, $$, esc, nf, many, reduce, fmtDate, load, getDoc, getText, KIND, oneOf, daysTo, leftText, toast, copy, highlight, download, csvText, store} from "./util.js?v=2";
+import {KIN, Engine, hlRegex, tokenize, reEsc} from "./engine.js?v=3";
+import {Semantic, sentences} from "./semantic.js?v=3";
+import {REL, $, $$, esc, nf, many, reduce, fmtDate, load, getDoc, getText, KIND, oneOf, daysTo, leftText, toast, copy, highlight, download, csvText, store} from "./util.js?v=3";
 
 const EXAMPLES = ["האם מותר למנות עובדים בכירים בתקופת בחירות", "שר שיש לו ניגוד עניינים עם תפקידו", "מתי הרשות חייבת לשמוע אדם לפני שהיא מחליטה", "פרסום שמות של חשודים", "שימוש במצלמות מעקב ובזיהוי פנים", "תמיכה בעמותות שמפעילות נוער בפריפריה", "הפגנה ליד בית של איש ציבור"];
 const GROUPS = ["k", "f", "l", "ch", "dp", "sg", "ct", "tg", "of", "ac", "po", "bo", "ar", "mt", "rg", "pl", "x"], PAGE = 12, TITLE = "ייעוץ וחקיקה, מאגר פתוח";
@@ -203,7 +203,7 @@ function render() {
   $("#count").textContent = ids.length ? many(ids.length, "מסמך אחד", "מסמכים") + (R.why === "smart" && S.sort === "rel" ? ", מהקרוב לשאלה" : "") : "";
   const help = filtered() ? ` <button type="button" class="link" data-clear>ניקוי הסינון</button>` : S.q && S.mode === "exact" ? ` <button type="button" class="link" data-ask="${esc(S.q.replace(/["=*]/g, ""))}" data-askmode="smart">חיפוש חכם של אותה שאלה</button>` : "";
   L.innerHTML = ids.slice(0, n).map(card).join("") || `<li class="empty">לא נמצאו מסמכים${filtered() ? " עם הסינון הזה" : ""}.${help}</li>`;
-  $("#more").hidden = ids.length <= n;
+  $("#more").hidden = ids.length <= n; $("#more").textContent = home ? "עוד מסמכים" : "עוד תוצאות";
   for (const p of $$("[data-snip]", L)) snips.observe(p);
   active(); sync(); saveState();
 }
@@ -260,13 +260,15 @@ function drawer() {
     box.innerHTML = rows.map(([v, k]) => `<label class="${k ? "" : "zero"}"><input type="checkbox" data-fg="${g}" value="${esc(v)}"${S.f[g].has(v) ? " checked" : ""}> ${esc(g === "sg" || g === "rg" ? v : label(g, v))} <span class="n">${nf(k)}</span></label>`).join("") || `<span class="muted small">אין בתוצאות האלה</span>`;
     if (g !== "k") box.closest("fieldset").hidden = !rows.length;
   }
+  for (const g of $$(".fg")) { g.hidden = $$("fieldset", g).every(f => f.hidden); if (S.f.k.has(g.dataset.fgroup) || $("input:checked", g)) g.open = true; }      // a group with nothing in these results is not shown
   $("#f-l").innerHTML = [...S.f.l].map(v => `<label><input type="checkbox" data-fg="l" value="${esc(v)}" checked> ${esc(v)}</label>`).join("");
   $("#y-from").value = S.y0 || ""; $("#y-to").value = S.y1 || "";
   const n = shown().length; $("#show-results").textContent = n === 1 ? "הצגת מסמך אחד" : `הצגת ${nf(n)} מסמכים`;
 }
-const freeze = on => { for (const s of ["#main", ".top", ".foot"]) $(s).inert = on; };
-function openDrawer() { drawer(); $("#drawer").hidden = false; freeze(true); $("#drawer .panel").focus(); }
-function closeDrawer() { if ($("#drawer").hidden) return; $("#drawer").hidden = true; freeze(false); $("#open-filters").focus(); }
+const freeze = on => { for (const s of ["#main", ".top", "#subbar", ".foot"]) $(s).inert = on; };
+function openDrawer() {
+  for (const g of $$(".fg")) g.open = false; drawer(); $("#drawer").hidden = false; freeze(true); $("#drawer .panel").focus(); }
+function closeDrawer() { if ($("#drawer").hidden) return; $("#drawer").hidden = true; freeze(false); $(S.q || filtered() ? "#open-filters" : "#adv").focus(); }
 async function refilter() {
   S.n = PAGE; await needLaws(); R.why === "smart" && filtered() && shown().length < 10 ? search() : render(); if ($("#drawer").hidden) return;
   const a = document.activeElement, g = a?.dataset?.fg, v = a?.value; drawer();      // the lists are drawn again, and the keyboard stays where it was
@@ -359,32 +361,47 @@ function side(d, i, m, sim) {
 function closeDoc() { const d = $("#doc"); if (d.open) d.close(); }
 
 /* ---------- views and address ---------- */
-const VIEWS = ["search", "guides", "support", "memos", "court", "links", "trends", "analysis", "body", "about", "quality"], started = {}, api = {};
+const VIEWS = ["search", "sources", "guides", "support", "memos", "court", "links", "trends", "analysis", "body", "about", "quality"], started = {}, api = {};
+/** the tab each view belongs to; the sub-tabs themselves are in index.html */
+const SEC = {search: "search", sources: "browse", guides: "browse", court: "browse", memos: "browse", support: "browse", links: "browse", analysis: "research", trends: "research", about: "about", body: "about", quality: "about"};
+const toolOf = p => new URLSearchParams(p || "").get("tool") || "build";
+let tabName = "";
+function tabs() {
+  const sec = SEC[S.view], tool = S.view === "analysis" ? toolOf(S.p) : null, mark = (a, on, v) => { a.classList.toggle("on", on); on ? a.setAttribute("aria-current", v) : a.removeAttribute("aria-current"); };
+  document.body.dataset.page = S.view; $("#subbar").hidden = sec === "search"; tabName = "";
+  for (const a of $$("#nav a")) mark(a, a.dataset.tab === sec, sec === "search" ? "page" : "true");
+  for (const n of $$("#subbar nav")) {
+    n.hidden = n.dataset.sub !== sec; if (n.hidden) continue;
+    for (const a of $$("a", n)) {
+      const on = a.dataset.view === S.view && (tool === null || a.dataset.tool === tool); mark(a, on, "page"); if (!on) continue;
+      tabName = a.textContent; const r = a.getBoundingClientRect(), b = n.getBoundingClientRect();      // on a phone the row scrolls: bring the open one into sight
+      if (r.left < b.left + 24 || r.right > b.right - 24) n.scrollLeft += r.left + r.width / 2 - b.left - b.width / 2;
+    }
+  }
+}
 let quiet = false;
-const ctx = {get D() { return D; }, get V() { return V; }, byId, valsOf, open, openDoc, li, chip, metaLine, badges, addFilter, setView, ask, year, goTo, toast, isCurrent: v => S.view === v, setParam: v => { S.p = v; sync(); }, get param() { return S.p; }};
+const ctx = {get D() { return D; }, get V() { return V; }, byId, valsOf, open, openDoc, li, chip, metaLine, badges, addFilter, setView, ask, year, goTo, toast, isCurrent: v => S.view === v, setParam: v => { S.p = v; tabs(); sync(); }, get param() { return S.p; }};
 const BOOT = {
-  guides: () => import("./guides.js?v=2").then(m => m.start(ctx)),
-  support: () => import("./support.js?v=2").then(m => m.start(ctx)),
-  memos: () => import("./memos.js?v=2").then(m => m.start(ctx)),
-  court: () => import("./court.js?v=2").then(m => m.start(ctx)),
-  links: () => import("./links.js?v=2").then(m => { api.links = m; return m.start(ctx); }),
-  trends: () => import("./trends.js?v=2").then(m => m.start(ctx)),
-  analysis: () => import("./analysis.js?v=2").then(m => { api.analysis = m; return m.start(ctx); }),
-  quality: () => import("./quality.js?v=2").then(m => m.start(ctx)),
-  about: async () => { const r = await fetch(`media/ariel-nevo-logo.svg?${REL}`); if (r.ok) $("#an-logo").innerHTML = await r.text(); },
+  guides: () => import("./guides.js?v=3").then(m => m.start(ctx)),
+  support: () => import("./support.js?v=3").then(m => m.start(ctx)),
+  memos: () => import("./memos.js?v=3").then(m => m.start(ctx)),
+  court: () => import("./court.js?v=3").then(m => m.start(ctx)),
+  links: () => import("./links.js?v=3").then(m => { api.links = m; return m.start(ctx); }),
+  trends: () => import("./trends.js?v=3").then(m => m.start(ctx)),
+  analysis: () => import("./analysis.js?v=3").then(m => { api.analysis = m; return m.start(ctx); }),
+  quality: () => import("./quality.js?v=3").then(m => m.start(ctx)),
 };
 function setView(v, {push = true, param = null} = {}) {
   if (!VIEWS.includes(v)) v = "search"; if (v !== S.view || param !== null) S.p = param; S.view = v;
   for (const x of VIEWS) $("#view-" + x).hidden = x !== v;
-  for (const b of $$(".nav [data-view]")) { const on = b.dataset.view === v; b.classList.toggle("on", on); on ? b.setAttribute("aria-current", "page") : b.removeAttribute("aria-current"); }
+  tabs();
   if (push) { sync(true); scrollTo({top: 0, behavior: "instant"}); }
-  menu(false); reveal();
+  reveal();
   if (BOOT[v] && !started[v]) started[v] = BOOT[v]().then(() => reveal(), e => { console.error(e); started[v] = null; toast("הלשונית לא נטענה. נסו שוב בעוד רגע."); });
   else if (v === "links" && S.p) started.links.then(() => api.links?.pick(S.p));
   else if (v === "analysis") started.analysis.then(() => api.analysis?.show(S.p));
   return started[v] || Promise.resolve();
 }
-function menu(on) { $("#nav").classList.toggle("open", on); $("#menu").setAttribute("aria-expanded", on); }
 function hash() {
   const p = new URLSearchParams(); if (S.q) p.set("q", S.q); if (S.mode !== "smart") p.set("mode", S.mode); if (!S.morph) p.set("morph", "0");
   for (const g of GROUPS) if (S.f[g].size) p.set(g, [...S.f[g]].join("|"));
@@ -392,8 +409,7 @@ function hash() {
   return p.toString();
 }
 function sync(push = false) {
-  const tab = $(`.nav [data-view="${S.view}"]`);
-  document.title = S.doc && byId.has(S.doc) ? `${D[byId.get(S.doc)].t} · ${TITLE}` : S.view === "search" || !tab ? TITLE : `${tab.textContent} · ${TITLE}`;
+  document.title = S.doc && byId.has(S.doc) ? `${D[byId.get(S.doc)].t} · ${TITLE}` : S.view === "search" || !tabName ? TITLE : `${tabName} · ${TITLE}`;
   if (quiet) return; const h = hash(), here = location.pathname + location.search, u = here + (h ? "#" + h : "");
   if (u !== here + location.hash) push ? history.pushState(null, "", u) : history.replaceState(null, "", u);
 }
@@ -442,24 +458,14 @@ function reveal() { for (const e of $$(".reveal:not(.in)")) if (e.offsetParent) 
 function tiles() {
   const n = {}; for (const d of D) n[d.k] = (n[d.k] || 0) + 1;
   $("#sources").innerHTML = Object.entries(KIND).map(([k, v]) => `<button type="button" class="srcard s-${k}" data-srcf="${k}" aria-pressed="false"><b class="num">${nf(n[k] || 0)}</b><span>${v.label}</span><small>${v.sub}</small></button>`).join("");
-  $("#suggest").innerHTML = EXAMPLES.slice(0, innerWidth < 700 ? 3 : 5).map(q => `<button type="button" data-ask="${esc(q)}" data-askmode="smart">${esc(q)}</button>`).join("");
+  $("#suggest").innerHTML = `<span>לדוגמה:</span>` + EXAMPLES.slice(0, 3).map(q => `<button type="button" data-ask="${esc(q)}" data-askmode="smart">${esc(q)}</button>`).join("");
   for (const b of $$("#uses .use")) { const f = Object.entries(USES[b.dataset.use]), c = D.filter(d => f.every(([g, vs]) => valsOf[g](d).some(v => vs.includes(v)))).length; $("small", b).textContent = `${nf(c)} מסמכים`; }
+  $("#total").textContent = nf(D.length);
+  for (const b of $$("[data-src-n]")) b.textContent = nf(n[b.dataset.srcN] || 0);
+  for (const s of $$("[data-src-y]")) { const ys = D.filter(d => d.k === s.dataset.srcY).map(year).filter(Boolean); s.textContent = `${Math.min(...ys)}–${Math.max(...ys)}`; }
   const o = D.filter(open).sort((a, b) => a.un.localeCompare(b.un));
   $("#open-n").textContent = o.length ? nf(o.length) : "0"; $("#open-h").textContent = o.length === 1 ? "הצעה אחת פתוחה עכשיו להערות הציבור" : o.length ? "הצעות פתוחות עכשיו להערות הציבור" : "הצעות פתוחות להערות, לפי הנתונים שנאספו כאן";
   $("#open-list").innerHTML = o.slice(0, 3).map(d => `<li><button type="button" data-open="${esc(d.id)}">${esc(d.t)}<small>${leftText(daysTo(d.un))}</small></button></li>`).join("");
-}
-let FACTS = [];
-async function facts() {
-  FACTS = (await load("stats.json")).insights; let i = Math.floor(Date.now() / 864e5) % FACTS.length, timer = 0;
-  const show = k => {
-    i = (i + k + FACTS.length) % FACTS.length; const x = FACTS[i];
-    const go = x.f ? `data-fact="${i}">לרשימה` : x.law !== undefined ? `data-law="${esc(V.laws[x.law])}">לחיקוק במפת הידע` : x.doc ? `data-open="${esc(x.doc)}">למסמך` : x.view ? `data-view="${x.view}">עוד על זה` : "";
-    $("#dyk-body").innerHTML = `<div class="dyk-slide"><span class="dyk-big">${esc(x.big)}</span><div class="dyk-text">${esc(x.text)} ${go ? `<button type="button" class="link" ${go}</button>` : ""}${x.note ? `<small>${esc(x.note)}</small>` : ""}</div></div>`;
-  };
-  show(0); if (!reduce) timer = setInterval(() => show(1), 11000);
-  const stop = () => clearInterval(timer);
-  $("#dyk-prev").onclick = () => { stop(); show(-1); }; $("#dyk-next").onclick = () => { stop(); show(1); };
-  $(".dyk").addEventListener("pointerenter", stop); $(".dyk").addEventListener("focusin", stop);
 }
 function exportCsv() {
   const head = ["סוג", "מספר", "כותרת", "תאריך", "תחומים", "משרד, מחלקה או ערכאה", "תמצית", "להערות עד", "קישור"];
@@ -479,7 +485,6 @@ const CLICK = {
   only: x => addFilter(JSON.parse(x.only), {only: true}),
   drop: x => { if (x.drop === "y") S.y0 = S.y1 = 0; else S.f[x.drop].delete(x.v); refilter(); },
   law: x => { closeDoc(); setView("links", {param: x.law}); },
-  fact: x => addFilter(FACTS[+x.fact].f, {only: true}),
   clear: () => { reset(); refilter(); },
   retry: () => search(),
   unsave: x => { store.set("saved", store.get("saved", []).filter((_, i) => i !== +x.unsave)); savedList(); saveState(); },
@@ -491,11 +496,16 @@ const CLICK = {
     if (x.dact === "print") print();
   },
   use: x => { const f = USES[x.use], on = $(`[data-use="${x.use}"]`).getAttribute("aria-pressed") === "true"; if (on) { reset(); refilter(); } else addFilter(f, {only: true}); },
-  view: (x, e) => { e.preventDefault(); closeDoc(); if ($("#guide").open) $("#guide").close(); if (x.view === "search" && !x.to) { reset(); S.q = $("#q").value = ""; search(); } setView(x.view); if (x.to) requestAnimationFrame(() => goTo(x.to)); },
+  view: (x, e) => {
+    if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); closeDoc(); if ($("#guide").open) $("#guide").close();
+    if (x.view === "search" && (x.home !== undefined || S.view === "search")) { reset(); S.q = $("#q").value = ""; search(); }
+    if (x.tool && S.view === "analysis" && api.analysis) { api.analysis.tool(x.tool); scrollTo({top: 0, behavior: "instant"}); return; }
+    setView(x.view, x.tool ? {param: x.tool === "build" ? "" : "tool=" + x.tool} : undefined); if (x.to) requestAnimationFrame(() => goTo(x.to));
+  },
   to: x => goTo(x.to),
 };
 function goTo(id) { const t = $("#" + id); if (!t) return; t.scrollIntoView({behavior: reduce ? "auto" : "smooth", block: "start"}); if (!t.hasAttribute("tabindex")) t.tabIndex = -1; t.focus({preventScroll: true}); }
-function toBox() { menu(false); if (S.view !== "search") setView("search"); scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"}); $("#q").focus({preventScroll: true}); }
+function toBox() { if (S.view !== "search") setView("search"); scrollTo({top: 0, behavior: reduce ? "auto" : "smooth"}); $("#q").focus({preventScroll: true}); }
 const KEYS = Object.keys(CLICK), SEL = KEYS.map(k => `[data-${k.replace(/[A-Z]/g, c => "-" + c.toLowerCase())}]`).join(",");
 function events() {
   document.addEventListener("click", e => { const t = e.target.closest(SEL); if (!t) return; const k = KEYS.find(n => t.dataset[n] !== undefined); CLICK[k](t.dataset, e); });
@@ -505,7 +515,8 @@ function events() {
   const mb = $$("[data-mode]"), turnTo = b => { S.mode = b.dataset.mode; modes(); if (S.q) search(); else sync(); };
   for (const b of mb) { b.addEventListener("click", () => turnTo(b)); b.addEventListener("keydown", e => { if (/^Arrow/.test(e.key)) { e.preventDefault(); const o = mb.find(x => x !== b); turnTo(o); o.focus(); } }); }
   $("#morph-btn").onclick = () => { S.morph = !S.morph; modes(); if (S.q) search(); else sync(); };
-  $("#syntax-btn").onclick = $("#help-btn").onclick = () => $("#guide").showModal(); $("#go-search").onclick = toBox; $("#menu").onclick = () => menu(!$("#nav").classList.contains("open")); $("#open-filters").onclick = openDrawer; $("#clear").onclick = CLICK.clear;
+  $("#syntax-btn").onclick = $("#help-btn").onclick = () => $("#guide").showModal(); $("#open-filters").onclick = $("#adv").onclick = openDrawer;
+  $("#hq").addEventListener("submit", e => { e.preventDefault(); const q = $("#hq-in").value.trim(); $("#hq-in").value = ""; if (q) { reset(); ask(q, "smart"); } else toBox(); }); $("#clear").onclick = CLICK.clear;
   $("#share").onclick = () => copy(location.href, "הקישור לחיפוש הועתק"); $("#export").onclick = exportCsv; $("#save").onclick = toggleSave;
   $("#opt-sort").onchange = e => { S.sort = e.target.value; S.n = PAGE; render(); };
   $("#more").onclick = () => { const at = S.n; S.n += PAGE; render(); $(`#list li:nth-child(${at + 1}) a`)?.focus({preventScroll: true}); };
@@ -517,7 +528,7 @@ function events() {
     refilter();
   });
   document.addEventListener("keydown", e => {
-    if (e.key === "Escape") { closeDrawer(); if ($("#nav").classList.contains("open")) { menu(false); $("#menu").focus(); } }
+    if (e.key === "Escape") closeDrawer();
     if (e.key === "/" && !e.ctrlKey && !e.metaKey && !e.target.closest("input,textarea,select,dialog") && $("#drawer").hidden) { e.preventDefault(); toBox(); }
   });
   $("#doc-close").onclick = closeDoc; $("#doc").addEventListener("close", () => { cur = null; if (S.doc) { S.doc = S.c = null; sync(true); } });
@@ -529,7 +540,7 @@ function events() {
 }
 async function boot() {
   const DB = await load("decisions.json"); D = DB.d; V = DB.v; D.forEach((d, i) => { d.i = i; byId.set(d.id, i); if (d.no && (d.k === "gl" || d.k === "hi")) byNo.set(d.no, d.k === "gl" ? [i, ...(byNo.get(d.no) || [])] : [...(byNo.get(d.no) || []), i]); });
-  tiles(); savedList(); events(); facts().catch(() => { $(".dyk").hidden = true; });
+  tiles(); savedList(); events();
   const ys = [...new Set(D.map(year))].filter(Boolean).sort((a, b) => b - a).map(y => `<option>${y}</option>`).join(""); $("#y-from").innerHTML = $("#y-to").innerHTML = `<option value="">הכול</option>` + ys;
   $("#f-laws").innerHTML = V.laws.map(x => `<option value="${esc(x)}">`).join("");
   let k = 0; const ph = () => { $("#q").placeholder = EXAMPLES[k++ % EXAMPLES.length]; }; ph(); if (!reduce) setInterval(ph, 4200);
