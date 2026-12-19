@@ -1,7 +1,7 @@
 /* Search, results, the open document, filters and the address bar. The other tabs load their own module on first use. */
-import {KIN, Engine, hlRegex, tokenize, reEsc} from "./engine.js?v=4";
-import {Semantic, sentences} from "./semantic.js?v=4";
-import {REL, $, $$, esc, nf, many, reduce, fmtDate, load, getDoc, getText, KIND, oneOf, daysTo, leftText, toast, copy, highlight, download, csvText, store} from "./util.js?v=4";
+import {KIN, Engine, hlRegex, tokenize, reEsc} from "./engine.js?v=5";
+import {Semantic, sentences} from "./semantic.js?v=5";
+import {REL, $, $$, esc, nf, many, reduce, fmtDate, load, getDoc, getText, KIND, oneOf, daysTo, leftText, toast, copy, highlight, download, csvText, store} from "./util.js?v=5";
 
 const EXAMPLES = ["האם מותר למנות עובדים בכירים בתקופת בחירות", "שר שיש לו ניגוד עניינים עם תפקידו", "מתי הרשות חייבת לשמוע אדם לפני שהיא מחליטה", "פרסום שמות של חשודים", "שימוש במצלמות מעקב ובזיהוי פנים", "תמיכה בעמותות שמפעילות נוער בפריפריה", "הפגנה ליד בית של איש ציבור"];
 const GROUPS = ["k", "f", "l", "ch", "dp", "sg", "ct", "tg", "of", "ac", "po", "bo", "ar", "mt", "rg", "pl", "x"], PAGE = 12, TITLE = "ייעוץ וחקיקה, מאגר פתוח";
@@ -361,9 +361,9 @@ function side(d, i, m, sim) {
 function closeDoc() { const d = $("#doc"); if (d.open) d.close(); }
 
 /* ---------- views and address ---------- */
-const VIEWS = ["search", "sources", "guides", "support", "memos", "court", "links", "trends", "analysis", "body", "about", "quality"], started = {}, api = {};
+const VIEWS = ["search", "sources", "guides", "support", "memos", "court", "links", "trends", "analysis", "body", "about", "films", "quality"], started = {}, api = {};
 /** the tab each view belongs to; the sub-tabs themselves are in index.html */
-const SEC = {search: "search", sources: "browse", guides: "browse", court: "browse", memos: "browse", support: "browse", links: "browse", analysis: "research", trends: "research", about: "about", body: "about", quality: "about"};
+const SEC = {search: "search", sources: "browse", guides: "browse", court: "browse", memos: "browse", support: "browse", links: "browse", analysis: "research", trends: "research", about: "about", body: "about", films: "about", quality: "about"};
 const toolOf = p => new URLSearchParams(p || "").get("tool") || "build";
 let tabName = "";
 function tabs() {
@@ -382,14 +382,17 @@ function tabs() {
 let quiet = false;
 const ctx = {get D() { return D; }, get V() { return V; }, byId, valsOf, open, openDoc, li, chip, metaLine, badges, addFilter, setView, ask, year, goTo, toast, isCurrent: v => S.view === v, setParam: v => { S.p = v; tabs(); sync(); }, get param() { return S.p; }};
 const BOOT = {
-  guides: () => import("./guides.js?v=4").then(m => m.start(ctx)),
-  support: () => import("./support.js?v=4").then(m => m.start(ctx)),
-  memos: () => import("./memos.js?v=4").then(m => m.start(ctx)),
-  court: () => import("./court.js?v=4").then(m => m.start(ctx)),
-  links: () => import("./links.js?v=4").then(m => { api.links = m; return m.start(ctx); }),
-  trends: () => import("./trends.js?v=4").then(m => m.start(ctx)),
-  analysis: () => import("./analysis.js?v=4").then(async m => { await m.start(ctx); api.analysis = m; }),
-  quality: () => import("./quality.js?v=4").then(m => m.start(ctx)),
+  guides: () => import("./guides.js?v=5").then(m => m.start(ctx)),
+  support: () => import("./support.js?v=5").then(m => m.start(ctx)),
+  memos: () => import("./memos.js?v=5").then(m => m.start(ctx)),
+  court: () => import("./court.js?v=5").then(m => m.start(ctx)),
+  links: () => import("./links.js?v=5").then(m => { api.links = m; return m.start(ctx); }),
+  trends: () => import("./trends.js?v=5").then(m => m.start(ctx)),
+  analysis: () => import("./analysis.js?v=5").then(async m => { await m.start(ctx); api.analysis = m; }),
+  quality: () => import("./quality.js?v=5").then(m => m.start(ctx)),
+  films: () => import("./films.js?v=5").then(async m => { await m.start(ctx); api.films = m; }),
+  about: () => import("./marks.js?v=5").then(m => m.cdoLogo($("#cdologo"))),
+  body: () => Promise.all([import("./marks.js?v=5").then(m => { $("#b-mark").innerHTML = m.LAW; }), import("./films.js?v=5").then(m => m.posters($("#view-body")))]),
 };
 function setView(v, {push = true, param = null} = {}) {
   if (!VIEWS.includes(v)) v = "search"; if (v !== S.view || param !== null) S.p = param; S.view = v;
@@ -399,7 +402,9 @@ function setView(v, {push = true, param = null} = {}) {
   reveal();
   if (BOOT[v] && !started[v]) started[v] = BOOT[v]().then(() => reveal(), e => { console.error(e); started[v] = null; toast("הלשונית לא נטענה. נסו שוב בעוד רגע."); });
   else if (v === "links" && S.p) started.links.then(() => api.links?.pick(S.p));
+  else if (v === "films") started.films.then(() => api.films?.show(S.p));
   else if (v === "analysis") started.analysis.then(() => api.analysis?.show(S.p));
+  if (v === "body" && /^[sb]-[a-z]+$/.test(S.p || "")) started.body?.then(() => document.getElementById(S.p)?.scrollIntoView({block: "start", behavior: "instant"}));
   return started[v] || Promise.resolve();
 }
 function hash() {
@@ -500,7 +505,7 @@ const CLICK = {
     if (e.metaKey || e.ctrlKey || e.shiftKey) return; e.preventDefault(); closeDoc(); if ($("#guide").open) $("#guide").close();
     if (x.view === "search" && (x.home !== undefined || S.view === "search")) { reset(); S.q = $("#q").value = ""; search(); }
     if (x.tool && S.view === "analysis" && api.analysis) { api.analysis.tool(x.tool); scrollTo({top: 0, behavior: "instant"}); return; }
-    setView(x.view, x.tool ? {param: x.tool === "build" ? "" : "tool=" + x.tool} : undefined); if (x.to) requestAnimationFrame(() => goTo(x.to));
+    const ready = setView(x.view, x.filmgo ? {param: x.filmgo} : x.tool ? {param: x.tool === "build" ? "" : "tool=" + x.tool} : undefined); if (x.to) ready.then(() => requestAnimationFrame(() => goTo(x.to)));
   },
   to: x => goTo(x.to),
 };

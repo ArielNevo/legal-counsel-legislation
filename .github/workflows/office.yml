@@ -22,7 +22,7 @@ jobs:
           cd "$RUNNER_TEMP/office"; docker build -q -f server/Dockerfile -t legal .; docker run -d --name legal -p 8080:8080 legal; sleep 3; docker exec legal nginx -t
           has() { curl -sSI "http://localhost:8080/$1" | tr -d '\r' | tee /dev/stderr | grep -qiE "$2"; }
           has '' '^x-content-type-options: nosniff'; has '' '^cache-control: no-cache'; has nothing.html '^HTTP/1.1 404'
-          has "$(cd app; find . -name '*.mjs' | head -1)" '^content-type: text/javascript'; has "$(cd app; find . -name '*.wasm' | head -1)" '^content-type: application/wasm'; has data/documents.csv '^content-type: text/csv'
+          has "$(cd app; find . -name '*.mjs' | head -1)" '^content-type: text/javascript'; has "$(cd app; find . -name '*.wasm' | head -1)" '^content-type: application/wasm'; has data/documents.csv '^content-type: text/csv'; has media/films/guide.mp4 '^content-type: video/mp4'; has media/films/guide.vtt '^content-type: text/vtt'
       - name: Every screen, from nginx
         run: npm i --silent --prefix ~/.cache/ariel-site playwright-core@1 && node scripts/test_nav.mjs http://localhost:8080/
       - run: cd "$RUNNER_TEMP" && tar -cf office.tar office

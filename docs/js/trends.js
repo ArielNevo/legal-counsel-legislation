@@ -1,6 +1,6 @@
 /* What the published documents add up to. Every figure is about what was published, and says so. */
-import {$, esc, nf, load, KIND} from "./util.js?v=4";
-import {columns, table, responsive} from "./charts.js?v=4";
+import {$, esc, nf, load, KIND} from "./util.js?v=5";
+import {columns, table, responsive} from "./charts.js?v=5";
 export async function start(c) {
   const s = await load("stats.json"), KS = Object.keys(KIND), F = Object.entries(s.fields).map(([f, v]) => [f, v, KS.reduce((a, k) => a + v[k], 0)]).sort((a, b) => b[2] - a[2]);
   const bars = (rows, f) => { const max = rows[0]?.[1] || 1; return `<ul class="hb">${rows.map(([v, k]) => `<li><button type="button" data-only="${esc(JSON.stringify(f(v)))}"><span>${esc(v)}</span><span class="t" style="width:${Math.max(1, 100 * k / max)}%"></span><span class="num">${nf(k)}</span></button></li>`).join("")}</ul>`; };

@@ -1,5 +1,5 @@
 /* Small SVG charts, redrawn to the width of their box, each with a tooltip and a table of the same numbers. */
-import {esc, nf} from "./util.js?v=4";
+import {esc, nf} from "./util.js?v=5";
 let tip = null;
 function showTip(e, html) {
   if (!tip) { tip = document.createElement("div"); tip.className = "ctip"; tip.setAttribute("aria-hidden", "true"); document.body.append(tip); }

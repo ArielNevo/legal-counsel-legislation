@@ -5,7 +5,7 @@ import { createReadStream, statSync } from "node:fs";
 import { dirname, extname, join, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 const root = resolve(process.argv[3] ?? join(dirname(fileURLToPath(import.meta.url)), "..", "app")), port = Number(process.argv[2] ?? 8370), u = "; charset=utf-8";
-const TYPES = {".html": `text/html${u}`, ".js": `text/javascript${u}`, ".mjs": `text/javascript${u}`, ".css": `text/css${u}`, ".csv": `text/csv${u}`, ".json": "application/json", ".wasm": "application/wasm", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".woff2": "font/woff2"};
+const TYPES = {".html": `text/html${u}`, ".js": `text/javascript${u}`, ".mjs": `text/javascript${u}`, ".css": `text/css${u}`, ".csv": `text/csv${u}`, ".json": "application/json", ".wasm": "application/wasm", ".svg": "image/svg+xml", ".png": "image/png", ".jpg": "image/jpeg", ".webp": "image/webp", ".woff2": "font/woff2", ".mp4": "video/mp4", ".vtt": `text/vtt${u}`};
 createServer((q, r) => {
   let file;
   try { file = resolve(join(root, decodeURIComponent(new URL(q.url, "http://x").pathname))); if (file.includes("\0")) throw 0; } catch { r.writeHead(400).end(); return; }

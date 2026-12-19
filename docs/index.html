@@ -2,9 +2,9 @@
 <html lang="he" dir="rtl">
 <head>
 <meta charset="utf-8">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; object-src 'none'; base-uri 'self'; form-action 'self'">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'wasm-unsafe-eval' blob:; worker-src 'self' blob:; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; connect-src 'self' blob: data:; media-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<script src="js/release.js?v=4"></script>
+<script src="js/release.js?v=5"></script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>ייעוץ וחקיקה, מאגר פתוח</title>
 <meta name="description" content="חיפוש אחד בחוות הדעת, בהנחיות היועצת המשפטית לממשלה, בעמדות שהוגשו לבתי המשפט, במבחני התמיכה ובתזכירי החוק שפורסמו. פרויקט של יחידת ה־CDO במשרד המשפטים.">
@@ -12,7 +12,7 @@
 <meta property="og:locale" content="he_IL">
 <meta property="og:title" content="ייעוץ וחקיקה, מאגר פתוח">
 <meta property="og:description" content="מה כתב הייעוץ המשפטי לממשלה, ואיפה זה כתוב? חיפוש אחד בחוות דעת, בהנחיות, בעמדות, במבחני תמיכה ובתזכירים.">
-<meta property="og:image" content="https://arielnevo.github.io/legal-counsel-legislation/media/og.jpg?v=1">
+<meta property="og:image" content="https://arielnevo.github.io/legal-counsel-legislation/media/og.jpg?v=5">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="ייעוץ וחקיקה, מאגר פתוח: חיפוש, הנחיות, מבחני תמיכה ותזכירים">
 <meta property="og:url" content="https://arielnevo.github.io/legal-counsel-legislation/">
@@ -21,7 +21,7 @@
 <link rel="icon" href="media/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="fonts/heebo-hebrew.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/frank-hebrew.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="style.css?v=4">
+<link rel="stylesheet" href="style.css?v=5">
 </head>
 <body>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></symbol><symbol id="i-help" viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 113.6 2.2c-.8.4-1.1.9-1.1 1.8M12 17h.01"/></symbol><symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16"/></symbol><symbol id="i-hands" viewBox="0 0 24 24"><path d="M12 20s-7-4.4-7-9.6A3.9 3.9 0 0112 8a3.9 3.9 0 017 2.4C19 15.600 12 20 12 20z"/></symbol><symbol id="i-scales" viewBox="0 0 24 24"><path d="M12 4v16M7 20h10M5 7h14M5 7l-2.500 6a2.700 2.700 0 005 0L5 7zM19 7l-2.500 6a2.700 2.700 0 005 0L19 7z"/></symbol><symbol id="i-book" viewBox="0 0 24 24"><path d="M12 6c-2-1.600-5-2-8-2v14c3 0 6 .4 8 2 2-1.600 5-2 8-2V4c-3 0-6 .4-8 2zM12 6v14"/></symbol><symbol id="i-pen" viewBox="0 0 24 24"><path d="M4 20l1-5L16 4l4 4L9 19zM14 6l4 4M13 20h7"/></symbol></svg>
@@ -30,7 +30,7 @@
 <header class="top">
   <div class="wrap top-in">
     <a class="brand" href="#" data-view="search" data-home>
-      <img src="media/logo.svg" width="38" height="38" alt="">
+      <img src="media/logo.svg" width="38" height="41" alt="">
       <span><b>ייעוץ וחקיקה</b><span>מאגר פתוח, לא רשמי</span></span>
     </a>
     <nav class="nav" id="nav" aria-label="ניווט ראשי">
@@ -65,6 +65,7 @@
   <nav class="wrap" data-sub="about" aria-label="על המאגר" hidden>
     <a href="#view=about" data-view="about">המאגר ויחידת ה־CDO</a>
     <a href="#view=body" data-view="body">מי זה ייעוץ וחקיקה</a>
+    <a href="#view=films" data-view="films">סרטונים</a>
     <a href="#view=quality" data-view="quality">איכות הנתונים</a>
   </nav>
 </div>
@@ -92,6 +93,7 @@
         </div>
         <button type="button" id="adv" class="guide-btn" aria-haspopup="dialog">סינון מתקדם</button>
         <button type="button" id="syntax-btn" class="guide-btn" aria-haspopup="dialog">מדריך החיפוש</button>
+        <button type="button" class="guide-btn film-btn" data-view="films" data-filmgo="guide"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg>סרטון: איך משתמשים במאגר</button>
         <button type="button" id="morph-btn" class="morph on" aria-pressed="true" title="מוצא גם צורות אחרות של המילה: ההנחיה, בהנחיות, והנחייתו"><i aria-hidden="true"></i>חיפוש מורפולוגי</button>
         <span id="model-state" class="model-state" aria-live="polite"><i class="dot"></i><span>המודל ייטען בחיפוש הראשון</span><span class="bar-mini" hidden><i></i></span></span>
       </div>
@@ -329,22 +331,69 @@
 <section id="view-body" class="view" hidden>
   <div class="cm-hero"><div class="cm-art" aria-hidden="true"></div>
     <div class="cm-hero-in wrap">
-      <p class="kicker">מערך ייעוץ וחקיקה, משרד המשפטים</p>
-      <h1>לפני שהממשלה מחליטה או מציעה חוק, מישהו צריך לבדוק מה הדין מאפשר</h1>
-      <p>זו עבודתו של מערך ייעוץ וחקיקה. לפי העמוד הרשמי יש לו שני תפקידים: ליווי משפטי של הכנת החקיקה בממשלה ובכנסת, וייעוץ משפטי לממשלה ולרשויות ציבוריות נוספות.</p>
+      <p class="kicker">ייעוץ וחקיקה, משרד המשפטים</p>
+      <h1>להגן על זכויות האזרח, ולסייע לממשלה לשמור עליהן</h1>
+      <p>ייעוץ וחקיקה פועלת להגנה על זכויות אזרחי מדינת ישראל בארץ ובעולם, לקידום האינטרס הציבורי ולשמירה על שלטון החוק וערכי היסוד של המדינה. היא עושה זאת בייעוץ משפטי לממשלה, בייזום ובעיצוב של חקיקה ובפתרונות משפטיים לאתגרי המדינה ואזרחיה.</p>
       <div class="cm-cta"><a class="btn primary" href="https://www.gov.il/he/departments/legal_counsel_and_legislative_affairs" target="_blank" rel="noopener">לאתר הרשמי של ייעוץ וחקיקה</a><a class="btn ghost" href="https://www.gov.il/he/pages/about-advice-and-legislation" target="_blank" rel="noopener">אודות, במילים שלהם</a></div>
     </div>
   </div>
   <div class="wrap cm prose">
     <div class="subnav" role="group" aria-label="בעמוד הזה">
-      <button type="button" data-to="b-why">למה זה נוגע אליכם</button><button type="button" data-to="b-law">הדרך של הצעת חוק</button><button type="button" data-to="b-do">מה אפשר לעשות</button><button type="button" data-to="b-org">מי עומד בראש כל מחלקה</button><button type="button" data-to="b-tel">טלפונים</button>
+      <button type="button" data-to="b-why">למה היא קיימת</button><button type="button" data-to="b-stories">סיפורים</button><button type="button" data-to="b-how">איך שומרים על זכויות</button><button type="button" data-to="b-law">הדרך של הצעת חוק</button><button type="button" data-to="b-do">מה אפשר לעשות</button><button type="button" data-to="b-org">מי עומד בראש כל מחלקה</button><button type="button" data-to="b-tel">טלפונים</button>
     </div>
     <div class="tale">
       <article class="reveal" id="b-why">
-        <h3 aria-level="2">למה זה נוגע אליכם</h3>
-        <p>משרד רוצה לפטר עובדת, עירייה אוסרת הפגנה, עמותה מבקשת תמיכה, והכנסת דנה בחוק שישנה את תנאי השכירות. בכל אחד מהמקרים יש שאלה משפטית שהממשלה צריכה לענות עליה לפני שהיא פועלת. חלק מהתשובות נכתבות, וחלק מאלה שנכתבות מתפרסמות.</p>
-        <p>המאגר הזה אוסף את מה שפורסם, כדי שכל אדם יוכל לקרוא את הכללים שלפיהם הרשויות אמורות לפעול. <button type="button" class="link" data-view="sources">מה ההבדל בין סוגי המסמכים</button></p>
+        <div class="whybody"><div>
+        <h3 aria-level="2">למה היא קיימת</h3>
+        <p>היחידה מסייעת לממשלה לממש את מדיניותה במסגרת הדין, שומרת על האיזון בין צורכי הכלל לבין זכויות הפרט, ומתאימה את המשפט למציאות שמשתנה. במדריך הפנימי שלה כתוב שהיא תפעל "להגנה על זכויות אדם, להגנה על האינטרס הציבורי ולהגנה על ערכי היסוד של מדינת ישראל כמדינה יהודית ודמוקרטית".</p>
+        <p>משרד רוצה לפטר עובדת, עמותה מבקשת תמיכה, והכנסת דנה בחוק שישנה את תנאי השכירות. בכל אחד מהמקרים יש שאלה משפטית שצריך לענות עליה לפני שפועלים, ומאחוריה אדם שהתשובה תשפיע על חייו.</p>
+        <p class="small muted">המקור: <a href="https://www.gov.il/he/pages/legislation_guide" target="_blank" rel="noopener">המדריך הפנימי לעבודת ייעוץ וחקיקה</a>, עמ' 8. לפי המדריך, היחידה הוקמה בשנת 1948. היא מייעצת לממשלה, ואינה מייצגת אזרחים או נותנת להם ייעוץ פרטי.</p>
+        </div><div id="b-mark" aria-hidden="true"></div></div>
       </article>
+      <section id="b-stories" class="stories">
+        <h3 aria-level="2">סיפורים מהעבודה</h3>
+        <p>האנשים בסיפורים הם דמויות להמחשה. המסמכים, החוקים והתאריכים אמיתיים, וליד כל סיפור יש קישור למקור.</p>
+      <article class="story" id="s-home">
+        <div class="story-pic" data-poster="home"></div>
+        <div class="story-tx">
+          <p class="kicker">חוות דעת · 2024 · משפט אזרחי</p>
+          <h4 aria-level="3">כשהבית הוא הרבה יותר מנכס</h4>
+          <p class="lead">אדם בן 75 גר בדירה שלו עשרות שנים. הבניין מיועד לפינוי ובינוי, והוא מתבקש לחתום ולעזוב. הוא אינו יודע שהחוק נותן לקשישים אפשרויות נוספות.</p>
+          <p><b>מה עשתה ייעוץ וחקיקה.</b> חוות דעת של המשנה ליועצת המשפטית לממשלה (משפט אזרחי) מספטמבר 2024, שפורסמה באוקטובר, קובעת שהיזם חייב ליידע את כל בעלי הדירות על ההגנות המיוחדות: לבני 70 ומעלה, לאנשים עם מוגבלות, לזכאים לגמלת סיעוד ולחולים הנוטים למות. אם ידע, או היה עליו לדעת, שבעל דירה זכאי, עליו ככלל גם להציע לו את הפתרונות בפועל, למשל מעבר לבית הורים או דירה חלופית.</p>
+          <p><b>מה זה נותן לציבור.</b> אנשים מחליטים על ביתם כשהם יודעים מה מגיע להם. גם ליזמים ברור יותר מה נדרש מהם, ויש פחות מחלוקות בדרך.</p>
+          <div class="actions"><button type="button" class="btn small-btn" data-open="op-fd955727">לחוות הדעת במאגר</button> <a class="btn small-btn" href="https://www.gov.il/he/pages/14_10_2024" target="_blank" rel="noopener">לעמוד הרשמי</a></div>
+        </div>
+      </article>
+      <article class="story" id="s-grant">
+        <div class="story-pic" data-poster="grant"></div>
+        <div class="story-tx">
+          <p class="kicker">חקיקה · 2023 · הצעת חוק ממשלתית</p>
+          <h4 aria-level="3">המענק שנועד להגיע למשפחה</h4>
+          <p class="lead">משפחה שפונתה מביתה במלחמה מקבלת מענק מהמדינה. על חשבון הבנק שלה רובץ עיקול בשל חוב ישן, והכסף עלול לא להגיע אליה.</p>
+          <p><b>מה עשתה ייעוץ וחקיקה.</b> באוקטובר 2023 הציגה נציגת ייעוץ וחקיקה בכנסת הצעת חוק ממשלתית שמגינה על מענקים מיוחדים מפני עיקול, חוץ מחובות מזונות. החוק התקבל, ומאפשר להוסיף מענקים בצו. ביוני 2025 אישרה ועדת הכספים להחיל את ההגנה גם על מענק ראשוני של 500 ש״ח לנפש לתושבים שבתיהם נפגעו בלחימה מול איראן.</p>
+          <p><b>מה זה נותן לציבור.</b> כסף שניתן לצרכים הדחופים של משפחה יכול לשמש אותה לצרכים האלה.</p>
+          <div class="actions"><a class="btn small-btn" href="https://fs.knesset.gov.il/25/law/25_ls1_3449310.pdf" target="_blank" rel="noopener">להצעת החוק</a> <a class="btn small-btn" href="https://main.knesset.gov.il/News/PressReleases/pages/press25062025x.aspx" target="_blank" rel="noopener">להודעת הכנסת, 2025</a></div>
+        </div>
+      </article>
+      <article class="story" id="s-door">
+        <div class="story-pic" data-poster="door"></div>
+        <div class="story-tx">
+          <p class="kicker">חקיקה · 2022, אכיפה · 2026 · ציבורי־חוקתי ופלילי</p>
+          <h4 aria-level="3">הזכות להיכנס בדלת</h4>
+          <p class="lead">אישה עם מוגבלות מגיעה לקבל שירות ציבורי, ומגלה שאי אפשר להיכנס למבנה בכיסא גלגלים, אף שהחוק כבר מחייב להנגיש אותו.</p>
+          <p><b>מה עשתה ייעוץ וחקיקה.</b> המחלקות למשפט ציבורי־חוקתי ולמשפט פלילי קידמו, יחד עם נציבות שוויון זכויות לאנשים עם מוגבלות, את תיקון 23 לחוק השוויון, שהתקבל ביוני 2022. התיקון מאפשר לנציבות להטיל עיצום כספי. באוקטובר 2026 הודיעה הנציבות שהטילה עיצום של עשרות אלפי שקלים על עיריית ראש העין: נמצאו שבע הפרות נגישות בלשכת הרווחה, והעירייה לא עמדה בתנאים שנקבעו לה.</p>
+          <p><b>מה זה נותן לציבור.</b> חובת הנגישות מקבלת כלי אכיפה, ואנשים יכולים להשתתף בחברה ולא להישאר מחוץ לדלת.</p>
+          <div class="actions"><button type="button" class="btn small-btn" data-open="me-a133Y00000K4N6TQAV">לתזכיר החוק במאגר</button> <a class="btn small-btn" href="https://www.gov.il/he/departments/topics/main-ad-enforcement" target="_blank" rel="noopener">על האכיפה המינהלית</a> <a class="btn small-btn" href="https://www.gov.il/he/pages/news_20_10_2026_4" target="_blank" rel="noopener">להודעת הנציבות</a></div>
+        </div>
+      </article>
+        <h4 aria-level="3" class="more-t">עוד חמש דוגמאות קצרות</h4>
+        <ul class="mini"><li><b>התחזו לחברת האשראי</b><small>משפט אזרחי · 2021</small><span>לקוח מסר את פרטיו למתחזה. בנק ישראל שאל מי נושא בנזק, והמחלקה השיבה: לפי פרשנותה לחוק שירותי תשלום, גם מי שהוטעה כך זכאי להגנה שמגבילה את אחריותו. בחוק יש חריגים, למשל כשהלקוח עצמו פעל במרמה.</span><em><button type="button" class="link" data-open="op-eb694c53">לחוות הדעת</button></em></li><li><b>שירות שהוא לא רק באינטרנט</b><small>הנחיית היועץ המשפטי לממשלה · 2019</small><span>משרד שרוצה לתת שירות רק בערוץ דיגיטלי צריך אישור של היועץ המשפטי לממשלה או מי מטעמו, ועליו לדאוג למענה הולם למי שאין לו כישורים או אמצעים דיגיטליים.</span><em><button type="button" class="link" data-open="gl-14b8d3d4">להנחיה 1.2500</button></em></li><li><b>קרוב משפחה ליד המיטה</b><small>ציבורי־חוקתי · 2024</small><span>תיקון לחוק זכויות החולה מאפשר לקרוב משפחה לקבל החלטות רפואיות זמניות במקום חולה שאינו מסוגל לכך, בלי לפנות בדחיפות לבית משפט. נציגי המחלקה היו חלק מהצוות.</span><em><a href="https://www.gov.il/he/pages/-25_01news" target="_blank" rel="noopener">לעמוד הרשמי</a></em></li><li><b>הטלפון של מי שחייב כסף</b><small>משפט כלכלי · 2021</small><span>בהליכי חדלות פירעון אפשר לבקש חיפוש בטלפון של חייב. חוות הדעת קובעת שאישור כזה יינתן במשורה, אחרי בדיקה של דרכים שפוגעות פחות בפרטיות.</span><em><button type="button" class="link" data-open="op-c60d1d09">לחוות הדעת</button></em></li><li><b>עזרה בשכר הדירה</b><small>משפט עברי · 2001</small><span>האם אפשר לעקל סיוע בשכר דירה? חוות דעת במשפט העברי השיבה שלא: יש להשאיר לחייב את צורכי מחייתו. זו חוות דעת במשפט העברי, ולא הדין המחייב.</span><em><button type="button" class="link" data-open="jl-6ikulkaspeisiyua">לחוות הדעת</button></em></li></ul>
+      </section>
+      <section id="b-how">
+        <h3 aria-level="2">איך שומרים על זכויות בתוך עבודת הממשלה</h3>
+        <ul class="mini"><li><b>זכויות נבדקות לפני שיש חוק</b><span>כבר בגיבוש הרעיון, המשרד היוזם בוחן פגיעות אפשריות בזכויות אדם ודרכים חלופיות, וחקיקה חדשה נבחנת לאור חוקי היסוד.</span><em><button type="button" class="link" data-open="gl-d85f52e9">הנחיה 2.3005</button></em></li><li><b>הציבור יכול להעיר</b><span>תזכיר חוק מתפרסם ככלל ל־21 ימים לפחות, והמשרד בוחן את ההערות שהתקבלו.</span><em><button type="button" class="link" data-view="memos">לתזכירים הפתוחים</button></em></li><li><b>בודקים מה יקרה לילדים</b><span>חוק משנת 2002 מחייב לבחון איך הצעת חוק משפיעה על זכויות ילדים. פנייה פנימית מ־2019 מודה שהוא אינו מיושם כנדרש, ומבקשת לשתף בדיונים את מי שאחראי לנושא.</span><em><button type="button" class="link" data-open="op-6de2d67f">לפנייה משנת 2019</button></em></li><li><b>הרשות צריכה לנמק</b><span>מי שקיבל סירוב זכאי לדעת למה. ההנחיה מתארת את חובת ההנמקה כהגנה מפני שרירות.</span><em><button type="button" class="link" data-open="gl-5550153f">הנחיה 3.1004</button></em></li><li><b>המידע שייך לציבור</b><span>לפי ההנחיה, המידע הוא נכס של האזרחים, והרשויות מחזיקות בו בנאמנות עבורם.</span><em><button type="button" class="link" data-open="gl-5329aba5">הנחיה 3.1000</button></em></li><li><b>כסף ציבורי מתחלק בשוויון</b><span>תמיכה במוסדות ציבור ניתנת לפי מבחנים שוויוניים שחייבים להתפרסם. 575 מהם נמצאים במאגר.</span><em><button type="button" class="link" data-open="gl-a354c531">הנחיה 1.2005</button></em></li></ul>
+        <p>המחלקה למשפט בין־לאומי מובילה גם את <a href="https://www.gov.il/he/departments/topics/human-rights-international-law-department" target="_blank" rel="noopener">הדיווח של ישראל לוועדות זכויות האדם של האו״ם</a>.</p>
+      </section>
       <article class="reveal" id="b-law">
         <h3 aria-level="2">הדרך של הצעת חוק ממשלתית</h3>
         <ol class="cm-timeline three">
@@ -400,7 +449,7 @@
         <p>ימים א׳ עד ה׳, 10:00–14:00. שד' וולפסון 2, קריית הממשלה ע"ש דוד בן־גוריון, ירושלים.</p></div>
       <a class="btn primary" href="https://www.gov.il/he/pages/contact-legal-legislative" target="_blank" rel="noopener">לעמוד יצירת הקשר</a>
     </div>
-    <p class="small muted">הסימן שבראש האתר נוצר עבור המאגר הזה, ואינו סמל רשמי. מקורות: <a href="https://www.gov.il/he/pages/about-advice-and-legislation" target="_blank" rel="noopener">אודות ייעוץ וחקיקה</a>, <a href="https://www.gov.il/he/departments/units/supports" target="_blank" rel="noopener">תמיכות המדינה במוסדות ציבור</a> וההנחיות שבמאגר, כפי שנקראו בדצמבר 2026. אם יש סתירה בין הכתוב כאן לבין הדין, הדין קובע.</p>
+    <p class="small muted">הסימן שבראש האתר נוצר עבור המאגר הזה, ואינו סמל רשמי. מקורות: <a href="https://www.gov.il/he/pages/legislation_guide" target="_blank" rel="noopener">המדריך הפנימי לעבודת ייעוץ וחקיקה</a> (2017), <a href="https://www.gov.il/he/pages/about-advice-and-legislation" target="_blank" rel="noopener">אודות ייעוץ וחקיקה</a>, <a href="https://www.gov.il/he/departments/units/supports" target="_blank" rel="noopener">תמיכות המדינה במוסדות ציבור</a> וההנחיות שבמאגר, כפי שנקראו בדצמבר 2026. אם יש סתירה בין הכתוב כאן לבין הדין, הדין קובע.</p>
   </div>
 </section>
 
@@ -413,13 +462,20 @@
     </div>
     <p class="notice"><b>זה פיילוט, לא אתר רשמי.</b> הנוסח המחייב הוא המסמך המקורי, ולכל מסמך יש קישור אליו. המאגר אינו ייעוץ משפטי. מה זוהה אוטומטית ומה חסר כתוב בעמוד <button type="button" class="link" data-view="quality">איכות הנתונים</button>.</p>
     <h3 aria-level="2" id="cdo">יחידת ה־CDO · משרד המשפטים</h3>
-    <div class="org">
-      <img src="media/cdo-logo-sm.png" width="354" height="360" loading="lazy" alt="לוגו יחידת ה־CDO, משרד המשפטים: DATA. AI. IMPACT.">
+    <div class="org unit">
+      <figure class="cdologo" id="cdologo"><img src="media/cdo-logo-sm.png" width="354" height="360" loading="lazy" alt="לוגו יחידת ה־CDO, משרד המשפטים: DATA. AI. IMPACT."></figure>
       <div>
         <p>יחידת ה־CDO מובילה את תחומי הנתונים והבינה המלאכותית במשרד המשפטים, במטרה לרתום את כוחם להגנה על זכויות אזרחי מדינת ישראל ולשיפור השירות לציבור.</p>
         <p>היחידה פועלת לקידום ניהול וקבלת החלטות מבוססי נתונים, מדידה והערכת אפקטיביות, אנליטיקה מתקדמת ויישומי בינה מלאכותית, תוך התמקדות ביצירת ערך ציבורי והשפעה ממשית ומדידה.</p>
         <p>תפיסת הפעולה מבוססת <span lang="en" dir="ltr">Human-Centered Intelligence</span>: מנתונים לתובנות, מתובנות להחלטות, ומהחלטות להשפעה.</p>
       </div>
+    </div>
+    <h4 aria-level="3" class="proj-t">עוד פרויקטים שמנגישים מידע לציבור</h4>
+    <p class="small muted">כולם פיילוטים פתוחים של היחידה, שנבנו מפרסומים פומביים. הם אינם אתרים רשמיים.</p>
+    <ul class="proj"><li><a href="https://arielnevo.github.io/freedom-of-information-360/" target="_blank" rel="noopener"><b>חופש המידע 360</b><span>כמה בקשות מידע הוגשו לכל רשות, כמה נענו בזמן וכמה נדחו, עם השוואה ומפה.</span></a></li><li><a href="https://arielnevo.github.io/justice-atlas-public/" target="_blank" rel="noopener"><b>משרד המשפטים בנתונים</b><span>מה המשרד עושה, ממי הוא בנוי וכמה הוא מטפל בכל שנה, עם מקור ליד כל מספר.</span></a></li><li><a href="https://arielnevo.github.io/land-registry-decisions/" target="_blank" rel="noopener"><b>שאלו את הטאבו</b><span>פסקי דין של המפקחים על המקרקעין, עררים, נהלים וחוקי מקרקעין, בחיפוש בשפה חופשית.</span></a></li><li><a href="https://arielnevo.github.io/government-appraiser-decisions/" target="_blank" rel="noopener"><b>מאגר השמאי הממשלתי</b><span>הכרעות, מקדמים, קווים מנחים וסקרים של השמאי הממשלתי, עם חיפוש ומפה.</span></a></li><li><a href="https://arielnevo.github.io/judges-ombudsman-decisions/" target="_blank" rel="noopener"><b>שאלו את הנציבות</b><span>החלטות, חוות דעת ודוחות שנתיים של נציבות תלונות הציבור על שופטים.</span></a></li></ul>
+    <div class="contact">
+      <div><h4 aria-level="3">יש לכם רעיון, שאלה או נתון שכדאי להנגיש?</h4><p>אפשר לפנות למנהל היחידה, ד״ר אריאל נבו. שאלות על ייעוץ וחקיקה עצמו מופנות <button type="button" class="link" data-view="body" data-to="b-tel">למחלקות של ייעוץ וחקיקה</button>.</p></div>
+      <a class="btn primary" href="mailto:ArielNev@justice.gov.il"><span dir="ltr">ArielNev@justice.gov.il</span></a>
     </div>
     <h3 aria-level="2">מה אפשר לעשות כאן שאי אפשר באתרים הרשמיים</h3>
     <ul>
@@ -449,6 +505,19 @@
       <img src="media/moj-entrance.webp" width="1280" height="720" loading="lazy" decoding="async" alt="ציור של הכניסה לקריית משרד המשפטים">
     </div>
     <p class="small muted">איורים בסגנון ציור שנוצרו מתמונות והדמיות של קריית משרד המשפטים. ההדמיה החזיתית: אמיר מן–עמי שנער אדריכלים ומתכנני ערים.</p></details>
+  </div>
+</section>
+
+<!-- ======================= FILMS ======================= -->
+<section id="view-films" class="view" hidden>
+  <div class="wrap prose">
+    <div class="page-head">
+      <h1>סרטונים</h1>
+      <p class="lede">שני מדריכים קצרים, ושלושה סיפורים על עבודה משפטית שנוגעת לחיים של אנשים. לכל סרטון יש כתוביות ותמליל מלא.</p>
+    </div>
+    <div id="film" class="player" aria-live="polite"></div>
+    <h3 aria-level="2">כל הסרטונים</h3>
+    <ul id="reel" class="reel"></ul>
   </div>
 </section>
 
@@ -512,6 +581,7 @@
   <div class="guide-in">
     <div class="doc-head"><h2 id="guide-title">איך מחפשים במאגר</h2><button class="x" type="button" data-close-guide aria-label="סגירה">✕</button></div>
     <div class="guide-body">
+      <p class="g-film"><button type="button" class="btn small-btn" data-view="films" data-filmgo="guide">סרטון: איך משתמשים במאגר</button></p>
       <section class="g-modes">
         <div class="g-card"><h3>חיפוש חכם</h3>
           <p>כותבים שאלה כמו שהייתם שואלים יועצת משפטית: <button type="button" class="ex" data-gq="האם שר יכול למנות חבר קרוב לדירקטוריון">האם שר יכול למנות חבר קרוב לדירקטוריון</button>. המסמכים מדורגים לפי משמעות ולפי מילים, ולמעלה מופיעים משפטים מתוכם.</p></div>
@@ -580,10 +650,10 @@
     </div>
     <div><h2>עיון במסמכים</h2><ul><li><a href="#view=sources" data-view="sources">כל המקורות</a></li><li><a href="#view=guides" data-view="guides">הנחיות</a></li><li><a href="#view=court" data-view="court">עמדות בבתי המשפט</a></li><li><a href="#view=memos" data-view="memos">תזכירים</a></li><li><a href="#view=support" data-view="support">מבחני תמיכה</a></li><li><a href="#view=links" data-view="links">לפי חוק</a></li></ul></div>
     <div><h2>ניתוח</h2><ul><li><a href="#view=analysis&amp;p=tool%3Dfindings" data-view="analysis" data-tool="findings">תובנות</a></li><li><a href="#view=trends" data-view="trends">מגמות</a></li><li><a href="#view=analysis" data-view="analysis" data-tool="build">ניתוח לפי בחירה</a></li><li><a href="#view=analysis&amp;p=tool%3Dcompare" data-view="analysis" data-tool="compare">השוואה</a></li><li><a href="#view=analysis&amp;p=tool%3Dmap" data-view="analysis" data-tool="map">מפת הארץ</a></li><li><a href="#view=analysis&amp;p=tool%3Dtable" data-view="analysis" data-tool="table">טבלת מחקר</a></li></ul></div>
-    <div><h2>על המאגר</h2><ul><li><a href="#view=about" data-view="about">המאגר ויחידת ה־CDO</a></li><li><a href="#view=body" data-view="body">מי זה ייעוץ וחקיקה</a></li><li><a href="#view=quality" data-view="quality">איכות הנתונים</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="data/documents.csv" download>כל הרשומות ב־CSV</a></li><li><a href="https://www.gov.il/he/departments/legal_counsel_and_legislative_affairs" target="_blank" rel="noopener">האתר הרשמי</a></li></ul></div>
+    <div><h2>על המאגר</h2><ul><li><a href="#view=about" data-view="about">המאגר ויחידת ה־CDO</a></li><li><a href="#view=body" data-view="body">מי זה ייעוץ וחקיקה</a></li><li><a href="#view=films" data-view="films">סרטונים</a></li><li><a href="#view=quality" data-view="quality">איכות הנתונים</a></li><li><a href="accessibility.html">הצהרת נגישות</a></li><li><a href="data/documents.csv" download>כל הרשומות ב־CSV</a></li><li><a href="https://www.gov.il/he/departments/legal_counsel_and_legislative_affairs" target="_blank" rel="noopener">האתר הרשמי</a></li></ul></div>
   </div>
   <p class="wrap credit-line">הציורים באתר נוצרו בבינה מלאכותית ומשמשים להמחשה.</p>
 </footer>
-<script type="module" src="js/main.js?v=4"></script>
+<script type="module" src="js/main.js?v=5"></script>
 </body>
 </html>
